@@ -1,0 +1,9 @@
+run,seed,new_online_interactions,source_online_interactions,new_offline_updates,optimizer_updates,completed_exploration_episodes,successful_exploration_episodes,failed_exploration_episodes,ended_episode_interactions,unfinished_episode_interactions,sampled_update_log_rows,sampled_loss_rows,validation_points,final_validation_success_rate,final_validation_mean_coverage,final_validation_mean_complete_elapsed
+refinement,101,20000,100000,300,4751,38,7,31,19851,149,40,39,21,1.0,1.0,1119.3999999999999
+refinement_control,101,20000,100000,300,4751,34,2,32,19796,204,40,39,21,1.0,1.0,1236.4000000000005
+time_reward_full,101,6000,120000,0,1251,13,4,9,5966,34,12,11,7,1.0,1.0,1119.3999999999999
+time_reward_no_travel,101,6000,120000,0,1251,13,4,9,5982,18,12,11,7,1.0,1.0,1119.3999999999999
+time_reward_no_node,101,6000,120000,0,1251,11,2,9,5678,322,12,11,7,1.0,1.0,1119.3999999999999
+time_reward_no_time,101,6000,120000,0,1251,14,6,8,5933,67,12,11,7,1.0,1.0,1119.3999999999999
+demo_weight_1,101,6000,120000,0,1251,12,3,9,5893,107,12,11,7,1.0,1.0,1119.3999999999999
+demo_weight_0,101,6000,120000,0,1251,11,2,9,5678,322,12,11,7,0.0,0.5168372769480342,

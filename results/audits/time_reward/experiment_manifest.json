@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "full_time": {
+      "time_weight": 0.02,
+      "node_time_weight": 0.02,
+      "fingerprint": "c549cb288c72bac90fc12ea95ce2a4b8ae933d2446cc4708c348d4063d6dc145"
+    },
+    "no_travel_time": {
+      "time_weight": 0.0,
+      "node_time_weight": 0.02,
+      "fingerprint": "9bc696878fb3d15fc874b99eb36fd92eafb3b958f65697d5ad3ebaeddcab3bad"
+    },
+    "no_node_time": {
+      "time_weight": 0.02,
+      "node_time_weight": 0.0,
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7"
+    },
+    "no_time": {
+      "time_weight": 0.0,
+      "node_time_weight": 0.0,
+      "fingerprint": "537d76fa85d4fcbbc2d361f06b22b75fd6aa462f26ff54a5a5f5aac03cf9dfd6"
+    }
+  },
+  "common_source_model_sha256": "7011c6327183ce4b4ec8f582f097e056b7883f7c24e632935de9a8ceb70a08e5",
+  "source_online_interactions": 120000,
+  "additional_interactions": 6000,
+  "total_online_interactions": 126000,
+  "this_stage_offline_updates": 0,
+  "production_code_unchanged": true
+}

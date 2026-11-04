@@ -1,0 +1,17 @@
+{
+  "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+  "method": "full",
+  "seed": 101,
+  "validation_task_ids": [
+    "uniform_r0_c49",
+    "weighted_r0_c49"
+  ],
+  "task_count": 2,
+  "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+  "training_interactions": 0,
+  "success_count": 2,
+  "mean_coverage": 1.0,
+  "model_sha256": "e15da1046cde8865ffd940de9eef2478ce2645e942bc21da6a5604632ad57de9",
+  "snapshot": "validation_models/step_000000000.pt",
+  "mean_complete_elapsed": 1119.3999999999999
+}

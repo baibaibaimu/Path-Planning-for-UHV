@@ -1,0 +1,25 @@
+{
+  "groups": {
+    "weight_10": {
+      "weight": 10.0,
+      "fingerprint": "c549cb288c72bac90fc12ea95ce2a4b8ae933d2446cc4708c348d4063d6dc145"
+    },
+    "weight_1": {
+      "weight": 1.0,
+      "fingerprint": "8ac9404bf7fc143fd894634e7461387f54f82401de18e5ace575db6f76b83e63"
+    },
+    "weight_0": {
+      "weight": 0.0,
+      "fingerprint": "9c4ebe251cdbd3a2cc992f278da26d6fe9d706152e74603ba4f67edfd79e7c32"
+    }
+  },
+  "baseline_reused": true,
+  "source_online_interactions": 120000,
+  "additional_interactions": 6000,
+  "total_online_interactions": 126000,
+  "baseline_output": "source/time_reward/outputs/full_time",
+  "new_groups": [
+    "weight_1",
+    "weight_0"
+  ]
+}

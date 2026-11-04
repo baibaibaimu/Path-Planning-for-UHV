@@ -1,0 +1,11 @@
+{
+  "additional_interactions": 128,
+  "pause_step": 73,
+  "network_optimizer_replay_rng_environment_exact": true,
+  "demonstration_pool_and_sampler_exact": true,
+  "source_and_refinement_records_exact": true,
+  "no_initialization_repeated": true,
+  "best_selection_exact": true,
+  "uncommitted_aliases_rolled_back": true,
+  "fingerprint": "6bec7687e126cd4c4480e4c4e4e3b044b93364beb8261a97ea7517b33befff10"
+}

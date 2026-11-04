@@ -1,0 +1,32 @@
+{
+  "weight_10": {
+    "validation_points": 7,
+    "complete_coverage_points": 7,
+    "initial_route_maintained_points": 7,
+    "slower_complete_points": [],
+    "first_incomplete_interaction": null
+  },
+  "weight_1": {
+    "validation_points": 7,
+    "complete_coverage_points": 7,
+    "initial_route_maintained_points": 5,
+    "slower_complete_points": [
+      {
+        "interactions": 2000,
+        "mean_elapsed": 6632.649999999969
+      },
+      {
+        "interactions": 4000,
+        "mean_elapsed": 5656.449999999979
+      }
+    ],
+    "first_incomplete_interaction": null
+  },
+  "weight_0": {
+    "validation_points": 7,
+    "complete_coverage_points": 2,
+    "initial_route_maintained_points": 2,
+    "slower_complete_points": [],
+    "first_incomplete_interaction": 2000
+  }
+}

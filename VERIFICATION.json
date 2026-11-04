@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-04",
+  "status": "passed",
+  "unit_tests": {
+    "passed": 346,
+    "command": "python -m pytest -q"
+  },
+  "real_training_smoke": {
+    "passed": true,
+    "additional_interactions": 128,
+    "configuration": "configs/smoke_time_reward.yaml",
+    "device": "cpu"
+  },
+  "saved_model_reproduction": {
+    "default_task_replays": 24,
+    "all_task_replays": 240,
+    "primary_assertions_passed": 132,
+    "historical_metric_and_route_comparisons": 960,
+    "differences": 0,
+    "device": "cpu",
+    "failure_results_preserved": true
+  },
+  "decision_granularity_smoke": {
+    "cpu": {
+      "passed": true,
+      "physical_cases": 2,
+      "raw_samples": 36,
+      "historical_timing_results_replaced": false
+    },
+    "cuda": {
+      "passed": true,
+      "physical_cases": 2,
+      "raw_samples": 18,
+      "historical_timing_results_replaced": false
+    }
+  },
+  "checkpoint_packaging": {
+    "metadata_paths_normalized": true,
+    "source_and_published_sha256_recorded": true,
+    "network_tensors_exactly_equal": true
+  },
+  "algorithm_source_modules": {
+    "count": 25,
+    "unchanged_from_trained_source": true
+  },
+  "notes": [
+    "Quick checks reran the existing saved weights; no complete new training was performed.",
+    "CPU/CUDA benchmark smoke checks validate the portable entry and route equivalence, not the historical 30-pair timing magnitudes."
+  ]
+}

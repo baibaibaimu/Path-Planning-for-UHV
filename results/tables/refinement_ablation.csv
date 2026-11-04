@@ -1,0 +1,3 @@
+refinement,mean_coverage_pct,mean_decisions,mean_elapsed_seconds,first_model_additional_interactions,best_additional_interactions,all_21_validation_points_complete,final_path_equals_initial,updates,continual_demonstration_samples
+True,100.0,135,1119.3999999999999,0,0,True,True,4751,304064
+False,100.0,145,1236.4000000000005,0,0,True,True,4751,304064

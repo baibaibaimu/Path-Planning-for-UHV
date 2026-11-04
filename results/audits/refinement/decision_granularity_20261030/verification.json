@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "all_timing_samples_verified": 780,
+  "paired_repeats": 30,
+  "distinct_measurement_sets": 13,
+  "unchanged_training_inputs": 97,
+  "experiment_source_files_verified": 6,
+  "physical_quantities_and_reward_terms_match": true,
+  "decisions_node": 135,
+  "decisions_grid": 603,
+  "alternation_and_all_raw_statistics_verified": true,
+  "training_performed": false
+}

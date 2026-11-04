@@ -1,0 +1,271 @@
+{
+  "regenerated_with_production_code": true,
+  "network_training_performed": false,
+  "generation_key": "a3320c6cde1c32389fd6e23f5a9f7450bf176d9c62a743116415a140d6c00c6e",
+  "tasks": {
+    "uniform_r0_c49": {
+      "steps": 135,
+      "elapsed": 1058.5,
+      "success": true,
+      "trace": [
+        {
+          "iteration": 1,
+          "edit": "reverse_cycle",
+          "old_steps": 145,
+          "new_steps": 143,
+          "old_elapsed": 1171.0,
+          "new_elapsed": 1145.5,
+          "old_return": 341.28000000000003,
+          "new_return": 342.89
+        },
+        {
+          "iteration": 2,
+          "edit": "move_cycle",
+          "old_steps": 143,
+          "new_steps": 143,
+          "old_elapsed": 1145.5,
+          "new_elapsed": 1139.5,
+          "old_return": 342.89,
+          "new_return": 343.01
+        },
+        {
+          "iteration": 3,
+          "edit": "move_cycle",
+          "old_steps": 143,
+          "new_steps": 143,
+          "old_elapsed": 1139.5,
+          "new_elapsed": 1136.5,
+          "old_return": 343.01,
+          "new_return": 343.07
+        },
+        {
+          "iteration": 4,
+          "edit": "remove_cycle",
+          "old_steps": 143,
+          "new_steps": 141,
+          "old_elapsed": 1136.5,
+          "new_elapsed": 1124.5,
+          "old_return": 343.07,
+          "new_return": 343.90999999999997
+        },
+        {
+          "iteration": 5,
+          "edit": "move_cycle",
+          "old_steps": 141,
+          "new_steps": 141,
+          "old_elapsed": 1124.5,
+          "new_elapsed": 1121.5,
+          "old_return": 343.90999999999997,
+          "new_return": 343.97
+        },
+        {
+          "iteration": 6,
+          "edit": "remove_cycle",
+          "old_steps": 141,
+          "new_steps": 139,
+          "old_elapsed": 1121.5,
+          "new_elapsed": 1103.5,
+          "old_return": 343.97,
+          "new_return": 345.33
+        },
+        {
+          "iteration": 7,
+          "edit": "move_cycle",
+          "old_steps": 139,
+          "new_steps": 139,
+          "old_elapsed": 1103.5,
+          "new_elapsed": 1100.5,
+          "old_return": 345.33,
+          "new_return": 345.39
+        },
+        {
+          "iteration": 8,
+          "edit": "remove_cycle",
+          "old_steps": 139,
+          "new_steps": 137,
+          "old_elapsed": 1100.5,
+          "new_elapsed": 1076.5,
+          "old_return": 345.39,
+          "new_return": 346.87
+        },
+        {
+          "iteration": 9,
+          "edit": "reverse_cycle",
+          "old_steps": 137,
+          "new_steps": 137,
+          "old_elapsed": 1076.5,
+          "new_elapsed": 1073.5,
+          "old_return": 346.87,
+          "new_return": 346.93
+        },
+        {
+          "iteration": 10,
+          "edit": "remove_cycle",
+          "old_steps": 137,
+          "new_steps": 135,
+          "old_elapsed": 1073.5,
+          "new_elapsed": 1064.5,
+          "old_return": 346.93,
+          "new_return": 347.71
+        },
+        {
+          "iteration": 11,
+          "edit": "reverse_cycle",
+          "old_steps": 135,
+          "new_steps": 135,
+          "old_elapsed": 1064.5,
+          "new_elapsed": 1061.5,
+          "old_return": 347.71,
+          "new_return": 347.77
+        },
+        {
+          "iteration": 12,
+          "edit": "reverse_cycle",
+          "old_steps": 135,
+          "new_steps": 135,
+          "old_elapsed": 1061.5,
+          "new_elapsed": 1058.5,
+          "old_return": 347.77,
+          "new_return": 347.83
+        }
+      ],
+      "candidate_evaluations": 1619,
+      "simulated_actions": 226839,
+      "candidate_limit": 256,
+      "iteration_limit": 12,
+      "generation_wall_seconds": 110.50143679999746
+    },
+    "weighted_r0_c49": {
+      "steps": 135,
+      "elapsed": 1180.2999999999997,
+      "success": true,
+      "trace": [
+        {
+          "iteration": 1,
+          "edit": "reverse_cycle",
+          "old_steps": 145,
+          "new_steps": 143,
+          "old_elapsed": 1301.800000000001,
+          "new_elapsed": 1274.5000000000007,
+          "old_return": 402.80400000000037,
+          "new_return": 404.6300000000004
+        },
+        {
+          "iteration": 2,
+          "edit": "move_cycle",
+          "old_steps": 143,
+          "new_steps": 143,
+          "old_elapsed": 1274.5000000000007,
+          "new_elapsed": 1268.5000000000007,
+          "old_return": 404.6300000000004,
+          "new_return": 404.75000000000034
+        },
+        {
+          "iteration": 3,
+          "edit": "move_cycle",
+          "old_steps": 143,
+          "new_steps": 143,
+          "old_elapsed": 1268.5000000000007,
+          "new_elapsed": 1265.5000000000007,
+          "old_return": 404.75000000000034,
+          "new_return": 404.8100000000004
+        },
+        {
+          "iteration": 4,
+          "edit": "remove_cycle",
+          "old_steps": 143,
+          "new_steps": 141,
+          "old_elapsed": 1265.5000000000007,
+          "new_elapsed": 1251.7000000000005,
+          "old_return": 404.8100000000004,
+          "new_return": 405.8660000000004
+        },
+        {
+          "iteration": 5,
+          "edit": "move_cycle",
+          "old_steps": 141,
+          "new_steps": 141,
+          "old_elapsed": 1251.7000000000005,
+          "new_elapsed": 1248.7000000000005,
+          "old_return": 405.8660000000004,
+          "new_return": 405.9260000000004
+        },
+        {
+          "iteration": 6,
+          "edit": "remove_cycle",
+          "old_steps": 141,
+          "new_steps": 139,
+          "old_elapsed": 1248.7000000000005,
+          "new_elapsed": 1228.9000000000003,
+          "old_return": 405.9260000000004,
+          "new_return": 407.5020000000004
+        },
+        {
+          "iteration": 7,
+          "edit": "move_cycle",
+          "old_steps": 139,
+          "new_steps": 139,
+          "old_elapsed": 1228.9000000000003,
+          "new_elapsed": 1225.9000000000003,
+          "old_return": 407.5020000000004,
+          "new_return": 407.56200000000024
+        },
+        {
+          "iteration": 8,
+          "edit": "remove_cycle",
+          "old_steps": 139,
+          "new_steps": 137,
+          "old_elapsed": 1225.9000000000003,
+          "new_elapsed": 1200.1,
+          "old_return": 407.56200000000024,
+          "new_return": 409.25800000000027
+        },
+        {
+          "iteration": 9,
+          "edit": "reverse_cycle",
+          "old_steps": 137,
+          "new_steps": 137,
+          "old_elapsed": 1200.1,
+          "new_elapsed": 1197.1,
+          "old_return": 409.25800000000027,
+          "new_return": 409.31800000000027
+        },
+        {
+          "iteration": 10,
+          "edit": "remove_cycle",
+          "old_steps": 137,
+          "new_steps": 135,
+          "old_elapsed": 1197.1,
+          "new_elapsed": 1186.3,
+          "old_return": 409.31800000000027,
+          "new_return": 410.31400000000025
+        },
+        {
+          "iteration": 11,
+          "edit": "reverse_cycle",
+          "old_steps": 135,
+          "new_steps": 135,
+          "old_elapsed": 1186.3,
+          "new_elapsed": 1183.2999999999997,
+          "old_return": 410.31400000000025,
+          "new_return": 410.3740000000002
+        },
+        {
+          "iteration": 12,
+          "edit": "reverse_cycle",
+          "old_steps": 135,
+          "new_steps": 135,
+          "old_elapsed": 1183.2999999999997,
+          "new_elapsed": 1180.2999999999997,
+          "old_return": 410.3740000000002,
+          "new_return": 410.43400000000037
+        }
+      ],
+      "candidate_evaluations": 1619,
+      "simulated_actions": 226839,
+      "candidate_limit": 256,
+      "iteration_limit": 12,
+      "generation_wall_seconds": 96.487308899872
+    }
+  }
+}

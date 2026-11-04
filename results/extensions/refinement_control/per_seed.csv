@@ -1,0 +1,6 @@
+method,seed,evaluations,successes,failures,success_rate_pct,conditional_elapsed
+astar_coverage,,20,20,0,100.0,1303.3799659863946
+dfs,,20,20,0,100.0,1510.0923809523817
+full,101,20,4,16,20.0,1332.0710884353743
+nearest,,20,20,0,100.0,1299.908367346939
+time_greedy,,20,20,0,100.0,1327.7504761904763

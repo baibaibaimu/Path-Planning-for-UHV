@@ -1,0 +1,3 @@
+method,seed,checkpoint_role,training_interactions,source_online_interactions,warm_start_behavior_updates,total_online_interactions,primary_tasks,primary_successes,primary_mean_coverage_pct,primary_mean_complete_elapsed,all_tasks,all_successes,all_mean_coverage_pct
+full,101,best_validation,0,100000,300,100000,2,2,100.0,1119.3999999999999,20,4,82.8930089057769
+full,101,final,20000,100000,300,120000,2,2,100.0,1119.3999999999999,20,4,78.7732014003105

@@ -1,0 +1,520 @@
+{
+  "source_model_unchanged": true,
+  "refinement_cache_unchanged": true,
+  "groups": {
+    "quick": {
+      "fingerprint": "442aca8467cd7be13791ba7e2a4e59176df7ddc0fde051bcafb322124dc4eae5",
+      "final_model_sha256": "7011c6327183ce4b4ec8f582f097e056b7883f7c24e632935de9a8ceb70a08e5",
+      "best_model_sha256": "2476f13fbf36e5dc10855ac0d5fd1af0d07d3287255459809fe99cca6dde8e8a",
+      "best_interactions": 0,
+      "additional_interactions": 20000,
+      "cumulative_online_interactions": 120000,
+      "source_online_interactions": 100000,
+      "initial_to_final_parameter_l2": 12.102698950093078,
+      "snapshots_reproduced": [
+        {
+          "interactions": 0,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 1000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 2000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 3000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 4000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 5000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 6000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 7000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 8000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 9000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 10000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 11000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 12000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 13000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 14000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 15000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 16000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 17000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 18000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 19000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        },
+        {
+          "interactions": 20000,
+          "successes": 2,
+          "steps": [
+            135,
+            135
+          ],
+          "mean_elapsed": 1119.3999999999999
+        }
+      ],
+      "final_and_best_all20_reproduced": true,
+      "final_primary": [
+        {
+          "task_id": "uniform_r0_c49",
+          "success": true,
+          "coverage": 1.0,
+          "steps": 135,
+          "elapsed": 1058.5
+        },
+        {
+          "task_id": "weighted_r0_c49",
+          "success": true,
+          "coverage": 1.0,
+          "steps": 135,
+          "elapsed": 1180.2999999999997
+        }
+      ],
+      "all20_successes": 4,
+      "all20_mean_coverage": 0.787732014003105
+    },
+    "control": {
+      "fingerprint": "978dfc7d2af833d173252e3e909abb4ac6749ec9dbf22ecc41ba24616281cc92",
+      "final_model_sha256": "add2e9b233a98a558b723158ef5cec63f21df2aa1daf51d3ad7d25a8c368e7d5",
+      "best_model_sha256": "10a8d2fc3bd7b88b93f15eb9c4c905ee6da3e4de60ab0a14fdac9fe9f3feaf2e",
+      "best_interactions": 0,
+      "additional_interactions": 20000,
+      "cumulative_online_interactions": 120000,
+      "source_online_interactions": 100000,
+      "initial_to_final_parameter_l2": 11.020468296257155,
+      "snapshots_reproduced": [
+        {
+          "interactions": 0,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 1000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 2000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 3000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 4000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 5000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 6000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 7000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 8000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 9000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 10000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 11000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 12000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 13000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 14000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 15000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 16000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 17000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 18000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 19000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        },
+        {
+          "interactions": 20000,
+          "successes": 2,
+          "steps": [
+            145,
+            145
+          ],
+          "mean_elapsed": 1236.4000000000005
+        }
+      ],
+      "final_and_best_all20_reproduced": true,
+      "final_primary": [
+        {
+          "task_id": "uniform_r0_c49",
+          "success": true,
+          "coverage": 1.0,
+          "steps": 145,
+          "elapsed": 1171.0
+        },
+        {
+          "task_id": "weighted_r0_c49",
+          "success": true,
+          "coverage": 1.0,
+          "steps": 145,
+          "elapsed": 1301.800000000001
+        }
+      ],
+      "all20_successes": 4,
+      "all20_mean_coverage": 0.7776095049387531
+    }
+  },
+  "input_sha256": {
+    "outputs/quick/runs/full/seed_101/validation_models/step_000000000.pt": "2476f13fbf36e5dc10855ac0d5fd1af0d07d3287255459809fe99cca6dde8e8a",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000001000.pt": "682c0cd051dc32e29470366688e1b77745158e4aff65c6df263e731194349400",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000002000.pt": "a37871a60a559838146265752a3c0285ef61c9f4ab2702b7ff81666f0effa12d",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000003000.pt": "54c525f833cc1dbd2d61a4fd694af11a0939830d7fc5540290d3c6d91e562cf0",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000004000.pt": "5ac8be6e09048217dfb407ea54059f9427d20693607b6db245d3d632c9848691",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000005000.pt": "c56462974cd902df65cae95df83bfbf3b4c54ab997c4e8bc04bf8090972dc437",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000006000.pt": "b15b73b745d55e17452deccf887e070e252e19756cd2a477d5cc9eca3946a55d",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000007000.pt": "0ee34775397514e2c329ecb14ed08255b08ecfa5bbda13cc708e7882c2bb3459",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000008000.pt": "6ec97fa26726eb9291110635084e0c83b4d7cd32cc4854be156ac4598256a27f",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000009000.pt": "85ac48ff3ef247707172c539d81d7f81cfd65601b0c1428a11cda6eb049f2a67",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000010000.pt": "5d9e51a351b618975a11e363265fb47af7f5801f19fc36512b49d4b39fc9bc2a",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000011000.pt": "5c425f39370986d3e8a3a696e536190f47df3bbdb1d172058246b3b3d9995595",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000012000.pt": "a8968ae6fb3747592832b5b31e952162a39fea864053003ba9af4f4609696a00",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000013000.pt": "fcb2bb2f36bae4df43185033396a4b6f7e84ffdd1b50004027a5c3043dbfe828",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000014000.pt": "ddbb7a3388bf8502144603ddfbe0a0472edae4df8101c5335d0604009901e1d4",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000015000.pt": "ac02c8bbafe7fcf50b27bb3cea68b431aa7848e3105ae8001011f875f37d8b1c",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000016000.pt": "a361e548ff56c17f00de5837265e654bf13628a3bb04f2fd3e6fa25063074d58",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000017000.pt": "6305d97e708ae1eb61531cf19450a1462d25c28b42f4402623ee6f6174445004",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000018000.pt": "e7bdbfed7a1b3909fcab30e0d5a3ec0a735a21f70411ca88c75e1b14c3afd8f6",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000019000.pt": "5cc4286f302921cf7212f3bf1ac183b011cd0ab8349e79226186ca20fa096b56",
+    "outputs/quick/runs/full/seed_101/validation_models/step_000020000.pt": "f8eb224df3e0c43fb11dcb5acc1b40e746f4dc08b393a0d8f2ed8e5444a8a7d9",
+    "outputs/quick/runs/full/seed_101/complete.json": "57f1c149e31113d06d596044a1e03d688c409f0f65051fedd3b84701c2d83b93",
+    "outputs/quick/runs/full/seed_101/initialization.json": "5aa88c7cc7a8a5ee6bf2fd1950c41378e590106e56ff60a0a1584bebfe021318",
+    "outputs/quick/runs/full/seed_101/initial_validation.json": "c63e88e3ba8da9b9fe74490b0726244fe19f877acf5304f7b529358af072cc69",
+    "outputs/quick/runs/full/seed_101/trajectory_refinement.json": "a61346ab6d8d8d40e6fbad3417eb5e9181428747b2d1eb6ae154d4f6832c7014",
+    "outputs/quick/runs/full/seed_101/demonstrations.json": "a2e1f5d0e0fb4088f5e433a57f1bf67bbec0aac861b9324ef0bc407c8f400f76",
+    "outputs/quick/runs/full/seed_101/run_config.json": "aacd19bc2a82c95eaa1c70e5c3b4fdfe47b7380f681667b689d64f8db91e491f",
+    "outputs/quick/runs/full/seed_101/training_episodes.jsonl": "065ac55420bf295752ab3b7e4f467e079cf5dee8cb7180cab7684dc5f7b53127",
+    "outputs/quick/runs/full/seed_101/training_updates.jsonl": "08d2930fc8568c6a18cf7a7508fb88694d1be712732f383a969622e56c996dda",
+    "outputs/quick/runs/full/seed_101/validation.jsonl": "909256ac5ed292da8700031fbed1e8c565e7bd7ca777c9afa124ae0f12d859b8",
+    "outputs/quick/runs/full/seed_101/final_model.pt": "7011c6327183ce4b4ec8f582f097e056b7883f7c24e632935de9a8ceb70a08e5",
+    "outputs/quick/runs/full/seed_101/best_model.pt": "2476f13fbf36e5dc10855ac0d5fd1af0d07d3287255459809fe99cca6dde8e8a",
+    "outputs/quick/runs/full/seed_101/best_model.json": "c83ccda0ec477657e314cfef71564380d404efa6c2f26821d5812ad4c179dd6b",
+    "outputs/quick/runs/full/seed_101/validation_models.json": "ca54743e330ebca322f6e57ecf5f8edd7b28aa99edd0015ae14bb021074a7e24",
+    "outputs/quick/evaluations.jsonl": "035fcd395d9157dc704760f4bfb6df155727ca7f05400334c1c523e8dbd83a51",
+    "outputs/quick/best_evaluations.jsonl": "f7e7c8ade8dc318b8193699d1c198880165075df12f7c083b8c49ff8c463cff4",
+    "outputs/control/runs/full/seed_101/validation_models/step_000000000.pt": "10a8d2fc3bd7b88b93f15eb9c4c905ee6da3e4de60ab0a14fdac9fe9f3feaf2e",
+    "outputs/control/runs/full/seed_101/validation_models/step_000001000.pt": "d9af015c02782521a616f76ff6574f32faeb444e22ab963f99986aa78d646e37",
+    "outputs/control/runs/full/seed_101/validation_models/step_000002000.pt": "36d385c4206b776da2d1507b22c41e3d6a572dbdd49c97c4b226d6fce47a64a2",
+    "outputs/control/runs/full/seed_101/validation_models/step_000003000.pt": "05538e0f1ac4bcc60509ffd53390701c80ac98b7aaafb576f9fa3899e1c31a11",
+    "outputs/control/runs/full/seed_101/validation_models/step_000004000.pt": "77f1d763105afc81eab2f6f4d5bb4e129599db0dc4bb26cb2fc4b2f70061a9d0",
+    "outputs/control/runs/full/seed_101/validation_models/step_000005000.pt": "f10dcd1ab3bcbfb6c0d0052155e0a598737db3eb12972d0a08ff686af2d41618",
+    "outputs/control/runs/full/seed_101/validation_models/step_000006000.pt": "a37f70fbf036a46e373b36e4bac362f74645ab74d172420221c59498a0d726b9",
+    "outputs/control/runs/full/seed_101/validation_models/step_000007000.pt": "3edd7e68695174ada7487db5257b0a599a0e5552957bbaa6d0661587910f752e",
+    "outputs/control/runs/full/seed_101/validation_models/step_000008000.pt": "fa62f89653224a3af936ef0251d8de918b6e587e0d13d9a832e86a5d8d2a7667",
+    "outputs/control/runs/full/seed_101/validation_models/step_000009000.pt": "79badb1e1bbf0a08ab35c5f87a6491a3715c4544118bdc34f200c1a0222a52c5",
+    "outputs/control/runs/full/seed_101/validation_models/step_000010000.pt": "86f8de57e2c3c9050028fa1bdcae31e9dd38dea115a8ee77c75ad591ed6ef337",
+    "outputs/control/runs/full/seed_101/validation_models/step_000011000.pt": "d44a6b35322c1b31282cf57c8e8bd1d70e7f1a6886cd228f8e12049e3ed80b43",
+    "outputs/control/runs/full/seed_101/validation_models/step_000012000.pt": "09acfd5d59312ccef0796467b14ac52c49da4de8f8b2050390040c550dfad64c",
+    "outputs/control/runs/full/seed_101/validation_models/step_000013000.pt": "2884c6e02a3e858120e79d44d56279d9c1f19c75ec9bc0b1f8cda67642ed2871",
+    "outputs/control/runs/full/seed_101/validation_models/step_000014000.pt": "3d15ca6e0602b0b0927319af996fcb4a2b86e0da93d6e61b6552d7007e324f6c",
+    "outputs/control/runs/full/seed_101/validation_models/step_000015000.pt": "5e993846109f2174c55ce5ce461689f7da0a21a458467adb0c2fe023f884577b",
+    "outputs/control/runs/full/seed_101/validation_models/step_000016000.pt": "6a1a3a8a174f49ca0fd62fbda6cad91d78b13279be885e21eb203c6cb5e79804",
+    "outputs/control/runs/full/seed_101/validation_models/step_000017000.pt": "e5d8ed966997af3394a78445229529092a05761adeb57cf98c7739e2f9612471",
+    "outputs/control/runs/full/seed_101/validation_models/step_000018000.pt": "c1a95828f7468a1875af024dc84efceeb373fa662bfd70d975e10d7a93fdb3ef",
+    "outputs/control/runs/full/seed_101/validation_models/step_000019000.pt": "26e77e088787cac24bfba9a93573c47336ee48fb937a7a0cf02cb73647caedd4",
+    "outputs/control/runs/full/seed_101/validation_models/step_000020000.pt": "2ffc1a9b5e4ad90e307a249189acdd37c48816d349fd93b4c01d3a0ec946f100",
+    "outputs/control/runs/full/seed_101/complete.json": "b73596a1038fe28e474d13666c4768b1d5cbe57c3b3a4f37e8cdd6ae0edbd26d",
+    "outputs/control/runs/full/seed_101/initialization.json": "4450746cb0898b6b583a345381be2ed39c2686adbf581f7c552ee44bb54849f0",
+    "outputs/control/runs/full/seed_101/initial_validation.json": "d5769845f455a263415be5e74ba7d4a6debb82a0488986697954b49b26130cbd",
+    "outputs/control/runs/full/seed_101/trajectory_refinement.json": "3a0f98ad9034bae83d4e9ac42e670e219da17149e9cfa4fcf4bbddd9efcd07aa",
+    "outputs/control/runs/full/seed_101/demonstrations.json": "cd0096338ec60190e548e2870687b0ed9f51550108a0720f5f1f150b2150f534",
+    "outputs/control/runs/full/seed_101/run_config.json": "c59723105e9f9ccebe5a79d00641103aa2783339d96076ff0057f2fe9a758bd8",
+    "outputs/control/runs/full/seed_101/training_episodes.jsonl": "9b25bdacb9b1f0d5550fc496e55e7c5f218e8443eeeb75b4ef08508fe64c0465",
+    "outputs/control/runs/full/seed_101/training_updates.jsonl": "dfe54fa6e1f2aba972c6051b0d31ccbe18d5021919d44910e577239ed35c6882",
+    "outputs/control/runs/full/seed_101/validation.jsonl": "1d3adea144e09e8e9ec195cc7d47a9b247c5a4df480c94d672c7543a1832a1d2",
+    "outputs/control/runs/full/seed_101/final_model.pt": "add2e9b233a98a558b723158ef5cec63f21df2aa1daf51d3ad7d25a8c368e7d5",
+    "outputs/control/runs/full/seed_101/best_model.pt": "10a8d2fc3bd7b88b93f15eb9c4c905ee6da3e4de60ab0a14fdac9fe9f3feaf2e",
+    "outputs/control/runs/full/seed_101/best_model.json": "3ada3e39ddb24cac2698a065d84103ba19cfad4ff995e9fc0830595a854b4408",
+    "outputs/control/runs/full/seed_101/validation_models.json": "dcb44217ad71364c12e3db5cde992858deb2257c76cbffe5bc6afd06355e2022",
+    "outputs/control/evaluations.jsonl": "cc40516d82c90e7e32492e5c66755f0e4b3bcc0e0e205773db2ba809b9b6a2f9",
+    "outputs/control/best_evaluations.jsonl": "7b50928664adde8ecb5ca24b2cdc651b39fa9cb8cb94e391ab96bbde69b0d5e5"
+  }
+}

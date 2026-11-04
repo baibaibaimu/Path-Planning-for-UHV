@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "weight": 0,
+  "steps": 128,
+  "pause_step": 73,
+  "updates": 57,
+  "source_online_interactions": 120000,
+  "cumulative_online_interactions": 120128,
+  "raw_demonstrations": 270,
+  "active_demonstration_pool": false,
+  "demonstration_samples": 0,
+  "exact_network_optimizer_replay_rng_environment": true,
+  "exact_best_selection": true,
+  "no_repeated_initialization": true,
+  "fingerprint": "3b9460f7b8e716c9947cc8cd98037f3f2707f03bbefc86e4ce733eceea73a9ae"
+}

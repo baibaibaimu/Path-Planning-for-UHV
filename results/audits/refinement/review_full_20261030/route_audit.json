@@ -1,0 +1,751 @@
+{
+  "quick": {
+    "recorded_evaluation_routes_replayed": 120,
+    "auxiliary_routes_replayed": 8,
+    "evaluation_mirror_records_verified": 120,
+    "primary_methods": {
+      "astar_coverage": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1184.95,
+          "mean_steps": 134.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 134,
+            "elapsed": 1124.5,
+            "distance": 589.0,
+            "moving": 589.0,
+            "cleaning": 590.0,
+            "overlap": 294.5,
+            "node_time": 240.0,
+            "work_area": 590.0,
+            "repeated_area": 236.0,
+            "cell_steps": 589.0,
+            "episode_return": 347.91
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 134,
+            "elapsed": 1245.4,
+            "distance": 589.0,
+            "moving": 589.0,
+            "cleaning": 710.8999999999984,
+            "overlap": 294.5,
+            "node_time": 240.0,
+            "work_area": 710.8999999999984,
+            "repeated_area": 286.70000000000005,
+            "cell_steps": 589.0,
+            "episode_return": 410.62199999999984
+          }
+        ]
+      },
+      "dfs": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1426.4500000000014,
+          "mean_steps": 154.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 154,
+            "elapsed": 1357.0,
+            "distance": 668.0,
+            "moving": 668.0,
+            "cleaning": 669.0,
+            "overlap": 334.0,
+            "node_time": 354.0,
+            "work_area": 669.0,
+            "repeated_area": 315.0,
+            "cell_steps": 668.0,
+            "episode_return": 335.36
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 154,
+            "elapsed": 1495.9000000000028,
+            "distance": 668.0,
+            "moving": 668.0,
+            "cleaning": 807.8999999999977,
+            "overlap": 334.0,
+            "node_time": 354.0,
+            "work_area": 807.8999999999977,
+            "repeated_area": 383.6999999999998,
+            "cell_steps": 668.0,
+            "episode_return": 395.91200000000015
+          }
+        ]
+      },
+      "full": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1119.3999999999999,
+          "mean_steps": 135.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 135,
+            "elapsed": 1058.5,
+            "distance": 603.0,
+            "moving": 603.0,
+            "cleaning": 604.0,
+            "overlap": 301.5,
+            "node_time": 153.0,
+            "work_area": 604.0,
+            "repeated_area": 250.0,
+            "cell_steps": 603.0,
+            "episode_return": 347.83
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 135,
+            "elapsed": 1180.2999999999997,
+            "distance": 603.0,
+            "moving": 603.0,
+            "cleaning": 725.7999999999982,
+            "overlap": 301.5,
+            "node_time": 153.0,
+            "work_area": 725.7999999999982,
+            "repeated_area": 301.60000000000014,
+            "cell_steps": 603.0,
+            "episode_return": 410.43400000000037
+          }
+        ]
+      },
+      "nearest": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1171.7500000000002,
+          "mean_steps": 131.5
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 130,
+            "elapsed": 1090.0,
+            "distance": 570.0,
+            "moving": 570.0,
+            "cleaning": 571.0,
+            "overlap": 285.0,
+            "node_time": 234.0,
+            "work_area": 571.0,
+            "repeated_area": 217.0,
+            "cell_steps": 570.0,
+            "episode_return": 350.5
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 133,
+            "elapsed": 1253.5000000000005,
+            "distance": 581.0,
+            "moving": 581.0,
+            "cleaning": 701.9999999999983,
+            "overlap": 290.5,
+            "node_time": 261.0,
+            "work_area": 701.9999999999983,
+            "repeated_area": 277.8000000000001,
+            "cell_steps": 581.0,
+            "episode_return": 411.34999999999985
+          }
+        ]
+      },
+      "time_greedy": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1236.4000000000005,
+          "mean_steps": 145.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1171.0,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 647.0,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 647.0,
+            "repeated_area": 293.0,
+            "cell_steps": 646.0,
+            "episode_return": 341.28000000000003
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1301.800000000001,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 777.7999999999979,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 777.7999999999979,
+            "repeated_area": 353.5999999999999,
+            "cell_steps": 646.0,
+            "episode_return": 402.80400000000037
+          }
+        ]
+      }
+    },
+    "primary_final_best_initial_routes_identical": true,
+    "primary_route_comparison": {
+      "uniform_r0_c49": {
+        "initial_final_identical": true,
+        "initial_best_identical": true,
+        "initial_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9",
+        "final_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9",
+        "best_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9"
+      },
+      "weighted_r0_c49": {
+        "initial_final_identical": true,
+        "initial_best_identical": true,
+        "initial_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9",
+        "final_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9",
+        "best_route_sha256": "d4c31be2d8870bf2092065607198619b8912a52a166ced983e4b132d4bedccb9"
+      }
+    },
+    "final_extension": {
+      "evaluations": 18,
+      "successes": 2,
+      "mean_coverage_pct": 76.41466822256722,
+      "mean_elapsed": 4873.857331821616,
+      "mean_steps": 548.3333333333334
+    },
+    "final_all20": {
+      "evaluations": 20,
+      "successes": 4,
+      "mean_coverage_pct": 78.7732014003105,
+      "mean_elapsed": 4498.411598639454,
+      "mean_steps": 507.0
+    },
+    "best_extension": {
+      "evaluations": 18,
+      "successes": 2,
+      "mean_coverage_pct": 80.99223211752987,
+      "mean_elapsed": 5335.034051398329,
+      "mean_steps": 548.3333333333334
+    },
+    "best_all20": {
+      "evaluations": 20,
+      "successes": 4,
+      "mean_coverage_pct": 82.8930089057769,
+      "mean_elapsed": 4913.470646258496,
+      "mean_steps": 507.0
+    },
+    "end_reason_counts": {
+      "full_coverage": 4,
+      "episode_step_limit": 16
+    }
+  },
+  "control": {
+    "recorded_evaluation_routes_replayed": 120,
+    "auxiliary_routes_replayed": 8,
+    "evaluation_mirror_records_verified": 120,
+    "primary_methods": {
+      "astar_coverage": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1184.95,
+          "mean_steps": 134.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 134,
+            "elapsed": 1124.5,
+            "distance": 589.0,
+            "moving": 589.0,
+            "cleaning": 590.0,
+            "overlap": 294.5,
+            "node_time": 240.0,
+            "work_area": 590.0,
+            "repeated_area": 236.0,
+            "cell_steps": 589.0,
+            "episode_return": 347.91
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 134,
+            "elapsed": 1245.4,
+            "distance": 589.0,
+            "moving": 589.0,
+            "cleaning": 710.8999999999984,
+            "overlap": 294.5,
+            "node_time": 240.0,
+            "work_area": 710.8999999999984,
+            "repeated_area": 286.70000000000005,
+            "cell_steps": 589.0,
+            "episode_return": 410.62199999999984
+          }
+        ]
+      },
+      "dfs": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1426.4500000000014,
+          "mean_steps": 154.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 154,
+            "elapsed": 1357.0,
+            "distance": 668.0,
+            "moving": 668.0,
+            "cleaning": 669.0,
+            "overlap": 334.0,
+            "node_time": 354.0,
+            "work_area": 669.0,
+            "repeated_area": 315.0,
+            "cell_steps": 668.0,
+            "episode_return": 335.36
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 154,
+            "elapsed": 1495.9000000000028,
+            "distance": 668.0,
+            "moving": 668.0,
+            "cleaning": 807.8999999999977,
+            "overlap": 334.0,
+            "node_time": 354.0,
+            "work_area": 807.8999999999977,
+            "repeated_area": 383.6999999999998,
+            "cell_steps": 668.0,
+            "episode_return": 395.91200000000015
+          }
+        ]
+      },
+      "full": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1236.4000000000005,
+          "mean_steps": 145.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1171.0,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 647.0,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 647.0,
+            "repeated_area": 293.0,
+            "cell_steps": 646.0,
+            "episode_return": 341.28000000000003
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1301.800000000001,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 777.7999999999979,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 777.7999999999979,
+            "repeated_area": 353.5999999999999,
+            "cell_steps": 646.0,
+            "episode_return": 402.80400000000037
+          }
+        ]
+      },
+      "nearest": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1171.7500000000002,
+          "mean_steps": 131.5
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 130,
+            "elapsed": 1090.0,
+            "distance": 570.0,
+            "moving": 570.0,
+            "cleaning": 571.0,
+            "overlap": 285.0,
+            "node_time": 234.0,
+            "work_area": 571.0,
+            "repeated_area": 217.0,
+            "cell_steps": 570.0,
+            "episode_return": 350.5
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 133,
+            "elapsed": 1253.5000000000005,
+            "distance": 581.0,
+            "moving": 581.0,
+            "cleaning": 701.9999999999983,
+            "overlap": 290.5,
+            "node_time": 261.0,
+            "work_area": 701.9999999999983,
+            "repeated_area": 277.8000000000001,
+            "cell_steps": 581.0,
+            "episode_return": 411.34999999999985
+          }
+        ]
+      },
+      "time_greedy": {
+        "summary": {
+          "evaluations": 2,
+          "successes": 2,
+          "mean_coverage_pct": 100.0,
+          "mean_elapsed": 1236.4000000000005,
+          "mean_steps": 145.0
+        },
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1171.0,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 647.0,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 647.0,
+            "repeated_area": 293.0,
+            "cell_steps": 646.0,
+            "episode_return": 341.28000000000003
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "success": true,
+            "coverage": 1.0,
+            "steps": 145,
+            "elapsed": 1301.800000000001,
+            "distance": 646.0,
+            "moving": 646.0,
+            "cleaning": 777.7999999999979,
+            "overlap": 323.0,
+            "node_time": 201.0,
+            "work_area": 777.7999999999979,
+            "repeated_area": 353.5999999999999,
+            "cell_steps": 646.0,
+            "episode_return": 402.80400000000037
+          }
+        ]
+      }
+    },
+    "primary_final_best_initial_routes_identical": true,
+    "primary_route_comparison": {
+      "uniform_r0_c49": {
+        "initial_final_identical": true,
+        "initial_best_identical": true,
+        "initial_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981",
+        "final_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981",
+        "best_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981"
+      },
+      "weighted_r0_c49": {
+        "initial_final_identical": true,
+        "initial_best_identical": true,
+        "initial_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981",
+        "final_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981",
+        "best_route_sha256": "9a93fe20145e80ada20e61ce67d04d8605313cbeacb4eeaaf9acda567346e981"
+      }
+    },
+    "final_extension": {
+      "evaluations": 18,
+      "successes": 2,
+      "mean_coverage_pct": 75.28994499319481,
+      "mean_elapsed": 5027.891118669687,
+      "mean_steps": 549.4444444444445
+    },
+    "final_all20": {
+      "evaluations": 20,
+      "successes": 4,
+      "mean_coverage_pct": 77.76095049387533,
+      "mean_elapsed": 4648.742006802719,
+      "mean_steps": 509.0
+    },
+    "best_extension": {
+      "evaluations": 18,
+      "successes": 2,
+      "mean_coverage_pct": 54.1973209450957,
+      "mean_elapsed": 5424.515797430081,
+      "mean_steps": 549.4444444444445
+    },
+    "best_all20": {
+      "evaluations": 20,
+      "successes": 4,
+      "mean_coverage_pct": 58.77758885058613,
+      "mean_elapsed": 5005.704217687073,
+      "mean_steps": 509.0
+    },
+    "end_reason_counts": {
+      "full_coverage": 4,
+      "episode_step_limit": 16
+    }
+  },
+  "time_decomposition": {
+    "formula": "elapsed = moving + cleaning - overlap + node_time",
+    "savings_formula": "reference elapsed - refined elapsed = moving saved + cleaning saved + overlap contribution + node time saved",
+    "references": {
+      "control": {
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "elapsed_saved": 112.5,
+            "moving_saved": 43.0,
+            "cleaning_saved": 43.0,
+            "overlap_difference": 21.5,
+            "overlap_contribution": -21.5,
+            "node_time_saved": 48.0,
+            "distance_reduction": 43.0,
+            "repeated_area_reduction": 43.0
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "elapsed_saved": 121.50000000000136,
+            "moving_saved": 43.0,
+            "cleaning_saved": 51.99999999999966,
+            "overlap_difference": 21.5,
+            "overlap_contribution": -21.5,
+            "node_time_saved": 48.0,
+            "distance_reduction": 43.0,
+            "repeated_area_reduction": 51.99999999999977
+          }
+        ],
+        "mean": {
+          "elapsed_saved": 117.00000000000068,
+          "moving_saved": 43.0,
+          "cleaning_saved": 47.49999999999983,
+          "overlap_difference": 21.5,
+          "overlap_contribution": -21.5,
+          "node_time_saved": 48.0,
+          "distance_reduction": 43.0,
+          "repeated_area_reduction": 47.499999999999886
+        }
+      },
+      "nearest": {
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "elapsed_saved": 31.5,
+            "moving_saved": -33.0,
+            "cleaning_saved": -33.0,
+            "overlap_difference": -16.5,
+            "overlap_contribution": 16.5,
+            "node_time_saved": 81.0,
+            "distance_reduction": -33.0,
+            "repeated_area_reduction": -33.0
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "elapsed_saved": 73.20000000000073,
+            "moving_saved": -22.0,
+            "cleaning_saved": -23.799999999999955,
+            "overlap_difference": -11.0,
+            "overlap_contribution": 11.0,
+            "node_time_saved": 108.0,
+            "distance_reduction": -22.0,
+            "repeated_area_reduction": -23.80000000000001
+          }
+        ],
+        "mean": {
+          "elapsed_saved": 52.350000000000364,
+          "moving_saved": -27.5,
+          "cleaning_saved": -28.399999999999977,
+          "overlap_difference": -13.75,
+          "overlap_contribution": 13.75,
+          "node_time_saved": 94.5,
+          "distance_reduction": -27.5,
+          "repeated_area_reduction": -28.400000000000006
+        }
+      },
+      "astar_coverage": {
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "elapsed_saved": 66.0,
+            "moving_saved": -14.0,
+            "cleaning_saved": -14.0,
+            "overlap_difference": -7.0,
+            "overlap_contribution": 7.0,
+            "node_time_saved": 87.0,
+            "distance_reduction": -14.0,
+            "repeated_area_reduction": -14.0
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "elapsed_saved": 65.10000000000036,
+            "moving_saved": -14.0,
+            "cleaning_saved": -14.899999999999864,
+            "overlap_difference": -7.0,
+            "overlap_contribution": 7.0,
+            "node_time_saved": 87.0,
+            "distance_reduction": -14.0,
+            "repeated_area_reduction": -14.900000000000091
+          }
+        ],
+        "mean": {
+          "elapsed_saved": 65.55000000000018,
+          "moving_saved": -14.0,
+          "cleaning_saved": -14.449999999999932,
+          "overlap_difference": -7.0,
+          "overlap_contribution": 7.0,
+          "node_time_saved": 87.0,
+          "distance_reduction": -14.0,
+          "repeated_area_reduction": -14.450000000000045
+        }
+      },
+      "time_greedy": {
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "elapsed_saved": 112.5,
+            "moving_saved": 43.0,
+            "cleaning_saved": 43.0,
+            "overlap_difference": 21.5,
+            "overlap_contribution": -21.5,
+            "node_time_saved": 48.0,
+            "distance_reduction": 43.0,
+            "repeated_area_reduction": 43.0
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "elapsed_saved": 121.50000000000136,
+            "moving_saved": 43.0,
+            "cleaning_saved": 51.99999999999966,
+            "overlap_difference": 21.5,
+            "overlap_contribution": -21.5,
+            "node_time_saved": 48.0,
+            "distance_reduction": 43.0,
+            "repeated_area_reduction": 51.99999999999977
+          }
+        ],
+        "mean": {
+          "elapsed_saved": 117.00000000000068,
+          "moving_saved": 43.0,
+          "cleaning_saved": 47.49999999999983,
+          "overlap_difference": 21.5,
+          "overlap_contribution": -21.5,
+          "node_time_saved": 48.0,
+          "distance_reduction": 43.0,
+          "repeated_area_reduction": 47.499999999999886
+        }
+      },
+      "dfs": {
+        "tasks": [
+          {
+            "task_id": "uniform_r0_c49",
+            "elapsed_saved": 298.5,
+            "moving_saved": 65.0,
+            "cleaning_saved": 65.0,
+            "overlap_difference": 32.5,
+            "overlap_contribution": -32.5,
+            "node_time_saved": 201.0,
+            "distance_reduction": 65.0,
+            "repeated_area_reduction": 65.0
+          },
+          {
+            "task_id": "weighted_r0_c49",
+            "elapsed_saved": 315.6000000000031,
+            "moving_saved": 65.0,
+            "cleaning_saved": 82.09999999999945,
+            "overlap_difference": 32.5,
+            "overlap_contribution": -32.5,
+            "node_time_saved": 201.0,
+            "distance_reduction": 65.0,
+            "repeated_area_reduction": 82.09999999999968
+          }
+        ],
+        "mean": {
+          "elapsed_saved": 307.05000000000155,
+          "moving_saved": 65.0,
+          "cleaning_saved": 73.54999999999973,
+          "overlap_difference": 32.5,
+          "overlap_contribution": -32.5,
+          "node_time_saved": 201.0,
+          "distance_reduction": 65.0,
+          "repeated_area_reduction": 73.54999999999984
+        }
+      }
+    }
+  },
+  "verification": {
+    "total_routes_physically_replayed": 256,
+    "duplicate_evaluation_mirror_records_verified": 240,
+    "all_action_slots_legal": true,
+    "all_recorded_physical_fields_matched": true,
+    "baseline_physical_results_identical_across_groups": true,
+    "input_sha256": {
+      "outputs/quick/evaluations.jsonl": "035fcd395d9157dc704760f4bfb6df155727ca7f05400334c1c523e8dbd83a51",
+      "outputs/quick/best_evaluations.jsonl": "f7e7c8ade8dc318b8193699d1c198880165075df12f7c083b8c49ff8c463cff4",
+      "outputs/quick/runs/full/seed_101/initial_validation.json": "c63e88e3ba8da9b9fe74490b0726244fe19f877acf5304f7b529358af072cc69",
+      "outputs/quick/runs/full/seed_101/demonstrations.json": "a2e1f5d0e0fb4088f5e433a57f1bf67bbec0aac861b9324ef0bc407c8f400f76",
+      "outputs/quick/runs/full/seed_101/trajectory_refinement.json": "a61346ab6d8d8d40e6fbad3417eb5e9181428747b2d1eb6ae154d4f6832c7014",
+      "outputs/control/evaluations.jsonl": "cc40516d82c90e7e32492e5c66755f0e4b3bcc0e0e205773db2ba809b9b6a2f9",
+      "outputs/control/best_evaluations.jsonl": "7b50928664adde8ecb5ca24b2cdc651b39fa9cb8cb94e391ab96bbde69b0d5e5",
+      "outputs/control/runs/full/seed_101/initial_validation.json": "d5769845f455a263415be5e74ba7d4a6debb82a0488986697954b49b26130cbd",
+      "outputs/control/runs/full/seed_101/demonstrations.json": "cd0096338ec60190e548e2870687b0ed9f51550108a0720f5f1f150b2150f534",
+      "outputs/control/runs/full/seed_101/trajectory_refinement.json": "3a0f98ad9034bae83d4e9ac42e670e219da17149e9cfa4fcf4bbddd9efcd07aa"
+    },
+    "network_training_performed": false,
+    "production_code_modified": false
+  }
+}

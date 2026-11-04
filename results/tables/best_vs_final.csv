@@ -1,0 +1,10 @@
+run,best_interactions,best_successes,best_mean_coverage_pct,best_mean_complete_elapsed,final_successes,final_mean_coverage_pct,final_mean_complete_elapsed,best_final_metrics_identical,reused_run
+refinement,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+refinement_control,0,2,100.0,1236.4000000000005,2,100.0,1236.4000000000005,True,False
+time_reward_full,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+time_reward_no_travel,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+time_reward_no_node,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+time_reward_no_time,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+demo_weight_10,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,True
+demo_weight_1,0,2,100.0,1119.3999999999999,2,100.0,1119.3999999999999,True,False
+demo_weight_0,0,2,100.0,1119.3999999999999,0,51.683727694803416,,False,False

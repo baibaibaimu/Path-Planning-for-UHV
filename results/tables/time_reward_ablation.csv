@@ -1,0 +1,5 @@
+group,label,time_weight,node_time_weight,tasks,successes,mean_coverage_pct,mean_complete_elapsed,mean_repeated_area,mean_distance,mean_node_time,best_additional_interactions,validation_points,all_validation_paths_unchanged,uniform_decisions,weighted_decisions
+full_time,完整时间奖励,0.02,0.02,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,7,True,135,135
+no_travel_time,去常规时间惩罚,0.0,0.02,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,7,True,135,135
+no_node_time,去节点时间惩罚,0.02,0.0,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,7,True,135,135
+no_time,去全部时间惩罚,0.0,0.0,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,7,True,135,135

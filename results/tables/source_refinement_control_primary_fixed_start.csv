@@ -1,0 +1,11 @@
+method,seed,task_id,success,coverage,elapsed,steps
+astar_coverage,,uniform_r0_c49,True,1.0,1124.5,134
+astar_coverage,,weighted_r0_c49,True,1.0,1245.4,134
+dfs,,uniform_r0_c49,True,1.0,1357.0,154
+dfs,,weighted_r0_c49,True,1.0,1495.9000000000028,154
+full,101,uniform_r0_c49,True,1.0,1171.0,145
+full,101,weighted_r0_c49,True,1.0,1301.800000000001,145
+nearest,,uniform_r0_c49,True,1.0,1090.0,130
+nearest,,weighted_r0_c49,True,1.0,1253.5000000000005,133
+time_greedy,,uniform_r0_c49,True,1.0,1171.0,145
+time_greedy,,weighted_r0_c49,True,1.0,1301.800000000001,145

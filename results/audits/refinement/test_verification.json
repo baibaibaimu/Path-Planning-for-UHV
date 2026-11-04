@@ -1,0 +1,8 @@
+{
+  "command": "python -m pytest -q",
+  "passed": 326,
+  "failed": 0,
+  "elapsed_seconds": 35.58,
+  "includes_reward_kind_cache_regression": true,
+  "independent_review_target_tests_passed": 51
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "validation_models_manifest_v1",
+  "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+  "method": "full",
+  "seed": 101,
+  "validation_task_ids": [
+    "uniform_r0_c49",
+    "weighted_r0_c49"
+  ],
+  "task_count": 2,
+  "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+  "models": [
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 0,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "e15da1046cde8865ffd940de9eef2478ce2645e942bc21da6a5604632ad57de9",
+      "snapshot": "validation_models/step_000000000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 1000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "d3c807b1c78b579efd9d616abd365b95aab055cb61a95be0fdf79ff27db6d263",
+      "snapshot": "validation_models/step_000001000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 2000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "f46fb35c6da9723807bad5cd6e9313a8f2b23d1ba08644cdf79d63452e988b49",
+      "snapshot": "validation_models/step_000002000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 3000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "0a5ee4d1b338fd1a12733491baff081f9d76f33c2304b5959da33dac457855f1",
+      "snapshot": "validation_models/step_000003000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 4000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "aed0e008559cf3fc294c7642a1734ce22f653366e4e8674c5b35b948f65fa990",
+      "snapshot": "validation_models/step_000004000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 5000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "809412971c00920c887940f26ae14c42ee30fbd53ee336a37f20bdfbd4a58f3f",
+      "snapshot": "validation_models/step_000005000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    },
+    {
+      "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+      "method": "full",
+      "seed": 101,
+      "validation_task_ids": [
+        "uniform_r0_c49",
+        "weighted_r0_c49"
+      ],
+      "task_count": 2,
+      "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+      "training_interactions": 6000,
+      "success_count": 2,
+      "mean_coverage": 1.0,
+      "model_sha256": "8532756f7c851bf259494ba45f08db5b052e02485fceba83ece9854db866ece6",
+      "snapshot": "validation_models/step_000006000.pt",
+      "mean_complete_elapsed": 1119.3999999999999
+    }
+  ],
+  "best": {
+    "fingerprint": "e9dba43e4150bff969314c4fb82a555723784bd6e357d43dbd7341fd30f55cf7",
+    "method": "full",
+    "seed": 101,
+    "validation_task_ids": [
+      "uniform_r0_c49",
+      "weighted_r0_c49"
+    ],
+    "task_count": 2,
+    "selection_rule": "maximize success_count then mean_coverage on validation_task_ids; when every declared task succeeds minimize mean_complete_elapsed; ties retain earliest",
+    "training_interactions": 0,
+    "success_count": 2,
+    "mean_coverage": 1.0,
+    "model_sha256": "e15da1046cde8865ffd940de9eef2478ce2645e942bc21da6a5604632ad57de9",
+    "snapshot": "validation_models/step_000000000.pt",
+    "mean_complete_elapsed": 1119.3999999999999
+  }
+}

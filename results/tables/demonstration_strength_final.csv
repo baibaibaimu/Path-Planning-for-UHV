@@ -1,0 +1,4 @@
+group,label,demonstration_weight,reused_from_parent,tasks,successes,mean_coverage_pct,mean_complete_elapsed,mean_repeated_area,mean_distance,mean_node_time,best_additional_interactions,updates,demo_samples,validation_points,complete_validation_points,same_initial_path_points,first_incomplete_interaction,uniform_decisions,weighted_decisions
+weight_10,当前方案（权重10）,10.0,True,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,1251,80064,7,7,7,,135,135
+weight_1,弱化示范（权重1）,1.0,False,2,2,100.0,1119.3999999999999,275.80000000000007,603.0,153.0,0,1251,80064,7,7,5,,135,135
+weight_0,去持续示范（权重0）,0.0,False,2,0,51.683727694803416,,2694.150000000015,2635.5,1267.5,0,1251,0,7,2,2,2000,600,600

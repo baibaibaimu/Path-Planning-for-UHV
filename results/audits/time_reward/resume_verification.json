@@ -1,0 +1,24 @@
+{
+  "full_time": {
+    "steps": 128,
+    "pause_step": 73,
+    "updates": 57,
+    "cumulative_online_interactions": 120128,
+    "exact_network_optimizer_replay_rng_environment": true,
+    "exact_demonstration_pool_and_sampler": true,
+    "exact_best_selection": true,
+    "no_repeated_initialization": true,
+    "fingerprint": "78024819db0e4154962ef2bf44bdd814480405a3c348932e5083b76a2ce73fcc"
+  },
+  "no_time": {
+    "steps": 128,
+    "pause_step": 73,
+    "updates": 57,
+    "cumulative_online_interactions": 120128,
+    "exact_network_optimizer_replay_rng_environment": true,
+    "exact_demonstration_pool_and_sampler": true,
+    "exact_best_selection": true,
+    "no_repeated_initialization": true,
+    "fingerprint": "0d9074808c7b4eb9b55a2fb39c4a8fa79d10092111ddd8751482058b3f8e2ac6"
+  }
+}

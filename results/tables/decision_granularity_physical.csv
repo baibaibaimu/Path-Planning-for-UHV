@@ -1,0 +1,3 @@
+task_id,node_decisions,grid_decisions,node_elapsed,grid_elapsed,coverage_pct
+uniform_r0_c49,135,603,1058.5,1058.5,100.0
+weighted_r0_c49,135,603,1180.2999999999997,1180.2999999999915,100.0
