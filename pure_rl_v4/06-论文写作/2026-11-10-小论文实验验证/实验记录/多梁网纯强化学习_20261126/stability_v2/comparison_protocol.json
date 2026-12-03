@@ -1,0 +1,24 @@
+{
+  "factor": "onward_first_clean_area",
+  "baseline_feature_mode": "full",
+  "ablation_feature_mode": "without_onward",
+  "initialization": "random",
+  "demonstrations": 0,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "train_interactions_per_seed": 100000,
+  "max_episode_steps": 600,
+  "reference_suite_sha256": "02bf49a844ac20821bb45747c46e9d0c663d3b420b288d754d5eae03462a2fc8",
+  "reference_evaluation_sha256": "1d1edb16277cf05376a9a79a5c570838f55f80ebb17050553bdbd5adfd48d904",
+  "failure_replay_sha256": "c2b0323013c94858bf89479bfa4dbd1532feaed4f25a1e9e3d1ed8c8867f01d0",
+  "stress_suite_sha256": "56d7b86f02b952d076b6e5bf43b867eb66134cc4fe11ddf68db276b94f1f297c",
+  "reference_trials_source": "frozen archived v1 evaluation",
+  "checkpoint_selection": "identical development criterion in both arms",
+  "primary_metric": "complete coverage count on independent weighted tasks",
+  "stall_definition": {
+    "minimum_actions_without_new_coverage_at_end": 100
+  }
+}

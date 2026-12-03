@@ -1,0 +1,1174 @@
+[
+  {
+    "map": "train_00",
+    "split": "train",
+    "shape": [
+      13,
+      22
+    ],
+    "target_cells": 69,
+    "natural_nodes": 17,
+    "starts": [
+      [
+        10,
+        13
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        12,
+        19
+      ]
+    ],
+    "raster": "maps\\train_00\\map.json",
+    "areas": "maps\\train_00\\areas.json",
+    "raster_hash": "673f1072ef357461aa5a03a7c9f3577d362bef1f55ad860c9918f171ccfe7e09",
+    "areas_hash": "a9ca4a55cfb919d8cec7f71c91d59a21b7f3faaf039a40f63c8602e3f78ee736"
+  },
+  {
+    "map": "train_01",
+    "split": "train",
+    "shape": [
+      16,
+      24
+    ],
+    "target_cells": 116,
+    "natural_nodes": 26,
+    "starts": [
+      [
+        0,
+        10
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "raster": "maps\\train_01\\map.json",
+    "areas": "maps\\train_01\\areas.json",
+    "raster_hash": "5a8bcfaad086fd39176cb3c29f92ab5e413200edd24212bbe33cb10df60a5f0c",
+    "areas_hash": "2ae4fa6bfab1ee4c0eca32ba5789aa0b5ab3ed7649c6eefd1655ca8a5d491f67"
+  },
+  {
+    "map": "train_02",
+    "split": "train",
+    "shape": [
+      14,
+      26
+    ],
+    "target_cells": 103,
+    "natural_nodes": 23,
+    "starts": [
+      [
+        0,
+        14
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        11,
+        25
+      ],
+      [
+        13,
+        8
+      ]
+    ],
+    "raster": "maps\\train_02\\map.json",
+    "areas": "maps\\train_02\\areas.json",
+    "raster_hash": "aff3184acea9f0cb7f5784e5e3bfa103aeddd2baa3ccdd4e9859f633c4a270ba",
+    "areas_hash": "93c9dd19fcf8b9d9c663f9e2a95e3889bf77233069816ac7f2b55225cfcec92b"
+  },
+  {
+    "map": "train_03",
+    "split": "train",
+    "shape": [
+      15,
+      18
+    ],
+    "target_cells": 74,
+    "natural_nodes": 17,
+    "starts": [
+      [
+        0,
+        6
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "raster": "maps\\train_03\\map.json",
+    "areas": "maps\\train_03\\areas.json",
+    "raster_hash": "03eecc825e870c09b3bc3d33b79d5ce8998e039bc87f440cd42445556f2f7093",
+    "areas_hash": "f2d676609786ae42468192cd5c76cffcf26fed7b283cf71321fdd71d413e7df4"
+  },
+  {
+    "map": "train_04",
+    "split": "train",
+    "shape": [
+      12,
+      23
+    ],
+    "target_cells": 84,
+    "natural_nodes": 22,
+    "starts": [
+      [
+        11,
+        16
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        22
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "raster": "maps\\train_04\\map.json",
+    "areas": "maps\\train_04\\areas.json",
+    "raster_hash": "561669677221d7984e9f7b8d92b2dbe62275c7debf33d17157cd82f4ab791487",
+    "areas_hash": "4ed238fce1d83b8741f32ec5c680e45498e514f17a9be8b00aa97c8e854d82df"
+  },
+  {
+    "map": "train_05",
+    "split": "train",
+    "shape": [
+      17,
+      31
+    ],
+    "target_cells": 143,
+    "natural_nodes": 30,
+    "starts": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        28
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        2,
+        18
+      ]
+    ],
+    "raster": "maps\\train_05\\map.json",
+    "areas": "maps\\train_05\\areas.json",
+    "raster_hash": "5e74a57ddf9c7d895fd11f725100e5f779eec3eadf256f91086e13f192a06cf2",
+    "areas_hash": "38344fabc6b9568ee61d268fc4b6b78de2ceb3194f0d89d74b8e14dd68e76c8f"
+  },
+  {
+    "map": "train_06",
+    "split": "train",
+    "shape": [
+      17,
+      25
+    ],
+    "target_cells": 118,
+    "natural_nodes": 25,
+    "starts": [
+      [
+        0,
+        8
+      ],
+      [
+        14,
+        22
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        19
+      ]
+    ],
+    "raster": "maps\\train_06\\map.json",
+    "areas": "maps\\train_06\\areas.json",
+    "raster_hash": "78106aee185c519e397d6433fc7b2d527140d40c62eb0da20a669db5a74e2219",
+    "areas_hash": "42a832d1fdf94c627fb891f079af39e8fadbad2ba378389b17bbc370c0853f46"
+  },
+  {
+    "map": "train_07",
+    "split": "train",
+    "shape": [
+      20,
+      28
+    ],
+    "target_cells": 176,
+    "natural_nodes": 40,
+    "starts": [
+      [
+        19,
+        13
+      ],
+      [
+        9,
+        27
+      ],
+      [
+        19,
+        2
+      ],
+      [
+        0,
+        16
+      ]
+    ],
+    "raster": "maps\\train_07\\map.json",
+    "areas": "maps\\train_07\\areas.json",
+    "raster_hash": "85afe22d581fe8d4cc0ebaa8a9d6efaf3d2ed57cd3d036bf45a2561db336093a",
+    "areas_hash": "57508a731e47371effc738e98ea55f3f4d8b540a6f47e9d516b4f5add2e2762e"
+  },
+  {
+    "map": "train_08",
+    "split": "train",
+    "shape": [
+      18,
+      33
+    ],
+    "target_cells": 187,
+    "natural_nodes": 36,
+    "starts": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        17,
+        8
+      ]
+    ],
+    "raster": "maps\\train_08\\map.json",
+    "areas": "maps\\train_08\\areas.json",
+    "raster_hash": "de79073daa82045f46b1ab24b6529bb8922be5620368be3549c4cb2011cc8047",
+    "areas_hash": "dc3feda1080253c88ba962caa7de961f25652b7d6b721165fb2210d890bcb8db"
+  },
+  {
+    "map": "train_09",
+    "split": "train",
+    "shape": [
+      22,
+      25
+    ],
+    "target_cells": 161,
+    "natural_nodes": 30,
+    "starts": [
+      [
+        21,
+        16
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "raster": "maps\\train_09\\map.json",
+    "areas": "maps\\train_09\\areas.json",
+    "raster_hash": "47580a0457ed8e1a21691eb1b5a907c7555b2a154750d12920418beb0fcf4310",
+    "areas_hash": "2d48c03a28c43f79c5dbfa6219627040117e94d236245698756a8a1972caf9a2"
+  },
+  {
+    "map": "train_10",
+    "split": "train",
+    "shape": [
+      15,
+      38
+    ],
+    "target_cells": 160,
+    "natural_nodes": 32,
+    "starts": [
+      [
+        12,
+        7
+      ],
+      [
+        14,
+        23
+      ],
+      [
+        14,
+        13
+      ],
+      [
+        0,
+        17
+      ]
+    ],
+    "raster": "maps\\train_10\\map.json",
+    "areas": "maps\\train_10\\areas.json",
+    "raster_hash": "59177abf06a6ddde2e67f6478113a387faa3260b2a232388c22c427460b7067f",
+    "areas_hash": "a7991af141cc4c33306e3164afc3829d0e73814a650849c530527a5eafa727ab"
+  },
+  {
+    "map": "train_11",
+    "split": "train",
+    "shape": [
+      22,
+      38
+    ],
+    "target_cells": 242,
+    "natural_nodes": 43,
+    "starts": [
+      [
+        21,
+        18
+      ],
+      [
+        21,
+        35
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        21,
+        9
+      ]
+    ],
+    "raster": "maps\\train_11\\map.json",
+    "areas": "maps\\train_11\\areas.json",
+    "raster_hash": "9f93808f46c56e87ea01fc329e29e6079f1cba46ac9eb1efc26cbfddab269a6e",
+    "areas_hash": "78d4ce54997710db32253154bdbf97d8048e99cc9bb8c61dd1e21304a56ffd97"
+  },
+  {
+    "map": "train_12",
+    "split": "train",
+    "shape": [
+      16,
+      29
+    ],
+    "target_cells": 115,
+    "natural_nodes": 26,
+    "starts": [
+      [
+        13,
+        22
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        13,
+        26
+      ],
+      [
+        0,
+        11
+      ]
+    ],
+    "raster": "maps\\train_12\\map.json",
+    "areas": "maps\\train_12\\areas.json",
+    "raster_hash": "b9180640bdcee4d5560abec613d56a1b1ec7e74ad4ad9173eddce4c08958127c",
+    "areas_hash": "5146160dcf98d2aa73de028064b768919bf0133d1c9894a4eb7aaff769cc8cec"
+  },
+  {
+    "map": "train_13",
+    "split": "train",
+    "shape": [
+      20,
+      29
+    ],
+    "target_cells": 185,
+    "natural_nodes": 41,
+    "starts": [
+      [
+        19,
+        6
+      ],
+      [
+        19,
+        26
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "raster": "maps\\train_13\\map.json",
+    "areas": "maps\\train_13\\areas.json",
+    "raster_hash": "3c461940c73ba0ac43a6bf9982c31e3466a941c2cbf9fb82f3b0e4a1b94bb1db",
+    "areas_hash": "ab1f3ad2c391242d733ccd8b5209b23dd2417ba62fe1b9005bb2f74008bf77db"
+  },
+  {
+    "map": "train_14",
+    "split": "train",
+    "shape": [
+      22,
+      52
+    ],
+    "target_cells": 366,
+    "natural_nodes": 73,
+    "starts": [
+      [
+        5,
+        51
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        19,
+        49
+      ]
+    ],
+    "raster": "maps\\train_14\\map.json",
+    "areas": "maps\\train_14\\areas.json",
+    "raster_hash": "2c3b0444f99b2a5ef9d08db6c9d4b8297379c08b698ef3a117bc3e7bc636ecd9",
+    "areas_hash": "a322d60e28eb255d333bee7ebe5dcbefabfa945ad8cb58a142ac77ccc581e6b3"
+  },
+  {
+    "map": "train_15",
+    "split": "train",
+    "shape": [
+      30,
+      47
+    ],
+    "target_cells": 320,
+    "natural_nodes": 43,
+    "starts": [
+      [
+        29,
+        8
+      ],
+      [
+        29,
+        44
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        0,
+        44
+      ]
+    ],
+    "raster": "maps\\train_15\\map.json",
+    "areas": "maps\\train_15\\areas.json",
+    "raster_hash": "a3ae460920f771484a6178d3da185de448aec6ec6874b8ac2fe4a38e9ba7c429",
+    "areas_hash": "f9efe08cefc9feddf5ca4831a41f1a6d90a1d4f1c5e22d256703ea705b59f456"
+  },
+  {
+    "map": "train_16",
+    "split": "train",
+    "shape": [
+      21,
+      54
+    ],
+    "target_cells": 314,
+    "natural_nodes": 61,
+    "starts": [
+      [
+        0,
+        51
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        2,
+        30
+      ]
+    ],
+    "raster": "maps\\train_16\\map.json",
+    "areas": "maps\\train_16\\areas.json",
+    "raster_hash": "e454926c0cd4991c66b3c2756430cac0119668439256a4a97e0c3fc410ee3a99",
+    "areas_hash": "bd74c7cf80bb1a1db3649903add5ca6853b1a7971c1a21d9894a1517b50f6a5d"
+  },
+  {
+    "map": "train_17",
+    "split": "train",
+    "shape": [
+      31,
+      48
+    ],
+    "target_cells": 475,
+    "natural_nodes": 84,
+    "starts": [
+      [
+        0,
+        37
+      ],
+      [
+        23,
+        0
+      ],
+      [
+        30,
+        19
+      ],
+      [
+        28,
+        45
+      ]
+    ],
+    "raster": "maps\\train_17\\map.json",
+    "areas": "maps\\train_17\\areas.json",
+    "raster_hash": "136c16a55ea23c6cd5290ea9978ebafc319961c59fa7187e39ebe0e9cbf0ed37",
+    "areas_hash": "2b757311ce92c702d98490c60e9d6a69c0aa6a07f629d7e2e6c8d3f557281eb6"
+  },
+  {
+    "map": "development_00",
+    "split": "development",
+    "shape": [
+      13,
+      21
+    ],
+    "target_cells": 73,
+    "natural_nodes": 18,
+    "starts": [
+      [
+        10,
+        20
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        14
+      ]
+    ],
+    "raster": "maps\\development_00\\map.json",
+    "areas": "maps\\development_00\\areas.json",
+    "raster_hash": "954b11b32552f130bc40dfb3b49b517acc066471a0661fc2c2303fa2ecb6a9cd",
+    "areas_hash": "8265a1013fb99cfe8a0aeb6c13fa15c0442afbba8d49284652c4aa764fff6c69"
+  },
+  {
+    "map": "development_01",
+    "split": "development",
+    "shape": [
+      15,
+      30
+    ],
+    "target_cells": 145,
+    "natural_nodes": 34,
+    "starts": [
+      [
+        8,
+        0
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        24
+      ]
+    ],
+    "raster": "maps\\development_01\\map.json",
+    "areas": "maps\\development_01\\areas.json",
+    "raster_hash": "42f66f7aaa8b73a29972e3d128ba2cfa5800e34e0c6debdc17a31654ecf2d1a4",
+    "areas_hash": "c34c10b590f94fd6130929479d3d77c3e5031bd5ac5faacf172992b24c44463d"
+  },
+  {
+    "map": "development_02",
+    "split": "development",
+    "shape": [
+      22,
+      42
+    ],
+    "target_cells": 283,
+    "natural_nodes": 54,
+    "starts": [
+      [
+        16,
+        0
+      ],
+      [
+        0,
+        39
+      ],
+      [
+        21,
+        15
+      ],
+      [
+        21,
+        31
+      ]
+    ],
+    "raster": "maps\\development_02\\map.json",
+    "areas": "maps\\development_02\\areas.json",
+    "raster_hash": "387c2ab8803cfc8a4cb895171c239f9e040e234b47cd610aa8bf53625f1f4451",
+    "areas_hash": "fb766bdf199f4c72b706155371e39b5270a6ac6a38d74b041b8f49756cd1ce2f"
+  },
+  {
+    "map": "development_03",
+    "split": "development",
+    "shape": [
+      26,
+      47
+    ],
+    "target_cells": 353,
+    "natural_nodes": 59,
+    "starts": [
+      [
+        25,
+        30
+      ],
+      [
+        18,
+        0
+      ],
+      [
+        2,
+        46
+      ],
+      [
+        23,
+        20
+      ]
+    ],
+    "raster": "maps\\development_03\\map.json",
+    "areas": "maps\\development_03\\areas.json",
+    "raster_hash": "9162f268b12c4ed62174756264229f2c9e0705930df251c9bd82e75bfff9a7ac",
+    "areas_hash": "9de172433d5ad0ddb23cb0c411b945f925a1910ea0ff648e611f0f55c82fd6b7"
+  },
+  {
+    "map": "test_00",
+    "split": "test",
+    "shape": [
+      15,
+      23
+    ],
+    "target_cells": 92,
+    "natural_nodes": 19,
+    "starts": [
+      [
+        2,
+        0
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        8,
+        22
+      ]
+    ],
+    "raster": "maps\\test_00\\map.json",
+    "areas": "maps\\test_00\\areas.json",
+    "raster_hash": "af7d9d44d9b68af903fd64c79ea6e781ed2feabcfa9d64c855576549d65d8bed",
+    "areas_hash": "56a2d7b63a4dae973655c2beea0eccba797868d25e670c1928c3f1d09917392a"
+  },
+  {
+    "map": "test_01",
+    "split": "test",
+    "shape": [
+      17,
+      31
+    ],
+    "target_cells": 173,
+    "natural_nodes": 40,
+    "starts": [
+      [
+        0,
+        2
+      ],
+      [
+        16,
+        28
+      ],
+      [
+        16,
+        12
+      ],
+      [
+        0,
+        28
+      ]
+    ],
+    "raster": "maps\\test_01\\map.json",
+    "areas": "maps\\test_01\\areas.json",
+    "raster_hash": "631c415027f748d179b03e89e828353a780a782c2921e73ecc50b5b4d2c2c34b",
+    "areas_hash": "1eba6c81f05a8fdb187c858a91bc086d911005fab21507a87088e8055a044069"
+  },
+  {
+    "map": "test_02",
+    "split": "test",
+    "shape": [
+      25,
+      43
+    ],
+    "target_cells": 330,
+    "natural_nodes": 58,
+    "starts": [
+      [
+        24,
+        17
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        15,
+        42
+      ],
+      [
+        0,
+        23
+      ]
+    ],
+    "raster": "maps\\test_02\\map.json",
+    "areas": "maps\\test_02\\areas.json",
+    "raster_hash": "886f469d108b6ece20c76a3117679eb3be347f2a3849ce3cafd9587775ba9413",
+    "areas_hash": "ccb3a2ae35445692325e76bfcb340aeb7b8de31cbe5e444a2bd7e1894adbd115"
+  },
+  {
+    "map": "test_03",
+    "split": "test",
+    "shape": [
+      27,
+      47
+    ],
+    "target_cells": 382,
+    "natural_nodes": 70,
+    "starts": [
+      [
+        26,
+        30
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        26,
+        13
+      ]
+    ],
+    "raster": "maps\\test_03\\map.json",
+    "areas": "maps\\test_03\\areas.json",
+    "raster_hash": "85cb168e29b06e84050df4ca1c61da2e28540655a219be1024e8ab755acc0a31",
+    "areas_hash": "c841724daadd00369a2ab147dbf7e4c207fdffa27a4614e1787b081eecce02d0"
+  },
+  {
+    "map": "train_18",
+    "split": "train",
+    "shape": [
+      33,
+      62
+    ],
+    "target_cells": 609,
+    "natural_nodes": 101,
+    "starts": [
+      [
+        21,
+        0
+      ],
+      [
+        30,
+        59
+      ],
+      [
+        32,
+        26
+      ],
+      [
+        0,
+        42
+      ]
+    ],
+    "raster": "maps\\train_18\\map.json",
+    "areas": "maps\\train_18\\areas.json",
+    "raster_hash": "9b32ea95419299f8941e0b77a6e7c565f3723905fd486ab82963ed98eadde2e9",
+    "areas_hash": "caed0e2e8391529232d4020b63abc9cb4b78c9504eb391e0e31311c77bc7747f"
+  },
+  {
+    "map": "train_19",
+    "split": "train",
+    "shape": [
+      33,
+      62
+    ],
+    "target_cells": 655,
+    "natural_nodes": 113,
+    "starts": [
+      [
+        2,
+        2
+      ],
+      [
+        25,
+        61
+      ],
+      [
+        0,
+        35
+      ],
+      [
+        32,
+        18
+      ]
+    ],
+    "raster": "maps\\train_19\\map.json",
+    "areas": "maps\\train_19\\areas.json",
+    "raster_hash": "030cfd2b159b08f9d1127456594adeadd7752e07b3bbfd82bf3c58977efa915c",
+    "areas_hash": "93e815447a805488b945efdec0568ee73b53b95dc0ec4d59fa9ffbc38631428d"
+  },
+  {
+    "map": "train_20",
+    "split": "train",
+    "shape": [
+      36,
+      71
+    ],
+    "target_cells": 788,
+    "natural_nodes": 131,
+    "starts": [
+      [
+        35,
+        41
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        70
+      ],
+      [
+        0,
+        28
+      ]
+    ],
+    "raster": "maps\\train_20\\map.json",
+    "areas": "maps\\train_20\\areas.json",
+    "raster_hash": "c9b85c815e2fa35310b2957973e8334a872f9603d5528f8259b5e8de52226a81",
+    "areas_hash": "875596dd6f60fd355b8b333ea69e44f9dd9aa1650ecf9ff971b3a6b5d0630885"
+  },
+  {
+    "map": "train_21",
+    "split": "train",
+    "shape": [
+      43,
+      69
+    ],
+    "target_cells": 834,
+    "natural_nodes": 131,
+    "starts": [
+      [
+        42,
+        39
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        66
+      ],
+      [
+        0,
+        22
+      ]
+    ],
+    "raster": "maps\\train_21\\map.json",
+    "areas": "maps\\train_21\\areas.json",
+    "raster_hash": "6ddb2121c4e1075bb06783d028a7eacaecc7534235bf9c279f79ae0a818bfd4a",
+    "areas_hash": "3e2f82abdbd87e4ef20f2415fab9d77b54e4cdfbfa51b2cf112b5a674d2321ba"
+  },
+  {
+    "map": "development_04",
+    "split": "development",
+    "shape": [
+      37,
+      59
+    ],
+    "target_cells": 635,
+    "natural_nodes": 100,
+    "starts": [
+      [
+        0,
+        42
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        36,
+        25
+      ],
+      [
+        36,
+        56
+      ]
+    ],
+    "raster": "maps\\development_04\\map.json",
+    "areas": "maps\\development_04\\areas.json",
+    "raster_hash": "c9805bbb22a68fb2bf697a63a8cd5b8ab7abdf53a9c4fb786fb1ed7a6e4d6d93",
+    "areas_hash": "262074c8ef2845fa44e5db66c36432ed3c9b04b21dfc19daca3f725ec68fad84"
+  },
+  {
+    "map": "development_05",
+    "split": "development",
+    "shape": [
+      32,
+      63
+    ],
+    "target_cells": 606,
+    "natural_nodes": 104,
+    "starts": [
+      [
+        29,
+        10
+      ],
+      [
+        9,
+        60
+      ],
+      [
+        0,
+        44
+      ],
+      [
+        31,
+        35
+      ]
+    ],
+    "raster": "maps\\development_05\\map.json",
+    "areas": "maps\\development_05\\areas.json",
+    "raster_hash": "43e8abb551cf57dcdad255e36b3cf19c0f9753c11e832b44150d060270a37709",
+    "areas_hash": "d408e1269666137a9bf1290006b047b440363c0246df0a4423bf043e5b6bb7a5"
+  },
+  {
+    "map": "expanded_799",
+    "split": "test",
+    "shape": [
+      31,
+      85
+    ],
+    "target_cells": 799,
+    "natural_nodes": 97,
+    "starts": [
+      [
+        0,
+        84
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        30,
+        44
+      ]
+    ],
+    "raster": "maps\\expanded_799\\map.json",
+    "areas": "maps\\expanded_799\\areas.json",
+    "raster_hash": "c42870984a78dadba422dacedf56ddf6671d39179dcb294717f63bf092134b4c",
+    "areas_hash": "35f0a09c21aeab7ef205c3e523cff578a6c67547da174ed15e320d016c6ba8d4"
+  },
+  {
+    "map": "expanded_815",
+    "split": "test",
+    "shape": [
+      31,
+      85
+    ],
+    "target_cells": 815,
+    "natural_nodes": 104,
+    "starts": [
+      [
+        0,
+        84
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        30,
+        44
+      ]
+    ],
+    "raster": "maps\\expanded_815\\map.json",
+    "areas": "maps\\expanded_815\\areas.json",
+    "raster_hash": "c9d0cb77e506e0e9b9f33f1ea3b75c1e7e37a34fd774398517086fc4c54f840d",
+    "areas_hash": "a0e1e0496b31023612505870ef32045d747c908b84d04b4e673c0c0e1b1a38a8"
+  },
+  {
+    "map": "expanded_891",
+    "split": "test",
+    "shape": [
+      31,
+      85
+    ],
+    "target_cells": 891,
+    "natural_nodes": 131,
+    "starts": [
+      [
+        0,
+        84
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        30,
+        44
+      ]
+    ],
+    "raster": "maps\\expanded_891\\map.json",
+    "areas": "maps\\expanded_891\\areas.json",
+    "raster_hash": "526298d9efd86256b7dcfeefbeef4fa1760cf33bbc7d257529e8bbc13120d3c6",
+    "areas_hash": "db3d0cdca4b6ed46946366c74c140e3413d2a5f24f04a34c081cc043455a9a6e"
+  },
+  {
+    "map": "irregular_966",
+    "split": "test",
+    "shape": [
+      35,
+      83
+    ],
+    "target_cells": 966,
+    "natural_nodes": 150,
+    "starts": [
+      [
+        0,
+        82
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        32,
+        68
+      ]
+    ],
+    "raster": "maps\\irregular_966\\map.json",
+    "areas": "maps\\irregular_966\\areas.json",
+    "raster_hash": "42589e00f6c593ec2d9fb2216e2d8516e2b314173e79eddc9b36936c3f1fdb92",
+    "areas_hash": "1ca0d2faaf30e68305e6bb4333526570594fb867f360155802968835bbb2eb39"
+  },
+  {
+    "map": "prototype_354",
+    "split": "test",
+    "shape": [
+      19,
+      50
+    ],
+    "target_cells": 354,
+    "natural_nodes": 60,
+    "starts": [
+      [
+        0,
+        49
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        9,
+        24
+      ],
+      [
+        15,
+        49
+      ],
+      [
+        18,
+        4
+      ]
+    ],
+    "raster": "maps\\prototype_354\\map.yaml",
+    "areas": "maps\\prototype_354\\areas.json",
+    "raster_hash": "749101134fd0ba5344b52ec8acbf721c8660f9f9525515d710358a8b4c18879a",
+    "areas_hash": "3c409de229ee38f3ced0bd8950f2b0ae763ed66926f7aa3c0df89226be88d814"
+  }
+]

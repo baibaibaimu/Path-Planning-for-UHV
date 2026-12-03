@@ -1,0 +1,197 @@
+{
+  "source": "Deterministic synthetic valve-hall steel-beam raster",
+  "rows": 35,
+  "cols": 83,
+  "primary_start": [
+    0,
+    82
+  ],
+  "secondary_starts": [
+    [
+      0,
+      3
+    ],
+    [
+      32,
+      68
+    ]
+  ],
+  "primary_task_templates": [
+    "uniform",
+    "weighted"
+  ],
+  "compatibility_aliases": {
+    "reweighted": "weighted",
+    "striped": "uniform"
+  },
+  "map_sha256": "42589e00f6c593ec2d9fb2216e2d8516e2b314173e79eddc9b36936c3f1fdb92",
+  "area_templates_sha256": "1ca0d2faaf30e68305e6bb4333526570594fb867f360155802968835bbb2eb39",
+  "connected_components": 1,
+  "target_cells": 966,
+  "grid_edges": 1039,
+  "topology_nodes": 150,
+  "topology_edges": 223,
+  "beam_terminals": 29,
+  "junctions": 114,
+  "independent_cycles": 74,
+  "geometry": {
+    "main_beams": 16,
+    "staggered_transverse_levels": [
+      6,
+      10,
+      11,
+      12,
+      16,
+      17,
+      22,
+      25,
+      26,
+      27,
+      30,
+      31,
+      34
+    ],
+    "locally_omitted_longitudinal_spans": {
+      "8": [
+        18,
+        21
+      ],
+      "18": [
+        27,
+        29
+      ],
+      "35": [
+        7,
+        9
+      ],
+      "51": [
+        18,
+        21
+      ],
+      "62": [
+        23,
+        24
+      ],
+      "73": [
+        13,
+        16
+      ]
+    },
+    "locally_omitted_transverse_spans": [
+      [
+        16,
+        13,
+        18
+      ],
+      [
+        22,
+        24,
+        29
+      ],
+      [
+        22,
+        62,
+        68
+      ],
+      [
+        31,
+        51,
+        57
+      ],
+      [
+        34,
+        13,
+        18
+      ],
+      [
+        34,
+        46,
+        51
+      ]
+    ],
+    "added_dead_end_spurs": [
+      [
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      [
+        [
+          2,
+          35
+        ],
+        [
+          2,
+          37
+        ]
+      ],
+      [
+        [
+          3,
+          68
+        ],
+        [
+          3,
+          71
+        ]
+      ],
+      [
+        [
+          6,
+          15
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      [
+        [
+          17,
+          65
+        ],
+        [
+          20,
+          65
+        ]
+      ],
+      [
+        [
+          22,
+          55
+        ],
+        [
+          24,
+          55
+        ]
+      ],
+      [
+        [
+          31,
+          75
+        ],
+        [
+          32,
+          75
+        ]
+      ]
+    ]
+  },
+  "areas": {
+    "synthetic_nominal_row_pitch_m": 2.1,
+    "synthetic_nominal_column_pitch_m": 1.7,
+    "assignment": "Half of each adjacent synthetic segment's length times effective face width is assigned to its endpoint cells.",
+    "raw_total_m2": 2749.75,
+    "raw_mean_m2": 2.8465320910973086,
+    "normalization": "Each target cell's synthetic area divided by the mean target area.",
+    "uniform_weight_total": 966.0,
+    "weighted_weight_total": 965.9999999999999,
+    "weighted_min": 0.2149984544049459,
+    "weighted_max": 2.3417968906264206
+  }
+}

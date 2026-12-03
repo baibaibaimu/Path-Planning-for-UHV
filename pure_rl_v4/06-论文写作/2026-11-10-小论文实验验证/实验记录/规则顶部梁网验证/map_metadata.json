@@ -1,0 +1,151 @@
+{
+  "source": "Synthetic bay extension preserving the registered source roof pattern in the first 50 columns",
+  "rows": 31,
+  "cols": 85,
+  "primary_start": [
+    0,
+    84
+  ],
+  "secondary_starts": [
+    [
+      0,
+      4
+    ]
+  ],
+  "primary_task_templates": [
+    "uniform",
+    "weighted"
+  ],
+  "map_sha256": "c42870984a78dadba422dacedf56ddf6671d39179dcb294717f63bf092134b4c",
+  "area_templates_sha256": "35f0a09c21aeab7ef205c3e523cff578a6c67547da174ed15e320d016c6ba8d4",
+  "original_map_sha256": "749101134fd0ba5344b52ec8acbf721c8660f9f9525515d710358a8b4c18879a",
+  "cad_density_source_sha256": "c4348ddf3145f91bd4c3386a31478d35c5e7dfdb3fc4d8bbe5a9ced3377e19a9",
+  "connected_components": 1,
+  "target_cells": 799,
+  "grid_edges": 846,
+  "topology_nodes": 97,
+  "topology_edges": 144,
+  "beam_terminals": 21,
+  "junctions": 75,
+  "independent_cycles": 48,
+  "geometry": {
+    "original_shape": [
+      19,
+      50
+    ],
+    "original_row_anchors": [
+      0,
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "extended_row_anchors": [
+      0,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "original_pattern_preserved_columns": [
+      0,
+      49
+    ],
+    "longitudinal_cols": [
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      64,
+      69,
+      74,
+      79,
+      84
+    ],
+    "through_rows": [
+      10,
+      15
+    ],
+    "aligned_edge_row": 30,
+    "infill_spans": {
+      "20": [
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ]
+      ],
+      "25": [
+        [
+          0,
+          4
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ],
+        [
+          69,
+          79
+        ]
+      ]
+    },
+    "excluded_catwalk_col": 0
+  },
+  "areas": {
+    "source": "Median CAD usable area per metre by member class; dimensions of new spans are synthetic",
+    "cad_source_area_per_m_by_class": {
+      "longitudinal": 1.5014278501868499,
+      "continuous_transverse": 2.2510540473225955,
+      "short_transverse": 2.1828915662650847
+    },
+    "original_cad_row_stations_m": [
+      0.363,
+      17.75,
+      21.125,
+      24.5,
+      27.25,
+      30.0
+    ],
+    "horizontal_grid_pitch_m_by_zone": {
+      "left_overhang": 2.0,
+      "regular_bay": 1.6
+    },
+    "assignment": "Beam segment length × class density; split equally between endpoint cells",
+    "synthetic_raw_total_m2": 2466.8046941155,
+    "synthetic_raw_mean_m2": 3.0873650739868586,
+    "uniform_weight_total": 799.0,
+    "weighted_weight_total": 798.9999999999999,
+    "weighted_min": 0.44578753392904946,
+    "weighted_max": 2.2905921772677624
+  }
+}

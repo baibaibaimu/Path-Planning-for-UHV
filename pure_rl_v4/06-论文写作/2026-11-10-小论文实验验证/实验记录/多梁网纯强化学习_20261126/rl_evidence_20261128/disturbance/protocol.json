@@ -1,0 +1,771 @@
+{
+  "schema": "frozen_v2_connected_local_beam_deletion_v1",
+  "frozen_utc": "2026-11-28T03:17:28.881397+00:00",
+  "model_folder": "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "feature_mode": "without_onward",
+  "initialization": "existing randomly initialized pure-reward multi-map v2 policies; no new training",
+  "checkpoint_selection": "previous development-selected checkpoints; frozen before this evaluation",
+  "checkpoints": {
+    "101": {
+      "path": "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_101\\selected_model.pt",
+      "sha256": "dc95d7c9a8003f507d49e4dded1fe2a48be61862eaa8359d6a27b653ee290daa",
+      "selected_interaction": 80000
+    },
+    "202": {
+      "path": "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_202\\selected_model.pt",
+      "sha256": "e4878579119f84eb1b041fefed67cf5097dfd71b14de36e5f230dd59f8ba3459",
+      "selected_interaction": 80000
+    },
+    "303": {
+      "path": "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_303\\selected_model.pt",
+      "sha256": "51c336d52a661c2fb80e4f8827f10b8309329a89879ce9915f4b47b9e5bb13db",
+      "selected_interaction": 80000
+    }
+  },
+  "device": "cpu",
+  "online_interactions": 0,
+  "optimizer_updates": 0,
+  "demonstrations": 0,
+  "route_solvers": 0,
+  "fallback_actions": 0,
+  "selection_rule": "Natural compress_grid edges sorted by (-length,edge_id); first edge with length>=4, nonempty internal cells, no selected start internal, connected remaining four-neighbor free grid, both starts still natural. Keep endpoints. Do not change rule if no candidate.",
+  "selection_reads": "geometry only; no policy, route or evaluation consulted",
+  "disturbance_boundary": "Static changed geometry is known before deployment; compressed graph and frontier distances are rebuilt. This is not an unknown mid-episode obstacle, sensor perturbation, or online replanning experiment.",
+  "area_rule": "Filter original per-cell values; retain exact values without renormalization; remove deleted cells from cleaning targets",
+  "map_order": [
+    "distance_chain_three",
+    "distance_staggered_bridge",
+    "distance_irregular_loops",
+    "distance_sparse_long"
+  ],
+  "start_indices": [
+    0,
+    1
+  ],
+  "templates": [
+    "uniform",
+    "weighted"
+  ],
+  "max_actions": 600,
+  "execution": {
+    "speed": 1.0,
+    "clean_rate": 1.0,
+    "turn_time": 3.0,
+    "overlap_fraction": 0.5,
+    "repeat_clean": true,
+    "continuous_service": true,
+    "lateral_clean_radius": 2
+  },
+  "rewards": {
+    "time_weight": 0.006,
+    "node_time_weight": 0.008,
+    "first_clean_weight": 0.18,
+    "repeat_clean_weight": 0.015,
+    "milestone_bonuses": [
+      0.6,
+      0.9,
+      1.2,
+      1.5
+    ],
+    "completion_bonus": 8.0,
+    "failure_penalty": 5.0,
+    "frontier_weight": 0.0
+  },
+  "action_count": 4,
+  "paired_tie_rng": "seed*1000000 + map_index*10000 + start_index*100 + template_index; zero-based indices in frozen map/template order; fresh numpy.default_rng per arm",
+  "expected_tasks_per_arm": 48,
+  "expected_tasks_total": 96,
+  "primary_metric": "complete coverage of each arm's currently present targets; success counts first per seed then seed-equally averaged",
+  "secondary_metrics": "retained-target area/cell coverage, unsuccessful stagnant tail, common-success simulated completion time",
+  "time_boundary": "Disturbed work includes fewer targets; common-success time differences are descriptive and are not fixed-workload efficiency gains",
+  "paired_transitions": "clean success to disturbed failure, reverse, both success, both failure",
+  "selections": [
+    {
+      "map": "distance_chain_three",
+      "starts": [
+        [
+          10,
+          27
+        ],
+        [
+          0,
+          89
+        ]
+      ],
+      "edge_id": "e:000027",
+      "length": 30.0,
+      "endpoints": [
+        [
+          7,
+          74
+        ],
+        [
+          37,
+          74
+        ]
+      ],
+      "removed_cells": [
+        [
+          8,
+          74
+        ],
+        [
+          9,
+          74
+        ],
+        [
+          10,
+          74
+        ],
+        [
+          11,
+          74
+        ],
+        [
+          12,
+          74
+        ],
+        [
+          13,
+          74
+        ],
+        [
+          14,
+          74
+        ],
+        [
+          15,
+          74
+        ],
+        [
+          16,
+          74
+        ],
+        [
+          17,
+          74
+        ],
+        [
+          18,
+          74
+        ],
+        [
+          19,
+          74
+        ],
+        [
+          20,
+          74
+        ],
+        [
+          21,
+          74
+        ],
+        [
+          22,
+          74
+        ],
+        [
+          23,
+          74
+        ],
+        [
+          24,
+          74
+        ],
+        [
+          25,
+          74
+        ],
+        [
+          26,
+          74
+        ],
+        [
+          27,
+          74
+        ],
+        [
+          28,
+          74
+        ],
+        [
+          29,
+          74
+        ],
+        [
+          30,
+          74
+        ],
+        [
+          31,
+          74
+        ],
+        [
+          32,
+          74
+        ],
+        [
+          33,
+          74
+        ],
+        [
+          34,
+          74
+        ],
+        [
+          35,
+          74
+        ],
+        [
+          36,
+          74
+        ]
+      ],
+      "removed_count": 29,
+      "removed_surface_ids": [
+        "cell:8:74",
+        "cell:9:74",
+        "cell:10:74",
+        "cell:11:74",
+        "cell:12:74",
+        "cell:13:74",
+        "cell:14:74",
+        "cell:15:74",
+        "cell:16:74",
+        "cell:17:74",
+        "cell:18:74",
+        "cell:19:74",
+        "cell:20:74",
+        "cell:21:74",
+        "cell:22:74",
+        "cell:23:74",
+        "cell:24:74",
+        "cell:25:74",
+        "cell:26:74",
+        "cell:27:74",
+        "cell:28:74",
+        "cell:29:74",
+        "cell:30:74",
+        "cell:31:74",
+        "cell:32:74",
+        "cell:33:74",
+        "cell:34:74",
+        "cell:35:74",
+        "cell:36:74"
+      ],
+      "original_target_cells": 868,
+      "retained_target_cells": 839,
+      "retained_target_fraction": 0.966589861751152,
+      "original_area": {
+        "uniform": 868.0,
+        "weighted": 868.0,
+        "reweighted": 868.0,
+        "striped": 868.0
+      },
+      "removed_area": {
+        "uniform": 29.0,
+        "weighted": 25.862995873714794,
+        "reweighted": 25.862995873714794,
+        "striped": 29.0
+      },
+      "retained_area": {
+        "uniform": 839.0,
+        "weighted": 842.1370041262852,
+        "reweighted": 842.1370041262852,
+        "striped": 839.0
+      }
+    },
+    {
+      "map": "distance_staggered_bridge",
+      "starts": [
+        [
+          34,
+          89
+        ],
+        [
+          45,
+          5
+        ]
+      ],
+      "edge_id": "e:000032",
+      "length": 18.0,
+      "endpoints": [
+        [
+          7,
+          52
+        ],
+        [
+          25,
+          52
+        ]
+      ],
+      "removed_cells": [
+        [
+          8,
+          52
+        ],
+        [
+          9,
+          52
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          11,
+          52
+        ],
+        [
+          12,
+          52
+        ],
+        [
+          13,
+          52
+        ],
+        [
+          14,
+          52
+        ],
+        [
+          15,
+          52
+        ],
+        [
+          16,
+          52
+        ],
+        [
+          17,
+          52
+        ],
+        [
+          18,
+          52
+        ],
+        [
+          19,
+          52
+        ],
+        [
+          20,
+          52
+        ],
+        [
+          21,
+          52
+        ],
+        [
+          22,
+          52
+        ],
+        [
+          23,
+          52
+        ],
+        [
+          24,
+          52
+        ]
+      ],
+      "removed_count": 17,
+      "removed_surface_ids": [
+        "cell:8:52",
+        "cell:9:52",
+        "cell:10:52",
+        "cell:11:52",
+        "cell:12:52",
+        "cell:13:52",
+        "cell:14:52",
+        "cell:15:52",
+        "cell:16:52",
+        "cell:17:52",
+        "cell:18:52",
+        "cell:19:52",
+        "cell:20:52",
+        "cell:21:52",
+        "cell:22:52",
+        "cell:23:52",
+        "cell:24:52"
+      ],
+      "original_target_cells": 800,
+      "retained_target_cells": 783,
+      "retained_target_fraction": 0.97875,
+      "original_area": {
+        "uniform": 800.0,
+        "weighted": 800.0,
+        "reweighted": 800.0,
+        "striped": 800.0
+      },
+      "removed_area": {
+        "uniform": 17.0,
+        "weighted": 21.82080657195582,
+        "reweighted": 21.82080657195582,
+        "striped": 17.0
+      },
+      "retained_area": {
+        "uniform": 783.0,
+        "weighted": 778.1791934280442,
+        "reweighted": 778.1791934280442,
+        "striped": 783.0
+      }
+    },
+    {
+      "map": "distance_irregular_loops",
+      "starts": [
+        [
+          0,
+          52
+        ],
+        [
+          33,
+          2
+        ]
+      ],
+      "edge_id": "e:000071",
+      "length": 12.0,
+      "endpoints": [
+        [
+          9,
+          59
+        ],
+        [
+          21,
+          59
+        ]
+      ],
+      "removed_cells": [
+        [
+          10,
+          59
+        ],
+        [
+          11,
+          59
+        ],
+        [
+          12,
+          59
+        ],
+        [
+          13,
+          59
+        ],
+        [
+          14,
+          59
+        ],
+        [
+          15,
+          59
+        ],
+        [
+          16,
+          59
+        ],
+        [
+          17,
+          59
+        ],
+        [
+          18,
+          59
+        ],
+        [
+          19,
+          59
+        ],
+        [
+          20,
+          59
+        ]
+      ],
+      "removed_count": 11,
+      "removed_surface_ids": [
+        "cell:10:59",
+        "cell:11:59",
+        "cell:12:59",
+        "cell:13:59",
+        "cell:14:59",
+        "cell:15:59",
+        "cell:16:59",
+        "cell:17:59",
+        "cell:18:59",
+        "cell:19:59",
+        "cell:20:59"
+      ],
+      "original_target_cells": 783,
+      "retained_target_cells": 772,
+      "retained_target_fraction": 0.9859514687100894,
+      "original_area": {
+        "uniform": 783.0,
+        "weighted": 783.0,
+        "reweighted": 783.0,
+        "striped": 783.0
+      },
+      "removed_area": {
+        "uniform": 11.0,
+        "weighted": 13.581782320247857,
+        "reweighted": 13.581782320247857,
+        "striped": 11.0
+      },
+      "retained_area": {
+        "uniform": 772.0,
+        "weighted": 769.4182176797522,
+        "reweighted": 769.4182176797522,
+        "striped": 772.0
+      }
+    },
+    {
+      "map": "distance_sparse_long",
+      "starts": [
+        [
+          0,
+          13
+        ],
+        [
+          2,
+          57
+        ]
+      ],
+      "edge_id": "e:000053",
+      "length": 23.0,
+      "endpoints": [
+        [
+          15,
+          43
+        ],
+        [
+          38,
+          43
+        ]
+      ],
+      "removed_cells": [
+        [
+          16,
+          43
+        ],
+        [
+          17,
+          43
+        ],
+        [
+          18,
+          43
+        ],
+        [
+          19,
+          43
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          21,
+          43
+        ],
+        [
+          22,
+          43
+        ],
+        [
+          23,
+          43
+        ],
+        [
+          24,
+          43
+        ],
+        [
+          25,
+          43
+        ],
+        [
+          26,
+          43
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          28,
+          43
+        ],
+        [
+          29,
+          43
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          31,
+          43
+        ],
+        [
+          32,
+          43
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          34,
+          43
+        ],
+        [
+          35,
+          43
+        ],
+        [
+          36,
+          43
+        ],
+        [
+          37,
+          43
+        ]
+      ],
+      "removed_count": 22,
+      "removed_surface_ids": [
+        "cell:16:43",
+        "cell:17:43",
+        "cell:18:43",
+        "cell:19:43",
+        "cell:20:43",
+        "cell:21:43",
+        "cell:22:43",
+        "cell:23:43",
+        "cell:24:43",
+        "cell:25:43",
+        "cell:26:43",
+        "cell:27:43",
+        "cell:28:43",
+        "cell:29:43",
+        "cell:30:43",
+        "cell:31:43",
+        "cell:32:43",
+        "cell:33:43",
+        "cell:34:43",
+        "cell:35:43",
+        "cell:36:43",
+        "cell:37:43"
+      ],
+      "original_target_cells": 765,
+      "retained_target_cells": 743,
+      "retained_target_fraction": 0.9712418300653595,
+      "original_area": {
+        "uniform": 765.0,
+        "weighted": 765.0,
+        "reweighted": 765.0,
+        "striped": 765.0
+      },
+      "removed_area": {
+        "uniform": 22.0,
+        "weighted": 21.59493911079665,
+        "reweighted": 21.59493911079665,
+        "striped": 22.0
+      },
+      "retained_area": {
+        "uniform": 743.0,
+        "weighted": 743.4050608892034,
+        "reweighted": 743.4050608892034,
+        "striped": 743.0
+      }
+    }
+  ],
+  "original_file_hashes": {
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\__init__.py": "d6f311e0a446edc3414dcd67674399db8b8f489c060957dcec5346f66fd108df",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\actions.py": "468a6b036bb9c80a67ce2ceb256bdd5a0137f7ca60c8fe66b71120aafb029b76",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\agent.py": "ddbdf40662c06a871beaf53d327b561014d45cfe6a7c1c6536c67d63067fe027",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\analysis.py": "7618732829f20a443e79ee93a08acf3775524176e13caace4cbe107659b3d5ee",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\baselines.py": "7ef20c8e97eec2e5b6be0d03c9b9e273c89f7c4059ee472d980f807755e3bf32",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\best_checkpoint.py": "a9d6852a959b3c591691ae90b21a79cbe4295fcea3c5dabefa6438f39d40e3ff",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\cli.py": "9a047835ed2c872f2d389d1e026f736a684f9ea23e26d7c1ce3c382addee478d",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\config.py": "476abe5535f5b4be5322e1265bd9eef7627288c7e76826371efb425a871ce964",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\demonstration_memory.py": "8b56cb8304c6e88c65eb1869eaa4de15ec6b25fa402597a6c6812f44fe1f7934",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\demonstrations.py": "b5f7acb79d6c2ec32f30bbce7aa124451cdc7b5354d314bebad992f30cdb8660",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\diagnostics.py": "735827e55cb45b13c18b66c92561c4f7fdfde26e43edafc3cff54fba209ea433",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\environment.py": "59de93bf7ce8b3eae5ed6e14f654ea08a522d1ee4a6b6cc58c6e363e92a820ac",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\guidance.py": "800dc111ce7d2f3261e7328a8811a480bb69677d43313e403fcf7484b0026050",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\learning_diagnostics.py": "93b2a0f5992e58e7325879a2f424c2b0e1d7214a7da2db5dd0d715740f6a2dd6",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\networks.py": "6863adf37ed464adbe10c74d1176094727fea73e7daf73345e0accea2bd6be4e",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\physics.py": "7885958783c99ce2388ff024de5081f049f99ce6cc0cc5587882e58a768f1a63",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\replay.py": "8eb61768d57b96db5b6b47f8a6d9617370fdc68a31a793a7658a2bfc65b78e61",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\rewards.py": "cad678a7b2e8b36d2a69e6d548d3d5af40b4c73c7e01c76179b2a0b3aa93ed09",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\runner.py": "f9d15ea353576f073b7c1d4a3bcafb9266eeb2214013f2fe625ddf261771f5c9",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\selection_evaluation.py": "0835d2129c2f69c2a5971e8e12e904a08b8c592ba873e13b0b5b6821bc11a577",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\storage.py": "595697acf307f47fb38ebe27a259f4ee273ead1e78152de00def91a9e7a83b87",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\tasks.py": "157d2cb03f224cc13b1d4c66e7f44f87c449846d2223a094af802e0c0126dec0",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\topology.py": "8bfe5a0efdd5d7c70353e134689b8e6fc8d0435311c34b3e5292f9160b98ae0d",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\trajectory_refinement.py": "03a0a3871f6d37c99df2337099c33f51a3ae4c9c156b9f3a0bf4150da10091b2",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\04-算法设计与实现\\清扫臂覆盖训练工程_20261104\\valve_rl\\visualization.py": "ed15d9257faa1a2da43a079e54effdb99bbd8fe0a945313016593275a0653608",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\audit_frontier_distance.py": "d6250e942f5fc9f06972b536b564a07abf649971188c5c6ac937b1443ece5881",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\beam_distance_maps.py": "c7d438e9affeeaa321effb323b29b8c5f18d0b3667d22f3a0123fc63ef45ea24",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\beam_features.py": "20355132d74b0aaf0f9e62b4538133f74dd97bb55f7f5c6c32b2d61c31e8589c",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\beam_finish_maps.py": "c99386fc0bb5a7fa1ec9cbc16ce25951f2d28e47026a1fe13a45288d1f5d6787",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\beam_maps.py": "0e28f7e46cc047e484008913def15b2d8cd5b09b898e932a16eb12f926d652ea",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\beam_stress_maps.py": "881083ca8c48316a511a1e46e0e772a25aaf059a233f2ba63278890b49ebdfa9",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\compare_distance.py": "488f5863f21fdc76671690d086c725623377693349a8cf40a02eb96cd0406374",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\compare_onward.py": "1bffd2e5a29e925cea241f4730d3722e1dded7bc384e4d16d96b3daf06f0f79e",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\compare_remaining.py": "921478d8c7f3a8b4068efa48845fd99d76ef5436725981bd7d77866bf7fdb1e9",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\diagnose_multimap.py": "75723c54f94b642120a7c88536e43058470dcf9a47fa8bc8c4fc4b0075ffffcd",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_chain_three\\areas.json": "7c656f11b7b14bf52a983abfa8dcbfa204ad33c4f790e80f0a63d6fe2c9fcfd5",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_chain_three\\map.json": "f6de6c6057ccb4dc1b9916f3285e909ff1a3488488e01a6cf35902e0108dd871",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_irregular_loops\\areas.json": "9bc8fa81aa711cdaf1d0638f1a994c7c1c9110a85c7a25128d0673f58ca8786b",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_irregular_loops\\map.json": "1aa60582fc87d32ae24073d455c9424aa72271efd1bafe7e9161ca01f5bd950a",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_sparse_long\\areas.json": "a2e38e011e45288a0af4e9872ead74307e5847678adc0ee19761a2706de02493",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_sparse_long\\map.json": "6ef0fe5f7e95f87c460152c2293bf69aadf6230f7a464009f38b7ed660d5803f",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_staggered_bridge\\areas.json": "5775bbfd6c66f69b01caf74197cd82bab9cc483bc0326003793aa689d1092d76",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\maps\\distance_staggered_bridge\\map.json": "2bac1101a7c08b2f9828f208b5270cd1c800317fffe17c6b962839d097a7b0d3",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\distance_v4_20261127\\heldout_distance\\suite.json": "88355b3c898cf7e85f133527863848da871dbc83890351e04c1144f9fd3dc1a7",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\edge_dqn.py": "8935673f81a6dd30ff9e6283798169fcc38e9930386c1630ecca55495cff433e",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\plot_onward_routes.py": "c0493bae2ab1a02ff96e0a9772573b129cf4972339198ca0d236add48575711d",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\plot_transfer.py": "2e98646baf53e618ba419887d0e3b43a5e8cce34a5fce8e284f96d6c4b9b19db",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_101\\complete.json": "62ab77c8a1dfe25cfc7fca906842dcdf4a918615dd4c4e486f21ea0268dffe3c",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_101\\selected_model.pt": "dc95d7c9a8003f507d49e4dded1fe2a48be61862eaa8359d6a27b653ee290daa",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_101\\training_protocol.json": "f945f227252410de5130eec917c306cfa391235402e7d51e752841f0e1b797f0",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_202\\complete.json": "0a1f494a6c286ba5837649cbf90dc555d12f73eafce5a0609e63256e8bea52ac",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_202\\selected_model.pt": "e4878579119f84eb1b041fefed67cf5097dfd71b14de36e5f230dd59f8ba3459",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_202\\training_protocol.json": "07c7e253fcb3e21203a984ff71136edb10d895a0a0b9bd7589c05e55628da52d",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_303\\complete.json": "874c2ee33f1060b3076749a0eb7228bf0581f055cad3a7ad3b62a85dbcce0caa",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_303\\selected_model.pt": "51c336d52a661c2fb80e4f8827f10b8309329a89879ce9915f4b47b9e5bb13db",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\seed_303\\training_protocol.json": "a40e3c492415a8ea3f48a4eefa11c81707f2a5d954c231790c4b915c11c80d7a",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\stability_v2\\suite.json": "02bf49a844ac20821bb45747c46e9d0c663d3b420b288d754d5eae03462a2fc8",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\test_edge_dqn.py": "d6282cfec03de76fa24bf4600ccfdb870c7c00ef358adb3b914bd23d4647c845",
+    "F:\\codex_workplace\\project-0003-研究生毕业论文\\06-论文写作\\2026-11-10-小论文实验验证\\实验记录\\多梁网纯强化学习_20261126\\train_multimap.py": "f15984c95b58e7405d774568063ceaa5c40063cd9a2e882ab2d171222df6a3eb"
+  },
+  "evidence_input_hashes": {
+    "run_disturbance.py": "c802498e2aeb72c703a9a958590a4a9f0166ebf881ec2452f0e4fe00a79676cc",
+    "test_disturbance.py": "35a3cb6b4520dc113e6efaac545d11aa4a20845c6ef7fc4d2c9b949a3d5fc210",
+    "maps_clean\\suite.json": "a06dd03481b3c045c9433256f61ead82fd4c17631d66e7c1797ab2851a386d81",
+    "maps_clean\\maps\\distance_chain_three\\areas.json": "7c656f11b7b14bf52a983abfa8dcbfa204ad33c4f790e80f0a63d6fe2c9fcfd5",
+    "maps_clean\\maps\\distance_chain_three\\map.json": "f6de6c6057ccb4dc1b9916f3285e909ff1a3488488e01a6cf35902e0108dd871",
+    "maps_clean\\maps\\distance_irregular_loops\\areas.json": "9bc8fa81aa711cdaf1d0638f1a994c7c1c9110a85c7a25128d0673f58ca8786b",
+    "maps_clean\\maps\\distance_irregular_loops\\map.json": "1aa60582fc87d32ae24073d455c9424aa72271efd1bafe7e9161ca01f5bd950a",
+    "maps_clean\\maps\\distance_sparse_long\\areas.json": "a2e38e011e45288a0af4e9872ead74307e5847678adc0ee19761a2706de02493",
+    "maps_clean\\maps\\distance_sparse_long\\map.json": "6ef0fe5f7e95f87c460152c2293bf69aadf6230f7a464009f38b7ed660d5803f",
+    "maps_clean\\maps\\distance_staggered_bridge\\areas.json": "5775bbfd6c66f69b01caf74197cd82bab9cc483bc0326003793aa689d1092d76",
+    "maps_clean\\maps\\distance_staggered_bridge\\map.json": "2bac1101a7c08b2f9828f208b5270cd1c800317fffe17c6b962839d097a7b0d3",
+    "maps_disturbed\\suite.json": "8b05ee2a4112e3c0c1fa50a1cce1362cebbc5dfbde1711758d00eac79654e851",
+    "maps_disturbed\\maps\\distance_chain_three\\areas.json": "eca94abab1df537245ce113a2f4b2bc11c7cb904139f9f3de9587527160918a1",
+    "maps_disturbed\\maps\\distance_chain_three\\map.json": "20d4daae8f8f702cb0b2a5bd478671af497c57eb24b3a3b53c0f3d4697ccab61",
+    "maps_disturbed\\maps\\distance_irregular_loops\\areas.json": "79fd1bdb80f6f78eb9347313e5f4ceb2cfe919e82a3a9afe084186cfe5e14cc4",
+    "maps_disturbed\\maps\\distance_irregular_loops\\map.json": "791b1da8471e45130f912071beda2100e2cd18bde00e7db8992643efd326211f",
+    "maps_disturbed\\maps\\distance_sparse_long\\areas.json": "05b487bd9ff36a93c0273b59aececbba3e865b83383fff74318b7b49aef00101",
+    "maps_disturbed\\maps\\distance_sparse_long\\map.json": "339fc93fa36bdcd7d6a3b7819e1bcfba7419fbab53e3299655c564ecb78324cb",
+    "maps_disturbed\\maps\\distance_staggered_bridge\\areas.json": "8cef0f5d185565eab22a8b5f9322802885f2fdfe642a237b1a256bc9e1572b32",
+    "maps_disturbed\\maps\\distance_staggered_bridge\\map.json": "926109016b2560669f6eb73f7dd7eee1e1b67f9ae6c27af553ac2da1a31c955b"
+  }
+}

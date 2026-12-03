@@ -1,0 +1,436 @@
+{
+  "seeds": [
+    101
+  ],
+  "selected_model": {
+    "checkpoint": "selected_model.pt",
+    "seeds": [
+      101
+    ],
+    "regression_all": {
+      "trials": 66,
+      "successes": 66,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 1686.3952640631976,
+      "mean_steps": 126.21212121212122,
+      "mean_wall_seconds": 0.29076906514114165
+    },
+    "regression_prototype_354": {
+      "trials": 10,
+      "successes": 10,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 1366.9465899876368,
+      "mean_steps": 109.4,
+      "mean_wall_seconds": 0.19711753001902252
+    },
+    "regression_by_map": {
+      "test_00": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 246.6207202031289,
+        "mean_steps": 18.25,
+        "mean_wall_seconds": 0.027035762468585745
+      },
+      "test_01": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 532.867085065487,
+        "mean_steps": 46.375,
+        "mean_wall_seconds": 0.06578848749632016
+      },
+      "test_02": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1067.161198142779,
+        "mean_steps": 81.25,
+        "mean_wall_seconds": 0.14636823753244244
+      },
+      "test_03": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1478.4876265166033,
+        "mean_steps": 120,
+        "mean_wall_seconds": 0.21106132498243824
+      },
+      "expanded_799": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2718.477963731029,
+        "mean_steps": 180.16666666666666,
+        "mean_wall_seconds": 0.45143044999955845
+      },
+      "expanded_815": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2755.2996283821253,
+        "mean_steps": 184.66666666666666,
+        "mean_wall_seconds": 0.4860473499478151
+      },
+      "expanded_891": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2876.5229861983407,
+        "mean_steps": 225.16666666666666,
+        "mean_wall_seconds": 0.5987349333008751
+      },
+      "irregular_966": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 3488.2875031669532,
+        "mean_steps": 261.5,
+        "mean_wall_seconds": 0.733379349966223
+      },
+      "prototype_354": {
+        "trials": 10,
+        "successes": 10,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1366.9465899876368,
+        "mean_steps": 109.4,
+        "mean_wall_seconds": 0.19711753001902252
+      }
+    },
+    "stress_all_32": {
+      "trials": 32,
+      "successes": 32,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 2779.75250180707,
+      "mean_steps": 133.5625,
+      "mean_wall_seconds": 0.3255446687398944
+    },
+    "stress_by_map_32": {
+      "stress_bridge_two": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2421.4029700710535,
+        "mean_steps": 127.75,
+        "mean_wall_seconds": 0.285092625010293
+      },
+      "stress_bridge_three": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2945.63374961532,
+        "mean_steps": 160.625,
+        "mean_wall_seconds": 0.4000838624779135
+      },
+      "stress_sparse_cross": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 2620.5998204979915,
+        "mean_steps": 88.5,
+        "mean_wall_seconds": 0.23718443748657592
+      },
+      "stress_area_hotspot": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 3131.3734670439158,
+        "mean_steps": 157.375,
+        "mean_wall_seconds": 0.3798177499847952
+      }
+    },
+    "stress_online16": {
+      "trials": 16,
+      "successes": 16,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 2776.5023766864833,
+      "mean_steps": 132.9375,
+      "mean_wall_seconds": 0.32614269373880234
+    },
+    "stress_online16_paired_vs": null,
+    "regression_paired_vs": null,
+    "disturbance": {
+      "clean": {
+        "trials": 16,
+        "successes": 16,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 3042.0264681710682,
+        "mean_steps": 186.9375,
+        "mean_wall_seconds": 0.4817058999615256
+      },
+      "disturbed": {
+        "trials": 16,
+        "successes": 14,
+        "mean_area_coverage": 0.9083262661133207,
+        "mean_cell_coverage": 0.9106078665077473,
+        "mean_completion_time": 3048.561632853455,
+        "mean_steps": 243.125,
+        "mean_wall_seconds": 0.570536081228056
+      },
+      "paired_outcomes": {
+        "both_success": 14,
+        "clean_success_disturbed_failure": 2
+      },
+      "common_pairs": 14,
+      "clean_common_mean_seed_equal": 3021.984228076324,
+      "disturbed_common_mean_seed_equal": 3048.561632853455
+    },
+    "raw_counts": {
+      "reg": 66,
+      "stress": 32,
+      "clean": 16,
+      "dist": 16
+    }
+  },
+  "final_model": {
+    "checkpoint": "final_model.pt",
+    "seeds": [
+      101
+    ],
+    "regression_all": {
+      "trials": 66,
+      "successes": 66,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 2039.6278525696164,
+      "mean_steps": 145.95454545454547,
+      "mean_wall_seconds": 0.364960898486474
+    },
+    "regression_prototype_354": {
+      "trials": 10,
+      "successes": 10,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 1289.8484939143561,
+      "mean_steps": 98.7,
+      "mean_wall_seconds": 0.18885315996594726
+    },
+    "regression_by_map": {
+      "test_00": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 279.08861369156944,
+        "mean_steps": 20,
+        "mean_wall_seconds": 0.02929176250472665
+      },
+      "test_01": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 611.4285384767438,
+        "mean_steps": 50.25,
+        "mean_wall_seconds": 0.08187716253451072
+      },
+      "test_02": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1042.9080169259255,
+        "mean_steps": 78.125,
+        "mean_wall_seconds": 0.16886610005167313
+      },
+      "test_03": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1341.6411736873597,
+        "mean_steps": 102.875,
+        "mean_wall_seconds": 0.2383544499753043
+      },
+      "expanded_799": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4533.497163853336,
+        "mean_steps": 296.1666666666667,
+        "mean_wall_seconds": 0.8010576500479752
+      },
+      "expanded_815": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4383.0716662672885,
+        "mean_steps": 293,
+        "mean_wall_seconds": 0.7782613332383335
+      },
+      "expanded_891": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 3235.0921905417617,
+        "mean_steps": 238.83333333333334,
+        "mean_wall_seconds": 0.6374266833687822
+      },
+      "irregular_966": {
+        "trials": 6,
+        "successes": 6,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 3767.742744037336,
+        "mean_steps": 278,
+        "mean_wall_seconds": 0.7918829833312581
+      },
+      "prototype_354": {
+        "trials": 10,
+        "successes": 10,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 1289.8484939143561,
+        "mean_steps": 98.7,
+        "mean_wall_seconds": 0.18885315996594726
+      }
+    },
+    "stress_all_32": {
+      "trials": 32,
+      "successes": 32,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 4875.240846298931,
+      "mean_steps": 241.5625,
+      "mean_wall_seconds": 0.6478742999606766
+    },
+    "stress_by_map_32": {
+      "stress_bridge_two": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4429.457885344574,
+        "mean_steps": 252,
+        "mean_wall_seconds": 0.6544162999780383
+      },
+      "stress_bridge_three": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4155.790981995922,
+        "mean_steps": 225.875,
+        "mean_wall_seconds": 0.6243323248927481
+      },
+      "stress_sparse_cross": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4548.021171162507,
+        "mean_steps": 221.875,
+        "mean_wall_seconds": 0.614254699961748
+      },
+      "stress_area_hotspot": {
+        "trials": 8,
+        "successes": 8,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 6367.693346692721,
+        "mean_steps": 266.5,
+        "mean_wall_seconds": 0.6984938750101719
+      }
+    },
+    "stress_online16": {
+      "trials": 16,
+      "successes": 16,
+      "mean_area_coverage": 1.0,
+      "mean_cell_coverage": 1.0,
+      "mean_completion_time": 4902.846055975722,
+      "mean_steps": 249.1875,
+      "mean_wall_seconds": 0.6651307499414543
+    },
+    "stress_online16_paired_vs": null,
+    "regression_paired_vs": null,
+    "disturbance": {
+      "clean": {
+        "trials": 16,
+        "successes": 16,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4202.383593004776,
+        "mean_steps": 258.3125,
+        "mean_wall_seconds": 0.6642541561886901
+      },
+      "disturbed": {
+        "trials": 16,
+        "successes": 16,
+        "mean_area_coverage": 1.0,
+        "mean_cell_coverage": 1.0,
+        "mean_completion_time": 4545.4359157400795,
+        "mean_steps": 268.625,
+        "mean_wall_seconds": 0.6805758812552085
+      },
+      "paired_outcomes": {
+        "both_success": 16
+      },
+      "common_pairs": 16,
+      "clean_common_mean_seed_equal": 4202.383593004776,
+      "disturbed_common_mean_seed_equal": 4545.4359157400795
+    },
+    "raw_counts": {
+      "reg": 66,
+      "stress": 32,
+      "clean": 16,
+      "dist": 16
+    }
+  },
+  "baselines": null,
+  "archived_v2_reference": {
+    "regression_198": {
+      "successes": 196,
+      "trials": 198,
+      "mean_area_coverage": 0.99998,
+      "mean_completion_time": 2215.19
+    },
+    "regression_prototype_354": {
+      "successes": 30,
+      "trials": 30,
+      "mean_completion_time": 1978.42
+    },
+    "stress_32_96": {
+      "successes": 89,
+      "trials": 96,
+      "mean_area_coverage": 0.9738,
+      "mean_completion_time": 4170.81
+    },
+    "stress_online16_48": {
+      "successes": 46,
+      "trials": 48,
+      "mean_area_coverage": 0.9831,
+      "mean_completion_time": 4370.36
+    },
+    "disturbance_clean_48": {
+      "successes": 43,
+      "trials": 48,
+      "success_rate_pct": 89.58
+    },
+    "disturbance_disturbed_48": {
+      "successes": 38,
+      "trials": 48,
+      "success_rate_pct": 79.17
+    }
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "map": "stress_bridge_two",
+    "split": "test",
+    "shape": [
+      41,
+      62
+    ],
+    "target_cells": 672,
+    "natural_nodes": 66,
+    "starts": [
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        59
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        40,
+        2
+      ]
+    ],
+    "raster": "maps\\stress_bridge_two\\map.json",
+    "areas": "maps\\stress_bridge_two\\areas.json",
+    "raster_hash": "63d130e38e5ce92ebd0a6d3557615384d7179196bb2015f5bf72e1eb04866996",
+    "areas_hash": "5a4496062c980b7a9a360f148621ea7467a6f13527b4019115a7cf11947f8142"
+  },
+  {
+    "map": "stress_bridge_three",
+    "split": "test",
+    "shape": [
+      45,
+      67
+    ],
+    "target_cells": 835,
+    "natural_nodes": 82,
+    "starts": [
+      [
+        44,
+        60
+      ],
+      [
+        44,
+        2
+      ],
+      [
+        44,
+        25
+      ],
+      [
+        0,
+        43
+      ]
+    ],
+    "raster": "maps\\stress_bridge_three\\map.json",
+    "areas": "maps\\stress_bridge_three\\areas.json",
+    "raster_hash": "ca769d0c74db46f71340dbbf9510a7f75ca9343df28e5d6623ede93194114406",
+    "areas_hash": "50e8e0193d8cf89485a1c5bebe79b2369fb74990b8e68c5ae98790c36264caaf"
+  },
+  {
+    "map": "stress_sparse_cross",
+    "split": "test",
+    "shape": [
+      44,
+      72
+    ],
+    "target_cells": 713,
+    "natural_nodes": 46,
+    "starts": [
+      [
+        0,
+        69
+      ],
+      [
+        43,
+        2
+      ],
+      [
+        43,
+        32
+      ],
+      [
+        43,
+        19
+      ]
+    ],
+    "raster": "maps\\stress_sparse_cross\\map.json",
+    "areas": "maps\\stress_sparse_cross\\areas.json",
+    "raster_hash": "85e75c6e84ae71a106467f6cffd077f037727a50e44cd31badd0c5781b6dcc7c",
+    "areas_hash": "39d1316178fa0d249c8e32b0c8ea5124fd51394d4db2fdf6da7664682bb4a12a"
+  },
+  {
+    "map": "stress_area_hotspot",
+    "split": "test",
+    "shape": [
+      43,
+      76
+    ],
+    "target_cells": 787,
+    "natural_nodes": 76,
+    "starts": [
+      [
+        0,
+        39
+      ],
+      [
+        0,
+        73
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        28
+      ]
+    ],
+    "raster": "maps\\stress_area_hotspot\\map.json",
+    "areas": "maps\\stress_area_hotspot\\areas.json",
+    "raster_hash": "e09f93373213d616521067fcf413941a41390585a62ba60acba2a9e141e82882",
+    "areas_hash": "10c6975065ace959e62f0954c576de9818e31218a29aa6d580c26308470af657"
+  }
+]

@@ -1,0 +1,10 @@
+suite,label,cpu_wall_s_per_ep,mean_completion_time_s
+Reg-198,Proposed (sel.),0.27141,1607.693
+Reg-198,Proposed (final),0.30687,1800.5372
+Reg-198,A* (Reg),0.14125,1973.2237
+Reg-198,Time-greedy (Reg),3.07908,1914.3862
+Reg-198,Nearest (Reg),12.003,1811.6585
+Stress-16,"Proposed (sel., St16)",0.32092,2725.8406
+Stress-16,A* (St16),0.14776,3279.2377
+Stress-16,Time-greedy (St16),3.19104,3464.7856
+Stress-16,Nearest (St16),7.80877,3248.5687

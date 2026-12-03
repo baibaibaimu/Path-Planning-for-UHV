@@ -1,0 +1,98 @@
+[
+  {
+    "map": "distance_chain_three",
+    "split": "test",
+    "shape": [
+      44,
+      95
+    ],
+    "target_cells": 839,
+    "natural_nodes": 91,
+    "starts": [
+      [
+        10,
+        27
+      ],
+      [
+        0,
+        89
+      ]
+    ],
+    "raster": "maps\\distance_chain_three\\map.json",
+    "areas": "maps\\distance_chain_three\\areas.json",
+    "raster_hash": "20d4daae8f8f702cb0b2a5bd478671af497c57eb24b3a3b53c0f3d4697ccab61",
+    "areas_hash": "eca94abab1df537245ce113a2f4b2bc11c7cb904139f9f3de9587527160918a1"
+  },
+  {
+    "map": "distance_staggered_bridge",
+    "split": "test",
+    "shape": [
+      46,
+      91
+    ],
+    "target_cells": 783,
+    "natural_nodes": 76,
+    "starts": [
+      [
+        34,
+        89
+      ],
+      [
+        45,
+        5
+      ]
+    ],
+    "raster": "maps\\distance_staggered_bridge\\map.json",
+    "areas": "maps\\distance_staggered_bridge\\areas.json",
+    "raster_hash": "926109016b2560669f6eb73f7dd7eee1e1b67f9ae6c27af553ac2da1a31c955b",
+    "areas_hash": "8cef0f5d185565eab22a8b5f9322802885f2fdfe642a237b1a256bc9e1572b32"
+  },
+  {
+    "map": "distance_irregular_loops",
+    "split": "test",
+    "shape": [
+      36,
+      73
+    ],
+    "target_cells": 772,
+    "natural_nodes": 138,
+    "starts": [
+      [
+        0,
+        52
+      ],
+      [
+        33,
+        2
+      ]
+    ],
+    "raster": "maps\\distance_irregular_loops\\map.json",
+    "areas": "maps\\distance_irregular_loops\\areas.json",
+    "raster_hash": "791b1da8471e45130f912071beda2100e2cd18bde00e7db8992643efd326211f",
+    "areas_hash": "79fd1bdb80f6f78eb9347313e5f4ceb2cfe919e82a3a9afe084186cfe5e14cc4"
+  },
+  {
+    "map": "distance_sparse_long",
+    "split": "test",
+    "shape": [
+      46,
+      68
+    ],
+    "target_cells": 743,
+    "natural_nodes": 102,
+    "starts": [
+      [
+        0,
+        13
+      ],
+      [
+        2,
+        57
+      ]
+    ],
+    "raster": "maps\\distance_sparse_long\\map.json",
+    "areas": "maps\\distance_sparse_long\\areas.json",
+    "raster_hash": "339fc93fa36bdcd7d6a3b7819e1bcfba7419fbab53e3299655c564ecb78324cb",
+    "areas_hash": "05b487bd9ff36a93c0273b59aececbba3e865b83383fff74318b7b49aef00101"
+  }
+]

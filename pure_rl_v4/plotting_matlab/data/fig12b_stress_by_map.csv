@@ -1,0 +1,5 @@
+map,cells,proposed_selected_s,nearest_s,astar_coverage_s,time_greedy_s
+stress_bridge_two,672,2378.6491,2796.381,2898.4643,3176.721
+stress_sparse_cross,713,2598.077,3015.9542,2995.8115,3216.1824
+stress_area_hotspot,787,3052.045,3618.9738,3620.3705,3901.5838
+stress_bridge_three,835,2878.6295,3653.5195,3684.5602,3658.5457

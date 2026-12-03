@@ -1,0 +1,120 @@
+{
+  "rows": 31,
+  "cols": 85,
+  "primary_start": [
+    0,
+    84
+  ],
+  "secondary_starts": [
+    [
+      0,
+      4
+    ]
+  ],
+  "geometry": {
+    "longitudinal_cols": [
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      64,
+      69,
+      74,
+      79,
+      84
+    ],
+    "through_rows": [
+      10,
+      15
+    ],
+    "aligned_edge_row": 30,
+    "base_infill_spans": {
+      "20": [
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ]
+      ],
+      "25": [
+        [
+          0,
+          4
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ],
+        [
+          69,
+          79
+        ]
+      ]
+    },
+    "added_infill_spans": {
+      "20": [
+        [
+          74,
+          79
+        ]
+      ],
+      "22": [
+        [
+          54,
+          64
+        ],
+        [
+          69,
+          74
+        ]
+      ]
+    },
+    "original_pattern_preserved_columns": [
+      0,
+      49
+    ]
+  },
+  "connected_components": 1,
+  "target_cells": 815,
+  "grid_edges": 866,
+  "topology_nodes": 104,
+  "topology_edges": 155,
+  "beam_terminals": 21,
+  "junctions": 82,
+  "independent_cycles": 52,
+  "synthetic_area_weights": {
+    "uniform_total": 815.0,
+    "weighted_total": 815.0,
+    "assignment": "CAD-derived member-class density times nominal segment length",
+    "cad_density_source_sha256": "c4348ddf3145f91bd4c3386a31478d35c5e7dfdb3fc4d8bbe5a9ced3377e19a9"
+  },
+  "map_sha256": "c9d0cb77e506e0e9b9f33f1ea3b75c1e7e37a34fd774398517086fc4c54f840d",
+  "area_templates_sha256": "a0e1e0496b31023612505870ef32045d747c908b84d04b4e673c0c0e1b1a38a8"
+}

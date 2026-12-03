@@ -1,0 +1,197 @@
+{
+  "scenes": [
+    {
+      "index": 0,
+      "map": "stress_bridge_two",
+      "start_index": 0,
+      "start": [
+        0,
+        20
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 1,
+      "map": "stress_bridge_two",
+      "start_index": 0,
+      "start": [
+        0,
+        20
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 2,
+      "map": "stress_bridge_two",
+      "start_index": 1,
+      "start": [
+        0,
+        59
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 3,
+      "map": "stress_bridge_two",
+      "start_index": 1,
+      "start": [
+        0,
+        59
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 8,
+      "map": "stress_bridge_three",
+      "start_index": 0,
+      "start": [
+        44,
+        60
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 9,
+      "map": "stress_bridge_three",
+      "start_index": 0,
+      "start": [
+        44,
+        60
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 10,
+      "map": "stress_bridge_three",
+      "start_index": 1,
+      "start": [
+        44,
+        2
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 11,
+      "map": "stress_bridge_three",
+      "start_index": 1,
+      "start": [
+        44,
+        2
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 16,
+      "map": "stress_sparse_cross",
+      "start_index": 0,
+      "start": [
+        0,
+        69
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 17,
+      "map": "stress_sparse_cross",
+      "start_index": 0,
+      "start": [
+        0,
+        69
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 18,
+      "map": "stress_sparse_cross",
+      "start_index": 1,
+      "start": [
+        43,
+        2
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 19,
+      "map": "stress_sparse_cross",
+      "start_index": 1,
+      "start": [
+        43,
+        2
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 24,
+      "map": "stress_area_hotspot",
+      "start_index": 0,
+      "start": [
+        0,
+        39
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 25,
+      "map": "stress_area_hotspot",
+      "start_index": 0,
+      "start": [
+        0,
+        39
+      ],
+      "template": "weighted"
+    },
+    {
+      "index": 26,
+      "map": "stress_area_hotspot",
+      "start_index": 1,
+      "start": [
+        0,
+        73
+      ],
+      "template": "uniform"
+    },
+    {
+      "index": 27,
+      "map": "stress_area_hotspot",
+      "start_index": 1,
+      "start": [
+        0,
+        73
+      ],
+      "template": "weighted"
+    }
+  ],
+  "training_feature_mode": "without_onward",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "scene_selection": "first two fixed starts in each of the four stress-map manifests",
+  "suite_hash": "56d7b86f02b952d076b6e5bf43b867eb66134cc4fe11ddf68db276b94f1f297c",
+  "training_suite_hash": "02bf49a844ac20821bb45747c46e9d0c663d3b420b288d754d5eae03462a2fc8",
+  "selected_models": {
+    "101": "dc95d7c9a8003f507d49e4dded1fe2a48be61862eaa8359d6a27b653ee290daa",
+    "202": "e4878579119f84eb1b041fefed67cf5097dfd71b14de36e5f230dd59f8ba3459",
+    "303": "51c336d52a661c2fb80e4f8827f10b8309329a89879ce9915f4b47b9e5bb13db"
+  },
+  "archived_evaluations": {
+    "101": "05956de2e2cb001d520ee9a6511938d7cf37cf347460ed3823a659ebe3738416",
+    "202": "0ecba566404d47613da26650e7e07d6af47df3cd519bd5c8e1d85d3b71a982b1",
+    "303": "38cd5df69c3ea919a5bfa6e9b8951f3791d74cac25384352ed93254dae0acc10"
+  },
+  "checkpoint_interactions": 80000,
+  "full_training_interactions": 100000,
+  "demonstrations": 0,
+  "network_evaluation_epsilon": 0,
+  "tie_random_seed": "training seed × 10007 + full suite scene index",
+  "max_node_actions": 600,
+  "baselines": [
+    "astar_coverage",
+    "time_greedy"
+  ],
+  "primary_metric": "complete target coverage by 600 node actions",
+  "time_metric": "simulated job time, only compared when both policies complete",
+  "wall_time_metric": "time to choose and execute a complete simulated attempt on the same CPU, excluding static map construction",
+  "no_baseline_routes_used_for_learning": true
+}

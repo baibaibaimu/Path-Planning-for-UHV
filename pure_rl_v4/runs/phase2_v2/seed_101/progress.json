@@ -1,0 +1,14 @@
+{
+  "seed": 101,
+  "interactions": 100000,
+  "updates": 24501,
+  "episodes": 1224,
+  "successes": 1212,
+  "elite_size": 2927,
+  "elite_adds": 130,
+  "refine_calls": 77,
+  "td_loss": 0.83583,
+  "epsilon": 0.02,
+  "margin_weight": 0.0,
+  "wall_seconds": 998.18
+}

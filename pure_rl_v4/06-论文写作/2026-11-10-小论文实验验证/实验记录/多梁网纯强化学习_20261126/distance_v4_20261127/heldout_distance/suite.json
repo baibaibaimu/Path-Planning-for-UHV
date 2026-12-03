@@ -1,0 +1,1002 @@
+[
+  {
+    "map": "distance_chain_three",
+    "split": "test",
+    "shape": [
+      44,
+      95
+    ],
+    "target_cells": 868,
+    "natural_nodes": 91,
+    "starts": [
+      [
+        10,
+        27
+      ],
+      [
+        0,
+        89
+      ],
+      [
+        43,
+        57
+      ],
+      [
+        0,
+        41
+      ]
+    ],
+    "raster": "maps\\distance_chain_three\\map.json",
+    "areas": "maps\\distance_chain_three\\areas.json",
+    "raster_hash": "f6de6c6057ccb4dc1b9916f3285e909ff1a3488488e01a6cf35902e0108dd871",
+    "areas_hash": "7c656f11b7b14bf52a983abfa8dcbfa204ad33c4f790e80f0a63d6fe2c9fcfd5",
+    "distance_properties": {
+      "seed": 1284101,
+      "target_cells": 868,
+      "grid_edges": 885,
+      "natural_topology_nodes": 91,
+      "independent_cycles": 18,
+      "terminal_count": 40,
+      "compartments": 3,
+      "bridge_members": [
+        {
+          "first": [
+            7,
+            23
+          ],
+          "last": [
+            7,
+            33
+          ],
+          "length_cells": 10,
+          "kind": "partition_bridge",
+          "zone": 0,
+          "assigned_width": 1.5520045701045846
+        },
+        {
+          "first": [
+            37,
+            57
+          ],
+          "last": [
+            37,
+            68
+          ],
+          "length_cells": 11,
+          "kind": "partition_bridge",
+          "zone": 1,
+          "assigned_width": 1.4584644143737762
+        }
+      ],
+      "compartment_components_after_bridge_removal": 3,
+      "low_area_terminal_members": [
+        {
+          "first": [
+            34,
+            5
+          ],
+          "last": [
+            34,
+            2
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.5605912070988831,
+          "tip": [
+            34,
+            2
+          ],
+          "surface_ids": [
+            "cell:34:4",
+            "cell:34:3",
+            "cell:34:2"
+          ]
+        },
+        {
+          "first": [
+            22,
+            5
+          ],
+          "last": [
+            22,
+            2
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.5159294792900582,
+          "tip": [
+            22,
+            2
+          ],
+          "surface_ids": [
+            "cell:22:4",
+            "cell:22:3",
+            "cell:22:2"
+          ]
+        },
+        {
+          "first": [
+            16,
+            89
+          ],
+          "last": [
+            16,
+            92
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 2,
+          "assigned_width": 0.5525384504832754,
+          "tip": [
+            16,
+            92
+          ],
+          "surface_ids": [
+            "cell:16:90",
+            "cell:16:91",
+            "cell:16:92"
+          ]
+        },
+        {
+          "first": [
+            28,
+            89
+          ],
+          "last": [
+            28,
+            92
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 2,
+          "assigned_width": 0.5546871768547793,
+          "tip": [
+            28,
+            92
+          ],
+          "surface_ids": [
+            "cell:28:90",
+            "cell:28:91",
+            "cell:28:92"
+          ]
+        },
+        {
+          "first": [
+            10,
+            23
+          ],
+          "last": [
+            10,
+            27
+          ],
+          "length_cells": 4,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.5864536797519204,
+          "tip": [
+            10,
+            27
+          ],
+          "surface_ids": [
+            "cell:10:24",
+            "cell:10:25",
+            "cell:10:26",
+            "cell:10:27"
+          ]
+        },
+        {
+          "first": [
+            22,
+            33
+          ],
+          "last": [
+            22,
+            29
+          ],
+          "length_cells": 4,
+          "kind": "low_area_terminal",
+          "zone": 1,
+          "assigned_width": 0.6033406058192552,
+          "tip": [
+            22,
+            29
+          ],
+          "surface_ids": [
+            "cell:22:32",
+            "cell:22:31",
+            "cell:22:30",
+            "cell:22:29"
+          ]
+        },
+        {
+          "first": [
+            16,
+            57
+          ],
+          "last": [
+            16,
+            60
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 1,
+          "assigned_width": 0.5422842180381655,
+          "tip": [
+            16,
+            60
+          ],
+          "surface_ids": [
+            "cell:16:58",
+            "cell:16:59",
+            "cell:16:60"
+          ]
+        },
+        {
+          "first": [
+            10,
+            68
+          ],
+          "last": [
+            10,
+            65
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 2,
+          "assigned_width": 0.5245614219907707,
+          "tip": [
+            10,
+            65
+          ],
+          "surface_ids": [
+            "cell:10:67",
+            "cell:10:66",
+            "cell:10:65"
+          ]
+        }
+      ],
+      "low_area_terminal_surface_ids": [
+        "cell:10:24",
+        "cell:10:25",
+        "cell:10:26",
+        "cell:10:27",
+        "cell:10:65",
+        "cell:10:66",
+        "cell:10:67",
+        "cell:16:58",
+        "cell:16:59",
+        "cell:16:60",
+        "cell:16:90",
+        "cell:16:91",
+        "cell:16:92",
+        "cell:22:2",
+        "cell:22:29",
+        "cell:22:3",
+        "cell:22:30",
+        "cell:22:31",
+        "cell:22:32",
+        "cell:22:4",
+        "cell:28:90",
+        "cell:28:91",
+        "cell:28:92",
+        "cell:34:2",
+        "cell:34:3",
+        "cell:34:4"
+      ],
+      "low_area_terminal_cell_count": 26,
+      "low_area_terminal_area_fraction": 0.010000612654500435,
+      "low_area_tip_weights": [
+        0.19796293463885822,
+        0.18219143021439202,
+        0.19511924513504306,
+        0.19587803009786853,
+        0.2070958124267708,
+        0.21305913364727178,
+        0.191498143124171,
+        0.18523964910728327
+      ],
+      "weighted_min": 0.18219143021439202,
+      "weighted_max": 2.7127177525540205,
+      "zone_width_factors": [
+        0.8649122061559803,
+        1.3787623080025369,
+        0.8882573816621531
+      ],
+      "nominal_low_member_width": 0.55,
+      "staggered_longitudinal_ends": false,
+      "area_source": "Synthetic unit beam segments times assigned exposed width; half to each endpoint; normalized by mean target-cell area",
+      "area_units": "normalized simulation area; not measured square metres",
+      "compatibility_aliases": {
+        "reweighted": "weighted",
+        "striped": "uniform"
+      },
+      "protocol": "New fixed seeds selected solely by topology, size and graph distance; test-only holdout; not a checkpoint-selection set",
+      "guidance": "none; no prior evaluation results, policy, checkpoint, route or demonstration loaded",
+      "structure_type": "three compartments joined by a chain of single long bridges",
+      "distance_checks": [
+        {
+          "start": [
+            10,
+            27
+          ],
+          "farthest_target": [
+            0,
+            89
+          ],
+          "shortest_graph_distance": 140,
+          "targets_farther_than_60": 343,
+          "target_fraction_farther_than_60": 0.3951612903225806
+        },
+        {
+          "start": [
+            0,
+            89
+          ],
+          "farthest_target": [
+            43,
+            5
+          ],
+          "shortest_graph_distance": 187,
+          "targets_farther_than_60": 603,
+          "target_fraction_farther_than_60": 0.6947004608294931
+        },
+        {
+          "start": [
+            43,
+            57
+          ],
+          "farthest_target": [
+            43,
+            5
+          ],
+          "shortest_graph_distance": 124,
+          "targets_farther_than_60": 323,
+          "target_fraction_farther_than_60": 0.3721198156682028
+        },
+        {
+          "start": [
+            0,
+            41
+          ],
+          "farthest_target": [
+            0,
+            89
+          ],
+          "shortest_graph_distance": 122,
+          "targets_farther_than_60": 507,
+          "target_fraction_farther_than_60": 0.5841013824884793
+        }
+      ],
+      "graph_diameter_lower_bound": 187,
+      "graph_diameter_lower_bound_witness": {
+        "first": [
+          0,
+          89
+        ],
+        "last": [
+          43,
+          5
+        ]
+      },
+      "distance_units": "Unit raster-edge lengths summed along the shortest path; equivalent to compressed beam-edge length, not the number of node decisions",
+      "normalized_area_min": 0.18219143021439202,
+      "normalized_area_max": 2.7127177525540205
+    }
+  },
+  {
+    "map": "distance_staggered_bridge",
+    "split": "test",
+    "shape": [
+      46,
+      91
+    ],
+    "target_cells": 800,
+    "natural_nodes": 76,
+    "starts": [
+      [
+        34,
+        89
+      ],
+      [
+        45,
+        5
+      ],
+      [
+        44,
+        39
+      ],
+      [
+        45,
+        20
+      ]
+    ],
+    "raster": "maps\\distance_staggered_bridge\\map.json",
+    "areas": "maps\\distance_staggered_bridge\\areas.json",
+    "raster_hash": "2bac1101a7c08b2f9828f208b5270cd1c800317fffe17c6b962839d097a7b0d3",
+    "areas_hash": "5775bbfd6c66f69b01caf74197cd82bab9cc483bc0326003793aa689d1092d76",
+    "distance_properties": {
+      "seed": 1284102,
+      "target_cells": 800,
+      "grid_edges": 814,
+      "natural_topology_nodes": 76,
+      "independent_cycles": 15,
+      "terminal_count": 36,
+      "compartments": 2,
+      "bridge_members": [
+        {
+          "first": [
+            7,
+            39
+          ],
+          "last": [
+            7,
+            52
+          ],
+          "length_cells": 13,
+          "kind": "partition_bridge",
+          "zone": 0,
+          "assigned_width": 1.3958276173885966
+        }
+      ],
+      "compartment_components_after_bridge_removal": 2,
+      "low_area_terminal_members": [
+        {
+          "first": [
+            40,
+            5
+          ],
+          "last": [
+            40,
+            2
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.6118185584074374,
+          "tip": [
+            40,
+            2
+          ],
+          "surface_ids": [
+            "cell:40:4",
+            "cell:40:3",
+            "cell:40:2"
+          ]
+        },
+        {
+          "first": [
+            28,
+            5
+          ],
+          "last": [
+            28,
+            1
+          ],
+          "length_cells": 4,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.5948607306753949,
+          "tip": [
+            28,
+            1
+          ],
+          "surface_ids": [
+            "cell:28:4",
+            "cell:28:3",
+            "cell:28:2",
+            "cell:28:1"
+          ]
+        },
+        {
+          "first": [
+            40,
+            85
+          ],
+          "last": [
+            40,
+            89
+          ],
+          "length_cells": 4,
+          "kind": "low_area_terminal",
+          "zone": 1,
+          "assigned_width": 0.6067082871875842,
+          "tip": [
+            40,
+            89
+          ],
+          "surface_ids": [
+            "cell:40:86",
+            "cell:40:87",
+            "cell:40:88",
+            "cell:40:89"
+          ]
+        },
+        {
+          "first": [
+            34,
+            85
+          ],
+          "last": [
+            34,
+            89
+          ],
+          "length_cells": 4,
+          "kind": "low_area_terminal",
+          "zone": 1,
+          "assigned_width": 0.6299871605866979,
+          "tip": [
+            34,
+            89
+          ],
+          "surface_ids": [
+            "cell:34:86",
+            "cell:34:87",
+            "cell:34:88",
+            "cell:34:89"
+          ]
+        },
+        {
+          "first": [
+            16,
+            39
+          ],
+          "last": [
+            16,
+            42
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 0,
+          "assigned_width": 0.5789068376480325,
+          "tip": [
+            16,
+            42
+          ],
+          "surface_ids": [
+            "cell:16:40",
+            "cell:16:41",
+            "cell:16:42"
+          ]
+        },
+        {
+          "first": [
+            40,
+            52
+          ],
+          "last": [
+            40,
+            49
+          ],
+          "length_cells": 3,
+          "kind": "low_area_terminal",
+          "zone": 1,
+          "assigned_width": 0.5666504803740731,
+          "tip": [
+            40,
+            49
+          ],
+          "surface_ids": [
+            "cell:40:51",
+            "cell:40:50",
+            "cell:40:49"
+          ]
+        }
+      ],
+      "low_area_terminal_surface_ids": [
+        "cell:16:40",
+        "cell:16:41",
+        "cell:16:42",
+        "cell:28:1",
+        "cell:28:2",
+        "cell:28:3",
+        "cell:28:4",
+        "cell:34:86",
+        "cell:34:87",
+        "cell:34:88",
+        "cell:34:89",
+        "cell:40:2",
+        "cell:40:3",
+        "cell:40:4",
+        "cell:40:49",
+        "cell:40:50",
+        "cell:40:51",
+        "cell:40:86",
+        "cell:40:87",
+        "cell:40:88",
+        "cell:40:89"
+      ],
+      "low_area_terminal_cell_count": 21,
+      "low_area_terminal_area_fraction": 0.009816186536380249,
+      "low_area_tip_weights": [
+        0.22235424995349362,
+        0.21619123803699694,
+        0.22049701547027176,
+        0.2289572956682046,
+        0.21039308780243826,
+        0.20593873921924535
+      ],
+      "weighted_min": 0.20593873921924535,
+      "weighted_max": 2.3957226085071723,
+      "zone_width_factors": [
+        0.9877446583621918,
+        1.2270494430290242
+      ],
+      "nominal_low_member_width": 0.6,
+      "staggered_longitudinal_ends": true,
+      "area_source": "Synthetic unit beam segments times assigned exposed width; half to each endpoint; normalized by mean target-cell area",
+      "area_units": "normalized simulation area; not measured square metres",
+      "compatibility_aliases": {
+        "reweighted": "weighted",
+        "striped": "uniform"
+      },
+      "protocol": "New fixed seeds selected solely by topology, size and graph distance; test-only holdout; not a checkpoint-selection set",
+      "guidance": "none; no prior evaluation results, policy, checkpoint, route or demonstration loaded",
+      "structure_type": "staggered longitudinal ends in two compartments with one bridge",
+      "distance_checks": [
+        {
+          "start": [
+            34,
+            89
+          ],
+          "farthest_target": [
+            45,
+            5
+          ],
+          "shortest_graph_distance": 149,
+          "targets_farther_than_60": 457,
+          "target_fraction_farther_than_60": 0.57125
+        },
+        {
+          "start": [
+            45,
+            5
+          ],
+          "farthest_target": [
+            40,
+            89
+          ],
+          "shortest_graph_distance": 155,
+          "targets_farther_than_60": 516,
+          "target_fraction_farther_than_60": 0.645
+        },
+        {
+          "start": [
+            44,
+            39
+          ],
+          "farthest_target": [
+            40,
+            89
+          ],
+          "shortest_graph_distance": 120,
+          "targets_farther_than_60": 461,
+          "target_fraction_farther_than_60": 0.57625
+        },
+        {
+          "start": [
+            45,
+            20
+          ],
+          "farthest_target": [
+            40,
+            89
+          ],
+          "shortest_graph_distance": 140,
+          "targets_farther_than_60": 408,
+          "target_fraction_farther_than_60": 0.51
+        }
+      ],
+      "graph_diameter_lower_bound": 155,
+      "graph_diameter_lower_bound_witness": {
+        "first": [
+          45,
+          5
+        ],
+        "last": [
+          40,
+          89
+        ]
+      },
+      "distance_units": "Unit raster-edge lengths summed along the shortest path; equivalent to compressed beam-edge length, not the number of node decisions",
+      "normalized_area_min": 0.20593873921924535,
+      "normalized_area_max": 2.3957226085071723
+    }
+  },
+  {
+    "map": "distance_irregular_loops",
+    "split": "test",
+    "shape": [
+      36,
+      73
+    ],
+    "target_cells": 783,
+    "natural_nodes": 138,
+    "starts": [
+      [
+        0,
+        52
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        33,
+        31
+      ],
+      [
+        35,
+        56
+      ]
+    ],
+    "raster": "maps\\distance_irregular_loops\\map.json",
+    "areas": "maps\\distance_irregular_loops\\areas.json",
+    "raster_hash": "1aa60582fc87d32ae24073d455c9424aa72271efd1bafe7e9161ca01f5bd950a",
+    "areas_hash": "9bc8fa81aa711cdaf1d0638f1a994c7c1c9110a85c7a25128d0673f58ca8786b",
+    "distance_properties": {
+      "seed": 1284103,
+      "macro_levels": 9,
+      "macro_columns": 15,
+      "row_stations": [
+        2,
+        6,
+        9,
+        13,
+        18,
+        21,
+        24,
+        29,
+        33
+      ],
+      "column_stations": [
+        2,
+        8,
+        14,
+        19,
+        25,
+        31,
+        34,
+        39,
+        44,
+        49,
+        52,
+        56,
+        59,
+        65,
+        70
+      ],
+      "target_cells": 783,
+      "grid_edges": 836,
+      "natural_topology_nodes": 138,
+      "independent_cycles": 54,
+      "terminal_count": 22,
+      "area_source": "Synthetic segment length times assigned effective face width, half to each endpoint, divided by mean target area",
+      "area_units": "normalized simulation area; not measured square metres",
+      "compatibility_aliases": {
+        "reweighted": "weighted",
+        "striped": "uniform"
+      },
+      "guidance": "none; no prior evaluation results, policy, checkpoint, route or demonstration loaded",
+      "structure_type": "irregular vertical-biased beam lattice with many local loops",
+      "distance_checks": [
+        {
+          "start": [
+            0,
+            52
+          ],
+          "farthest_target": [
+            33,
+            2
+          ],
+          "shortest_graph_distance": 89,
+          "targets_farther_than_60": 171,
+          "target_fraction_farther_than_60": 0.21839080459770116
+        },
+        {
+          "start": [
+            33,
+            2
+          ],
+          "farthest_target": [
+            5,
+            70
+          ],
+          "shortest_graph_distance": 108,
+          "targets_farther_than_60": 409,
+          "target_fraction_farther_than_60": 0.5223499361430396
+        },
+        {
+          "start": [
+            33,
+            31
+          ],
+          "farthest_target": [
+            5,
+            70
+          ],
+          "shortest_graph_distance": 73,
+          "targets_farther_than_60": 78,
+          "target_fraction_farther_than_60": 0.09961685823754789
+        },
+        {
+          "start": [
+            35,
+            56
+          ],
+          "farthest_target": [
+            0,
+            2
+          ],
+          "shortest_graph_distance": 95,
+          "targets_farther_than_60": 192,
+          "target_fraction_farther_than_60": 0.24521072796934865
+        }
+      ],
+      "graph_diameter_lower_bound": 108,
+      "graph_diameter_lower_bound_witness": {
+        "first": [
+          33,
+          2
+        ],
+        "last": [
+          5,
+          70
+        ]
+      },
+      "distance_units": "Unit raster-edge lengths summed along the shortest path; equivalent to compressed beam-edge length, not the number of node decisions",
+      "normalized_area_min": 0.22501356132761258,
+      "normalized_area_max": 2.105336850975798,
+      "protocol": "New fixed seeds selected solely by topology, size and graph distance; test-only holdout; not a checkpoint-selection set"
+    }
+  },
+  {
+    "map": "distance_sparse_long",
+    "split": "test",
+    "shape": [
+      46,
+      68
+    ],
+    "target_cells": 765,
+    "natural_nodes": 102,
+    "starts": [
+      [
+        0,
+        13
+      ],
+      [
+        2,
+        57
+      ],
+      [
+        45,
+        47
+      ],
+      [
+        0,
+        32
+      ]
+    ],
+    "raster": "maps\\distance_sparse_long\\map.json",
+    "areas": "maps\\distance_sparse_long\\areas.json",
+    "raster_hash": "6ef0fe5f7e95f87c460152c2293bf69aadf6230f7a464009f38b7ed660d5803f",
+    "areas_hash": "a2e38e011e45288a0af4e9872ead74307e5847678adc0ee19761a2706de02493",
+    "distance_properties": {
+      "seed": 1284104,
+      "macro_levels": 11,
+      "macro_columns": 14,
+      "row_stations": [
+        2,
+        7,
+        11,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        38,
+        43
+      ],
+      "column_stations": [
+        2,
+        8,
+        13,
+        19,
+        25,
+        29,
+        32,
+        37,
+        43,
+        47,
+        51,
+        57,
+        61,
+        65
+      ],
+      "target_cells": 765,
+      "grid_edges": 786,
+      "natural_topology_nodes": 102,
+      "independent_cycles": 22,
+      "terminal_count": 28,
+      "area_source": "Synthetic segment length times assigned effective face width, half to each endpoint, divided by mean target area",
+      "area_units": "normalized simulation area; not measured square metres",
+      "compatibility_aliases": {
+        "reweighted": "weighted",
+        "striped": "uniform"
+      },
+      "guidance": "none; no prior evaluation results, policy, checkpoint, route or demonstration loaded",
+      "structure_type": "elongated sparse transverse network with fewer local loops",
+      "distance_checks": [
+        {
+          "start": [
+            0,
+            13
+          ],
+          "farthest_target": [
+            2,
+            65
+          ],
+          "shortest_graph_distance": 140,
+          "targets_farther_than_60": 383,
+          "target_fraction_farther_than_60": 0.5006535947712418
+        },
+        {
+          "start": [
+            2,
+            57
+          ],
+          "farthest_target": [
+            45,
+            2
+          ],
+          "shortest_graph_distance": 160,
+          "targets_farther_than_60": 584,
+          "target_fraction_farther_than_60": 0.7633986928104575
+        },
+        {
+          "start": [
+            45,
+            47
+          ],
+          "farthest_target": [
+            45,
+            2
+          ],
+          "shortest_graph_distance": 111,
+          "targets_farther_than_60": 392,
+          "target_fraction_farther_than_60": 0.5124183006535947
+        },
+        {
+          "start": [
+            0,
+            32
+          ],
+          "farthest_target": [
+            2,
+            65
+          ],
+          "shortest_graph_distance": 101,
+          "targets_farther_than_60": 358,
+          "target_fraction_farther_than_60": 0.46797385620915033
+        }
+      ],
+      "graph_diameter_lower_bound": 160,
+      "graph_diameter_lower_bound_witness": {
+        "first": [
+          2,
+          57
+        ],
+        "last": [
+          45,
+          2
+        ]
+      },
+      "distance_units": "Unit raster-edge lengths summed along the shortest path; equivalent to compressed beam-edge length, not the number of node decisions",
+      "normalized_area_min": 0.21603094726820635,
+      "normalized_area_max": 2.223953334406851,
+      "protocol": "New fixed seeds selected solely by topology, size and graph distance; test-only holdout; not a checkpoint-selection set"
+    }
+  }
+]

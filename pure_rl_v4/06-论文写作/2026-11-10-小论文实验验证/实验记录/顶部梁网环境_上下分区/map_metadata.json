@@ -1,0 +1,154 @@
+{
+  "rows": 31,
+  "cols": 85,
+  "primary_start": [
+    0,
+    84
+  ],
+  "secondary_starts": [
+    [
+      0,
+      4
+    ]
+  ],
+  "geometry": {
+    "longitudinal_cols": [
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34,
+      39,
+      44,
+      49,
+      54,
+      59,
+      64,
+      69,
+      74,
+      79,
+      84
+    ],
+    "through_rows": [
+      10,
+      15
+    ],
+    "aligned_edge_row": 30,
+    "base_infill_spans": {
+      "20": [
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ]
+      ],
+      "25": [
+        [
+          0,
+          4
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          24,
+          34
+        ],
+        [
+          39,
+          49
+        ],
+        [
+          54,
+          64
+        ],
+        [
+          69,
+          79
+        ]
+      ]
+    },
+    "lower_added_infill_spans": {
+      "20": [
+        [
+          74,
+          79
+        ]
+      ],
+      "22": [
+        [
+          54,
+          64
+        ],
+        [
+          69,
+          74
+        ]
+      ]
+    },
+    "upper_added_infill_spans": {
+      "3": [
+        [
+          4,
+          14
+        ],
+        [
+          24,
+          39
+        ],
+        [
+          49,
+          59
+        ],
+        [
+          69,
+          84
+        ]
+      ],
+      "7": [
+        [
+          9,
+          19
+        ],
+        [
+          34,
+          49
+        ],
+        [
+          59,
+          74
+        ],
+        [
+          79,
+          84
+        ]
+      ]
+    }
+  },
+  "connected_components": 1,
+  "target_cells": 891,
+  "grid_edges": 961,
+  "topology_nodes": 131,
+  "topology_edges": 201,
+  "beam_terminals": 21,
+  "junctions": 109,
+  "independent_cycles": 71,
+  "synthetic_area_weights": {
+    "uniform_total": 891.0,
+    "weighted_total": 891.0,
+    "assignment": "CAD-derived member-class density times nominal segment length",
+    "cad_density_source_sha256": "c4348ddf3145f91bd4c3386a31478d35c5e7dfdb3fc4d8bbe5a9ced3377e19a9"
+  },
+  "map_sha256": "526298d9efd86256b7dcfeefbeef4fa1760cf33bbc7d257529e8bbc13120d3c6",
+  "area_templates_sha256": "db3d0cdca4b6ed46946366c74c140e3413d2a5f24f04a34c081cc043455a9a6e"
+}

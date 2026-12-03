@@ -1,0 +1,10 @@
+method,mean_completion_time_s,individual_seeds
+Offline MILP bound,854.22,
+Proposed RL (best 3-seed),1024.68,966.28;1253.54;854.22
+Proposed RL (final 3-seed),1093.95,1063.67;1333.67;884.52
+Nearest-neighbor,1290.74,
+A* coverage,1334.89,
+Pure-RL w/o self-refine,1339.2625,
+Time-greedy,1438.27,
+DFS coverage,2033.72,
+Archived v2 EdgeDQN,2084.05,

@@ -1,0 +1,14 @@
+{
+  "uniform_r0_c49": {
+    "grid_steps": 309,
+    "node_steps": 71,
+    "elapsed": 834.5,
+    "coverage": 1.0
+  },
+  "weighted_r0_c49": {
+    "grid_steps": 309,
+    "node_steps": 71,
+    "elapsed": 873.9349436524071,
+    "coverage": 1.0
+  }
+}

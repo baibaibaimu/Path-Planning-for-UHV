@@ -1,0 +1,1376 @@
+{
+  "complete": true,
+  "run_type": "frozen_policy_local_beam_deletion",
+  "protocol_sha256": "965de8f689d94cf807c182dfbd7571c7e284463fc668f050f048d5fcbc55df12",
+  "per_seed": {
+    "101": {
+      "clean": {
+        "trials": 16,
+        "successes": 14,
+        "success_rate_pct": 87.5,
+        "mean_area_coverage_pct": 99.79927158003244,
+        "mean_cell_coverage_pct": 99.80535130718954,
+        "failed_count": 2,
+        "failed_stagnant_tail_mean": 405.5,
+        "failed_stagnant_tail_median": 405.5,
+        "failed_tail_at_least_100": 2
+      },
+      "disturbed": {
+        "trials": 16,
+        "successes": 11,
+        "success_rate_pct": 68.75,
+        "mean_area_coverage_pct": 99.51891635849876,
+        "mean_cell_coverage_pct": 99.48648639292261,
+        "failed_count": 5,
+        "failed_stagnant_tail_mean": 374.8,
+        "failed_stagnant_tail_median": 359,
+        "failed_tail_at_least_100": 5
+      }
+    },
+    "202": {
+      "clean": {
+        "trials": 16,
+        "successes": 15,
+        "success_rate_pct": 93.75,
+        "mean_area_coverage_pct": 99.9639981750495,
+        "mean_cell_coverage_pct": 99.94239631336406,
+        "failed_count": 1,
+        "failed_stagnant_tail_mean": 398,
+        "failed_stagnant_tail_median": 398,
+        "failed_tail_at_least_100": 1
+      },
+      "disturbed": {
+        "trials": 16,
+        "successes": 16,
+        "success_rate_pct": 100,
+        "mean_area_coverage_pct": 100.0,
+        "mean_cell_coverage_pct": 100.0,
+        "failed_count": 0,
+        "failed_stagnant_tail_mean": null,
+        "failed_stagnant_tail_median": null,
+        "failed_tail_at_least_100": 0
+      }
+    },
+    "303": {
+      "clean": {
+        "trials": 16,
+        "successes": 14,
+        "success_rate_pct": 87.5,
+        "mean_area_coverage_pct": 99.83845239415619,
+        "mean_cell_coverage_pct": 99.83576787994892,
+        "failed_count": 2,
+        "failed_stagnant_tail_mean": 393.5,
+        "failed_stagnant_tail_median": 393.5,
+        "failed_tail_at_least_100": 2
+      },
+      "disturbed": {
+        "trials": 16,
+        "successes": 11,
+        "success_rate_pct": 68.75,
+        "mean_area_coverage_pct": 99.36581832140415,
+        "mean_cell_coverage_pct": 99.32901670936482,
+        "failed_count": 5,
+        "failed_stagnant_tail_mean": 333.6,
+        "failed_stagnant_tail_median": 381,
+        "failed_tail_at_least_100": 5
+      }
+    }
+  },
+  "overall_seed_equal": {
+    "clean": {
+      "trials": 48,
+      "successes": 43,
+      "success_rate_pct": 89.58333333333333,
+      "mean_area_coverage_pct": 99.86724071641271,
+      "mean_cell_coverage_pct": 99.86117183350083
+    },
+    "disturbed": {
+      "trials": 48,
+      "successes": 38,
+      "success_rate_pct": 79.16666666666667,
+      "mean_area_coverage_pct": 99.62824489330097,
+      "mean_cell_coverage_pct": 99.60516770076248
+    }
+  },
+  "per_map": {
+    "distance_chain_three": {
+      "clean": {
+        "trials": 12,
+        "successes": 11,
+        "success_rate_pct": 91.66666666666666,
+        "mean_area_coverage_pct": 99.95199756673266,
+        "mean_cell_coverage_pct": 99.9231950844854,
+        "failed_count": 1,
+        "failed_stagnant_tail_mean": 398,
+        "failed_stagnant_tail_median": 398,
+        "failed_tail_at_least_100": 1
+      },
+      "disturbed": {
+        "trials": 12,
+        "successes": 9,
+        "success_rate_pct": 75.0,
+        "mean_area_coverage_pct": 99.27842625756368,
+        "mean_cell_coverage_pct": 99.25506555423122,
+        "failed_count": 3,
+        "failed_stagnant_tail_mean": 281,
+        "failed_stagnant_tail_median": 290,
+        "failed_tail_at_least_100": 3
+      }
+    },
+    "distance_staggered_bridge": {
+      "clean": {
+        "trials": 12,
+        "successes": 10,
+        "success_rate_pct": 83.33333333333334,
+        "mean_area_coverage_pct": 99.75,
+        "mean_cell_coverage_pct": 99.75,
+        "failed_count": 2,
+        "failed_stagnant_tail_mean": 396,
+        "failed_stagnant_tail_median": 396.0,
+        "failed_tail_at_least_100": 2
+      },
+      "disturbed": {
+        "trials": 12,
+        "successes": 6,
+        "success_rate_pct": 50.0,
+        "mean_area_coverage_pct": 99.52616390334767,
+        "mean_cell_coverage_pct": 99.45721583652617,
+        "failed_count": 6,
+        "failed_stagnant_tail_mean": 376.6666666666667,
+        "failed_stagnant_tail_median": 383.5,
+        "failed_tail_at_least_100": 6
+      }
+    },
+    "distance_irregular_loops": {
+      "clean": {
+        "trials": 12,
+        "successes": 11,
+        "success_rate_pct": 91.66666666666666,
+        "mean_area_coverage_pct": 99.99293652554158,
+        "mean_cell_coverage_pct": 99.98935717326522,
+        "failed_count": 1,
+        "failed_stagnant_tail_mean": 376,
+        "failed_stagnant_tail_median": 376,
+        "failed_tail_at_least_100": 1
+      },
+      "disturbed": {
+        "trials": 12,
+        "successes": 12,
+        "success_rate_pct": 100,
+        "mean_area_coverage_pct": 100.0,
+        "mean_cell_coverage_pct": 100.0,
+        "failed_count": 0,
+        "failed_stagnant_tail_mean": null,
+        "failed_stagnant_tail_median": null,
+        "failed_tail_at_least_100": 0
+      }
+    },
+    "distance_sparse_long": {
+      "clean": {
+        "trials": 12,
+        "successes": 11,
+        "success_rate_pct": 91.66666666666666,
+        "mean_area_coverage_pct": 99.77402877337657,
+        "mean_cell_coverage_pct": 99.78213507625271,
+        "failed_count": 1,
+        "failed_stagnant_tail_mean": 430,
+        "failed_stagnant_tail_median": 430,
+        "failed_tail_at_least_100": 1
+      },
+      "disturbed": {
+        "trials": 12,
+        "successes": 11,
+        "success_rate_pct": 91.66666666666666,
+        "mean_area_coverage_pct": 99.7083894122925,
+        "mean_cell_coverage_pct": 99.7083894122925,
+        "failed_count": 1,
+        "failed_stagnant_tail_mean": 439,
+        "failed_stagnant_tail_median": 439,
+        "failed_tail_at_least_100": 1
+      }
+    }
+  },
+  "paired_outcomes": {
+    "both_success": 34,
+    "clean_success_disturbed_failure": 9,
+    "clean_failure_disturbed_success": 4,
+    "both_failure": 1
+  },
+  "paired_outcomes_per_seed": {
+    "101": {
+      "both_success": 9,
+      "clean_success_disturbed_failure": 5,
+      "clean_failure_disturbed_success": 2
+    },
+    "202": {
+      "both_success": 15,
+      "clean_failure_disturbed_success": 1
+    },
+    "303": {
+      "both_success": 10,
+      "clean_success_disturbed_failure": 4,
+      "both_failure": 1,
+      "clean_failure_disturbed_success": 1
+    }
+  },
+  "common_success_times": {
+    "common_success_pairs": 34,
+    "per_seed": {
+      "101": {
+        "count": 9,
+        "clean_mean": 4002.1061868059114,
+        "disturbed_mean": 3938.5493310817687
+      },
+      "202": {
+        "count": 15,
+        "clean_mean": 4218.428289100258,
+        "disturbed_mean": 3912.809501529806
+      },
+      "303": {
+        "count": 10,
+        "clean_mean": 4162.93050130378,
+        "disturbed_mean": 4378.532104896817
+      }
+    },
+    "clean_mean_seed_equal": 4127.821659069983,
+    "disturbed_mean_seed_equal": 4076.630312502797,
+    "boundary": "Disturbed work includes fewer targets; common-success time differences are descriptive and are not fixed-workload efficiency gains"
+  },
+  "pairs": [
+    {
+      "seed": 101,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "uniform_r10_c27",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4578.0,
+      "disturbed_elapsed": 4595.0
+    },
+    {
+      "seed": 101,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "weighted_r10_c27",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4779.79494816787,
+      "disturbed_elapsed": 4882.019978498773
+    },
+    {
+      "seed": 101,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "uniform_r0_c89",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 4526.5,
+      "disturbed_elapsed": 8158.5
+    },
+    {
+      "seed": 101,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "weighted_r0_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4907.321505095696,
+      "disturbed_elapsed": 4928.8736871179535
+    },
+    {
+      "seed": 101,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "uniform_r34_c89",
+      "outcome": "clean_failure_disturbed_success",
+      "clean_success": false,
+      "disturbed_success": true,
+      "clean_elapsed": 8157.0,
+      "disturbed_elapsed": 7074.5
+    },
+    {
+      "seed": 101,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "weighted_r34_c89",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 5599.511215331612,
+      "disturbed_elapsed": 8472.635275475324
+    },
+    {
+      "seed": 101,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "uniform_r45_c5",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 4209.0,
+      "disturbed_elapsed": 8187.0
+    },
+    {
+      "seed": 101,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "weighted_r45_c5",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 4607.39800164377,
+      "disturbed_elapsed": 6447.3671452097005
+    },
+    {
+      "seed": 101,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "uniform_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3193.5,
+      "disturbed_elapsed": 6087.5
+    },
+    {
+      "seed": 101,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "weighted_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3782.287978602292,
+      "disturbed_elapsed": 3238.511952450098
+    },
+    {
+      "seed": 101,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "uniform_r33_c2",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2677.0,
+      "disturbed_elapsed": 2628.0
+    },
+    {
+      "seed": 101,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "weighted_r33_c2",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2996.145302491622,
+      "disturbed_elapsed": 3286.0336725049124
+    },
+    {
+      "seed": 101,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "uniform_r0_c13",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 3054.0,
+      "disturbed_elapsed": 6216.5
+    },
+    {
+      "seed": 101,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "weighted_r0_c13",
+      "outcome": "clean_failure_disturbed_success",
+      "clean_success": false,
+      "disturbed_success": true,
+      "clean_elapsed": 5960.6008412453675,
+      "disturbed_elapsed": 5287.103770207191
+    },
+    {
+      "seed": 101,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "uniform_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 5400.0,
+      "disturbed_elapsed": 2903.0
+    },
+    {
+      "seed": 101,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "weighted_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3704.9059468957225,
+      "disturbed_elapsed": 2898.004689164182
+    },
+    {
+      "seed": 202,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "uniform_r10_c27",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3975.0,
+      "disturbed_elapsed": 3976.0
+    },
+    {
+      "seed": 202,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "weighted_r10_c27",
+      "outcome": "clean_failure_disturbed_success",
+      "clean_success": false,
+      "disturbed_success": true,
+      "clean_elapsed": 9583.548358644528,
+      "disturbed_elapsed": 4415.246470451235
+    },
+    {
+      "seed": 202,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "uniform_r0_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 6931.5,
+      "disturbed_elapsed": 4268.5
+    },
+    {
+      "seed": 202,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "weighted_r0_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4383.51144411624,
+      "disturbed_elapsed": 4509.597329522736
+    },
+    {
+      "seed": 202,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "uniform_r34_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 7897.5,
+      "disturbed_elapsed": 6968.5
+    },
+    {
+      "seed": 202,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "weighted_r34_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 5211.019766325557,
+      "disturbed_elapsed": 6633.128019922459
+    },
+    {
+      "seed": 202,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "uniform_r45_c5",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 6733.5,
+      "disturbed_elapsed": 3583.0
+    },
+    {
+      "seed": 202,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "weighted_r45_c5",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4057.2929013690687,
+      "disturbed_elapsed": 3651.9361016449966
+    },
+    {
+      "seed": 202,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "uniform_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2886.0,
+      "disturbed_elapsed": 4101.5
+    },
+    {
+      "seed": 202,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "weighted_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2994.354845885174,
+      "disturbed_elapsed": 2966.9542011294016
+    },
+    {
+      "seed": 202,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "uniform_r33_c2",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2805.5,
+      "disturbed_elapsed": 2705.5
+    },
+    {
+      "seed": 202,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "weighted_r33_c2",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2858.0429552433907,
+      "disturbed_elapsed": 2924.417491244614
+    },
+    {
+      "seed": 202,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "uniform_r0_c13",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 2832.0,
+      "disturbed_elapsed": 2817.0
+    },
+    {
+      "seed": 202,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "weighted_r0_c13",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3000.305305399932,
+      "disturbed_elapsed": 3078.069997750385
+    },
+    {
+      "seed": 202,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "uniform_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3252.0,
+      "disturbed_elapsed": 3152.0
+    },
+    {
+      "seed": 202,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "weighted_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3458.8971181644974,
+      "disturbed_elapsed": 3356.039381732494
+    },
+    {
+      "seed": 303,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "uniform_r10_c27",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 5531.5,
+      "disturbed_elapsed": 4947.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_chain_three",
+      "start_index": 0,
+      "task_id": "weighted_r10_c27",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 8174.842268164972,
+      "disturbed_elapsed": 8857.171236358085
+    },
+    {
+      "seed": 303,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "uniform_r0_c89",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 6327.5,
+      "disturbed_elapsed": 10157.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_chain_three",
+      "start_index": 1,
+      "task_id": "weighted_r0_c89",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 6519.876401258181,
+      "disturbed_elapsed": 17476.61051386631
+    },
+    {
+      "seed": 303,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "uniform_r34_c89",
+      "outcome": "both_failure",
+      "clean_success": false,
+      "disturbed_success": false,
+      "clean_elapsed": 7467.5,
+      "disturbed_elapsed": 8136.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_staggered_bridge",
+      "start_index": 0,
+      "task_id": "weighted_r34_c89",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 4327.505103932357,
+      "disturbed_elapsed": 7842.792601369007
+    },
+    {
+      "seed": 303,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "uniform_r45_c5",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4222.5,
+      "disturbed_elapsed": 4242.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_staggered_bridge",
+      "start_index": 1,
+      "task_id": "weighted_r45_c5",
+      "outcome": "clean_success_disturbed_failure",
+      "clean_success": true,
+      "disturbed_success": false,
+      "clean_elapsed": 4580.653104542512,
+      "disturbed_elapsed": 9824.529809315538
+    },
+    {
+      "seed": 303,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "uniform_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3312.5,
+      "disturbed_elapsed": 3652.0
+    },
+    {
+      "seed": 303,
+      "map": "distance_irregular_loops",
+      "start_index": 0,
+      "task_id": "weighted_r0_c52",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3259.544543150741,
+      "disturbed_elapsed": 3132.1140813223606
+    },
+    {
+      "seed": 303,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "uniform_r33_c2",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3299.5,
+      "disturbed_elapsed": 3353.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_irregular_loops",
+      "start_index": 1,
+      "task_id": "weighted_r33_c2",
+      "outcome": "clean_failure_disturbed_success",
+      "clean_success": false,
+      "disturbed_success": true,
+      "clean_elapsed": 6689.136849666779,
+      "disturbed_elapsed": 5550.486246616478
+    },
+    {
+      "seed": 303,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "uniform_r0_c13",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3053.0,
+      "disturbed_elapsed": 3085.0
+    },
+    {
+      "seed": 303,
+      "map": "distance_sparse_long",
+      "start_index": 0,
+      "task_id": "weighted_r0_c13",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 3324.284020879879,
+      "disturbed_elapsed": 3131.831421353549
+    },
+    {
+      "seed": 303,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "uniform_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4353.0,
+      "disturbed_elapsed": 3511.5
+    },
+    {
+      "seed": 303,
+      "map": "distance_sparse_long",
+      "start_index": 1,
+      "task_id": "weighted_r2_c57",
+      "outcome": "both_success",
+      "clean_success": true,
+      "disturbed_success": true,
+      "clean_elapsed": 4945.9764490071775,
+      "disturbed_elapsed": 4571.875546292262
+    }
+  ],
+  "selections": [
+    {
+      "map": "distance_chain_three",
+      "starts": [
+        [
+          10,
+          27
+        ],
+        [
+          0,
+          89
+        ]
+      ],
+      "edge_id": "e:000027",
+      "length": 30.0,
+      "endpoints": [
+        [
+          7,
+          74
+        ],
+        [
+          37,
+          74
+        ]
+      ],
+      "removed_cells": [
+        [
+          8,
+          74
+        ],
+        [
+          9,
+          74
+        ],
+        [
+          10,
+          74
+        ],
+        [
+          11,
+          74
+        ],
+        [
+          12,
+          74
+        ],
+        [
+          13,
+          74
+        ],
+        [
+          14,
+          74
+        ],
+        [
+          15,
+          74
+        ],
+        [
+          16,
+          74
+        ],
+        [
+          17,
+          74
+        ],
+        [
+          18,
+          74
+        ],
+        [
+          19,
+          74
+        ],
+        [
+          20,
+          74
+        ],
+        [
+          21,
+          74
+        ],
+        [
+          22,
+          74
+        ],
+        [
+          23,
+          74
+        ],
+        [
+          24,
+          74
+        ],
+        [
+          25,
+          74
+        ],
+        [
+          26,
+          74
+        ],
+        [
+          27,
+          74
+        ],
+        [
+          28,
+          74
+        ],
+        [
+          29,
+          74
+        ],
+        [
+          30,
+          74
+        ],
+        [
+          31,
+          74
+        ],
+        [
+          32,
+          74
+        ],
+        [
+          33,
+          74
+        ],
+        [
+          34,
+          74
+        ],
+        [
+          35,
+          74
+        ],
+        [
+          36,
+          74
+        ]
+      ],
+      "removed_count": 29,
+      "removed_surface_ids": [
+        "cell:8:74",
+        "cell:9:74",
+        "cell:10:74",
+        "cell:11:74",
+        "cell:12:74",
+        "cell:13:74",
+        "cell:14:74",
+        "cell:15:74",
+        "cell:16:74",
+        "cell:17:74",
+        "cell:18:74",
+        "cell:19:74",
+        "cell:20:74",
+        "cell:21:74",
+        "cell:22:74",
+        "cell:23:74",
+        "cell:24:74",
+        "cell:25:74",
+        "cell:26:74",
+        "cell:27:74",
+        "cell:28:74",
+        "cell:29:74",
+        "cell:30:74",
+        "cell:31:74",
+        "cell:32:74",
+        "cell:33:74",
+        "cell:34:74",
+        "cell:35:74",
+        "cell:36:74"
+      ],
+      "original_target_cells": 868,
+      "retained_target_cells": 839,
+      "retained_target_fraction": 0.966589861751152,
+      "original_area": {
+        "uniform": 868.0,
+        "weighted": 868.0,
+        "reweighted": 868.0,
+        "striped": 868.0
+      },
+      "removed_area": {
+        "uniform": 29.0,
+        "weighted": 25.862995873714794,
+        "reweighted": 25.862995873714794,
+        "striped": 29.0
+      },
+      "retained_area": {
+        "uniform": 839.0,
+        "weighted": 842.1370041262852,
+        "reweighted": 842.1370041262852,
+        "striped": 839.0
+      }
+    },
+    {
+      "map": "distance_staggered_bridge",
+      "starts": [
+        [
+          34,
+          89
+        ],
+        [
+          45,
+          5
+        ]
+      ],
+      "edge_id": "e:000032",
+      "length": 18.0,
+      "endpoints": [
+        [
+          7,
+          52
+        ],
+        [
+          25,
+          52
+        ]
+      ],
+      "removed_cells": [
+        [
+          8,
+          52
+        ],
+        [
+          9,
+          52
+        ],
+        [
+          10,
+          52
+        ],
+        [
+          11,
+          52
+        ],
+        [
+          12,
+          52
+        ],
+        [
+          13,
+          52
+        ],
+        [
+          14,
+          52
+        ],
+        [
+          15,
+          52
+        ],
+        [
+          16,
+          52
+        ],
+        [
+          17,
+          52
+        ],
+        [
+          18,
+          52
+        ],
+        [
+          19,
+          52
+        ],
+        [
+          20,
+          52
+        ],
+        [
+          21,
+          52
+        ],
+        [
+          22,
+          52
+        ],
+        [
+          23,
+          52
+        ],
+        [
+          24,
+          52
+        ]
+      ],
+      "removed_count": 17,
+      "removed_surface_ids": [
+        "cell:8:52",
+        "cell:9:52",
+        "cell:10:52",
+        "cell:11:52",
+        "cell:12:52",
+        "cell:13:52",
+        "cell:14:52",
+        "cell:15:52",
+        "cell:16:52",
+        "cell:17:52",
+        "cell:18:52",
+        "cell:19:52",
+        "cell:20:52",
+        "cell:21:52",
+        "cell:22:52",
+        "cell:23:52",
+        "cell:24:52"
+      ],
+      "original_target_cells": 800,
+      "retained_target_cells": 783,
+      "retained_target_fraction": 0.97875,
+      "original_area": {
+        "uniform": 800.0,
+        "weighted": 800.0,
+        "reweighted": 800.0,
+        "striped": 800.0
+      },
+      "removed_area": {
+        "uniform": 17.0,
+        "weighted": 21.82080657195582,
+        "reweighted": 21.82080657195582,
+        "striped": 17.0
+      },
+      "retained_area": {
+        "uniform": 783.0,
+        "weighted": 778.1791934280442,
+        "reweighted": 778.1791934280442,
+        "striped": 783.0
+      }
+    },
+    {
+      "map": "distance_irregular_loops",
+      "starts": [
+        [
+          0,
+          52
+        ],
+        [
+          33,
+          2
+        ]
+      ],
+      "edge_id": "e:000071",
+      "length": 12.0,
+      "endpoints": [
+        [
+          9,
+          59
+        ],
+        [
+          21,
+          59
+        ]
+      ],
+      "removed_cells": [
+        [
+          10,
+          59
+        ],
+        [
+          11,
+          59
+        ],
+        [
+          12,
+          59
+        ],
+        [
+          13,
+          59
+        ],
+        [
+          14,
+          59
+        ],
+        [
+          15,
+          59
+        ],
+        [
+          16,
+          59
+        ],
+        [
+          17,
+          59
+        ],
+        [
+          18,
+          59
+        ],
+        [
+          19,
+          59
+        ],
+        [
+          20,
+          59
+        ]
+      ],
+      "removed_count": 11,
+      "removed_surface_ids": [
+        "cell:10:59",
+        "cell:11:59",
+        "cell:12:59",
+        "cell:13:59",
+        "cell:14:59",
+        "cell:15:59",
+        "cell:16:59",
+        "cell:17:59",
+        "cell:18:59",
+        "cell:19:59",
+        "cell:20:59"
+      ],
+      "original_target_cells": 783,
+      "retained_target_cells": 772,
+      "retained_target_fraction": 0.9859514687100894,
+      "original_area": {
+        "uniform": 783.0,
+        "weighted": 783.0,
+        "reweighted": 783.0,
+        "striped": 783.0
+      },
+      "removed_area": {
+        "uniform": 11.0,
+        "weighted": 13.581782320247857,
+        "reweighted": 13.581782320247857,
+        "striped": 11.0
+      },
+      "retained_area": {
+        "uniform": 772.0,
+        "weighted": 769.4182176797522,
+        "reweighted": 769.4182176797522,
+        "striped": 772.0
+      }
+    },
+    {
+      "map": "distance_sparse_long",
+      "starts": [
+        [
+          0,
+          13
+        ],
+        [
+          2,
+          57
+        ]
+      ],
+      "edge_id": "e:000053",
+      "length": 23.0,
+      "endpoints": [
+        [
+          15,
+          43
+        ],
+        [
+          38,
+          43
+        ]
+      ],
+      "removed_cells": [
+        [
+          16,
+          43
+        ],
+        [
+          17,
+          43
+        ],
+        [
+          18,
+          43
+        ],
+        [
+          19,
+          43
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          21,
+          43
+        ],
+        [
+          22,
+          43
+        ],
+        [
+          23,
+          43
+        ],
+        [
+          24,
+          43
+        ],
+        [
+          25,
+          43
+        ],
+        [
+          26,
+          43
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          28,
+          43
+        ],
+        [
+          29,
+          43
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          31,
+          43
+        ],
+        [
+          32,
+          43
+        ],
+        [
+          33,
+          43
+        ],
+        [
+          34,
+          43
+        ],
+        [
+          35,
+          43
+        ],
+        [
+          36,
+          43
+        ],
+        [
+          37,
+          43
+        ]
+      ],
+      "removed_count": 22,
+      "removed_surface_ids": [
+        "cell:16:43",
+        "cell:17:43",
+        "cell:18:43",
+        "cell:19:43",
+        "cell:20:43",
+        "cell:21:43",
+        "cell:22:43",
+        "cell:23:43",
+        "cell:24:43",
+        "cell:25:43",
+        "cell:26:43",
+        "cell:27:43",
+        "cell:28:43",
+        "cell:29:43",
+        "cell:30:43",
+        "cell:31:43",
+        "cell:32:43",
+        "cell:33:43",
+        "cell:34:43",
+        "cell:35:43",
+        "cell:36:43",
+        "cell:37:43"
+      ],
+      "original_target_cells": 765,
+      "retained_target_cells": 743,
+      "retained_target_fraction": 0.9712418300653595,
+      "original_area": {
+        "uniform": 765.0,
+        "weighted": 765.0,
+        "reweighted": 765.0,
+        "striped": 765.0
+      },
+      "removed_area": {
+        "uniform": 22.0,
+        "weighted": 21.59493911079665,
+        "reweighted": 21.59493911079665,
+        "striped": 22.0
+      },
+      "retained_area": {
+        "uniform": 743.0,
+        "weighted": 743.4050608892034,
+        "reweighted": 743.4050608892034,
+        "striped": 743.0
+      }
+    }
+  ],
+  "limitations": [
+    "Four selected geometry perturbations only; not a random fault distribution",
+    "Deleted internal cells are removed targets, not blocked-but-still-required unreachable work",
+    "No online adaptation or retraining",
+    "Time differences combine route response and changed workload"
+  ]
+}
