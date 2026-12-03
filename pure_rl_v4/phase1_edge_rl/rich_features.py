@@ -255,7 +255,7 @@ class RichBeamFeatures:
             edge_id = self._edge_ids_by_index[e_idx]
             dest_idx = int(self._destination[node_idx, action])
 
-            # Pure read-only physical transition prediction
+            # Read-only transition query
             event = self.env.predict_transition(edge_id)
 
             # Current-state Voronoi share of remaining work in direction of dest
@@ -268,7 +268,7 @@ class RichBeamFeatures:
                 voronoi_frac = 0.0
                 voronoi_small = 0.0
 
-            # Exact post-action remaining surfaces mask
+            # Post-action remaining surfaces
             rem_after = rem_before.copy()
             if event.newly_covered:
                 newly_idx = [self._surface_index[sid] for sid in event.newly_covered]

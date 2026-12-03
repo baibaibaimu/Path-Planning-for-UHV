@@ -439,7 +439,7 @@ def train_seed(
                             for t in transitions:
                                 learner.replay.add(t)
                 else:
-                    # Pure-TD tail (margin_weight=0, no refine_route): still refresh stale elites with faster RL rollouts.
+                    # Refresh elite buffer with faster rollouts in tail phase
                     if (
                         s["steps"] <= 220
                         and s["elapsed"] < worst_elite

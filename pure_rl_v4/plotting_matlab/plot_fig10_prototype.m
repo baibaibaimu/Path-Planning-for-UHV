@@ -1,5 +1,5 @@
 %% Plot Figure 10 (prototype_354 convergence & planner comparison)
-% Verified MATLAB R2020b+ script using exported data in ./data/
+% Plot Figure 10 using ./data/*.csv
 clear; clc; close all;
 
 dataDir = fullfile(fileparts(mfilename('fullpath')), 'data');
@@ -9,7 +9,7 @@ T_b = readtable(fullfile(dataDir, 'fig10b_prototype_comparison.csv'), 'TextType'
 fig = figure('Units', 'inches', 'Position', [1 1 7.2 3.0], 'Color', 'w');
 tl = tiledlayout(fig, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 
-% --- Colors (restrained IEEE/Origin journal palette) ---
+% Colors
 cCharcoal = [0.13 0.13 0.13];
 cSteel    = [0.17 0.36 0.52];
 cOchre    = [0.69 0.49 0.17];

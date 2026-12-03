@@ -1,4 +1,4 @@
-"""Phase 1 trainer and evaluator for prototype_354 (zero MILP demonstrations)."""
+"""Training and evaluation on prototype_354."""
 from __future__ import annotations
 
 import argparse
@@ -297,7 +297,7 @@ def train_seed(
         else:
             epsilon = 0.02
 
-        # Cosine LR decay in second half of training so tail pure-RL stabilizes cleanly
+        # Cosine LR decay in second half of training
         if frac > 0.5:
             decay = 0.5 * (1.0 + np.cos(np.pi * (frac - 0.5) / 0.5))
             learner.set_lr(5e-5 + (lr - 5e-5) * decay)
@@ -432,7 +432,7 @@ def train_seed(
     best_ckpt = torch.load(seed_dir / "best_model.pt", map_location="cpu", weights_only=True)
     final_ckpt = torch.load(seed_dir / "final_model.pt", map_location="cpu", weights_only=True)
 
-    # Zero-shot multi-start preview on all 5 starts of prototype_354
+    # Multi-start evaluation on prototype_354
     all_tasks = build_prototype_tasks(starts=ALL_STARTS)
     all_tids = [f"{tpl}_r{r}_c{c}" for r, c in ALL_STARTS for tpl in ("uniform", "weighted")]
     eval_net = DuelingEdgeValueNetwork(FEATURE_COUNT, hidden=hidden)

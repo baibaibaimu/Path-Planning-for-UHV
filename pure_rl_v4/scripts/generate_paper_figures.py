@@ -1,4 +1,4 @@
-"""Generate minimalist Origin/IEEE-style figures (Figs. 10 & 12) and export MATLAB CSV tables."""
+"""Generate Figures 10 and 12 and export plotting CSV data."""
 from __future__ import annotations
 
 import csv
@@ -20,7 +20,7 @@ OUT_DIR = ROOT / "outputs" / "figures"
 CSV_DIR = ROOT / "plotting_matlab" / "data"
 PREVIEW_DIR = ROOT / "outputs" / "previews"
 
-# Restrained Origin / IEEE / CUP journal palette (muted & grayscale/print-safe)
+# Plot colors
 C_CHARCOAL = "#222222"
 C_STEEL = "#2B5B84"
 C_SAGE = "#4A7C59"
@@ -133,7 +133,7 @@ def make_phase1_figure() -> None:
         csv_a_rows,
     )
 
-    # Panel (a): Minimalist Origin/IEEE convergence plot
+    # Panel (a)
     ax1.axvspan(36, 60, color=C_SHADE, zorder=0)
     ax1.axvline(36, color="#666666", linestyle="--", linewidth=0.75)
     ax1.text(48.0, 2240, r"Pure-TD phase ($\lambda_m = 0$)", ha="center", va="center", fontsize=6.9, color="#333333")
@@ -168,7 +168,6 @@ def make_phase1_figure() -> None:
         label="Pure-RL w/o self-refine (seed 101)", zorder=3,
     )
 
-    # Clean plain-text pointer (no rounded box)
     ax1.annotate(
         "Seed 303 (854.22 s)",
         xy=(40.0, 854.22),
@@ -187,7 +186,7 @@ def make_phase1_figure() -> None:
     ax1.grid(True, axis="both")
     ax1.legend(loc="upper right", frameon=True, ncol=1, handlelength=1.8, borderpad=0.3, labelspacing=0.22, fontsize=6.6)
 
-    # Panel (b): Horizontal bar comparison + CSV
+    # Panel (b)
     pure_ab_t = read_json(RUNS / "run1a_v2_pure_rl" / "seed_101" / "summary.json")["final_primary"]["mean_elapsed"]
     labels = [
         "Offline MILP bound",
@@ -266,7 +265,7 @@ def make_multimap_figure() -> None:
     ax2 = fig.add_subplot(gs[1, 0])
     ax3 = fig.add_subplot(gs[1, 1])
 
-    # Panel (a): 9 held-out regression maps + CSV
+    # Panel (a)
     reg_order = [
         ("test_00", 92, "test_00\n(92)"),
         ("test_01", 173, "test_01\n(173)"),
@@ -320,7 +319,7 @@ def make_multimap_figure() -> None:
     ax1.grid(True, axis="y")
     ax1.legend(loc="upper left", ncol=4, frameon=True, handlelength=1.5, columnspacing=1.0, fontsize=6.9)
 
-    # Panel (b): 4 independent stress maps + CSV
+    # Panel (b)
     stress_order = [
         ("stress_bridge_two", 672, "bridge_2\n(672)"),
         ("stress_sparse_cross", 713, "sparse_X\n(713)"),
@@ -373,7 +372,7 @@ def make_multimap_figure() -> None:
     ax2.set_ylim(0, 4600)
     ax2.grid(True, axis="y")
 
-    # Panel (c): Planning CPU wall-clock time vs Completion time + CSV
+    # Panel (c)
     pts = [
         ("Reg-198", "Proposed (sel.)", p2["selected_model"]["regression_all"]["mean_wall_seconds"], p2["selected_model"]["regression_all"]["mean_completion_time"], "o", C_STEEL, 1.18, -70, "left"),
         ("Reg-198", "Proposed (final)", p2["final_model"]["regression_all"]["mean_wall_seconds"], p2["final_model"]["regression_all"]["mean_completion_time"], "s", C_SAGE, 1.18, 25, "left"),

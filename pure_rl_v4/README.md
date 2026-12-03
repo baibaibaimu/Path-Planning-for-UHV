@@ -1,34 +1,30 @@
-# Pure-RL Node-Level Routing & Multi-Hall Generalization (`pure_rl_v4`)
+# Pure-RL Node-Level Routing and Multi-Hall Generalization (`pure_rl_v4`)
 
-Official code, multi-map evaluation suites, CAD-derived area inputs, trained 3-seed checkpoints, and MATLAB/Python plotting assets for the revised *Robotica* manuscript:
+Code, map suites, CAD-derived area templates, 3-seed checkpoints, and plotting scripts for the manuscript:
 
 > **Path Planning for a Valve Hall Steelwork Cleaning Robot Using a Node-Level Policy**  
 > Xuan Du\*, Guanzheng Wang, and Xuxu Wang
 
-*(中文说明：本目录为投稿修订稿配套的**纯强化学习节点决策与多阀厅泛化**完整代码、地图与模型发布版；仓库根目录仍保留早期示范学习版本以供历史对照。)*
+本目录包含节点级纯强化学习路径规划与多阀厅泛化实验的训练、评估代码及结果记录；仓库根目录保留早期节点示范学习归档版本。
 
----
-
-## Directory Structure
+## Directory Overview
 
 | Path | Description |
 | :--- | :--- |
-| `phase1_edge_rl/` | 27-D candidate-edge feature extractor (`rich_features.py`), permutation-equivariant Masked Dueling Double DQN (`dueling_edge_dqn.py`), and prototype hall trainer (`train_prototype.py`) |
-| `phase2_multimap_rl/` | Multi-hall curriculum trainer (`train_multimap_v2.py`) and frozen evaluation suite runner (`eval_multimap_v2.py`) |
-| `04-算法设计与实现/` | Core `valve_rl` coverage simulation environment, layered modeling, branch-free beam graph compression, and conventional baselines |
-| `06-论文写作/` | Prototype CAD-derived `area_templates.json`, synthetic training layouts, held-out development/regression/stress map suites (`stability_v2`), and directed MILP reference scripts |
-| `runs/phase1_final/` | Final 3-seed (`101, 202, 303`) single-hall pure-RL + OT-TD checkpoints (`best_model.pt`, `final_model.pt`) and evaluation logs |
-| `runs/run1a_v2_pure_rl/` | Pure-RL ablation without self-refinement / margin bootstrapping (`seed_101`) |
-| `runs/phase2_v2/` | Final 3-seed (`101, 202, 303`) multi-hall generalization checkpoints (`selected_model.pt`, `final_model.pt`) and frozen benchmark summaries (`phase2_final_summary.json`, `.csv`) |
-| `scripts/` | Vector figure generator and CSV exporter (`generate_paper_figures.py`) |
-| `plotting_matlab/` | Exported CSV data tables (`data/*.csv`) and standalone MATLAB plotting scripts (`plot_fig10_prototype.m`, `plot_fig12_multihall.m`) |
-| `run.py` / `requirements.txt` | Compatibility helper entry point and pinned Python dependencies (`numpy`, `PyYAML`, `torch`, `highspy`) |
-
----
+| `phase1_edge_rl/` | 27-D candidate-edge features (`rich_features.py`), masked Dueling Double DQN (`dueling_edge_dqn.py`), and `prototype_354` training/evaluation (`train_prototype.py`) |
+| `phase2_multimap_rl/` | Multi-hall training (`train_multimap_v2.py`) and held-out/stress suite evaluation (`eval_multimap_v2.py`) |
+| `04-算法设计与实现/` | `valve_rl` environment, beam graph compression, reward shaping, trajectory refinement, and heuristic baselines |
+| `06-论文写作/` | `prototype_354` CAD-derived `area_templates.json`, synthetic/regression/stress map suites (`stability_v2`), and directed MILP scripts |
+| `runs/phase1_final/` | Single-hall 3-seed (`101, 202, 303`) checkpoints (`best_model.pt`, `final_model.pt`) and evaluation logs |
+| `runs/run1a_v2_pure_rl/` | Pure-RL ablation without self-refinement (`seed_101`) |
+| `runs/phase2_v2/` | Multi-hall 3-seed (`101, 202, 303`) checkpoints (`selected_model.pt`, `final_model.pt`) and summary tables (`phase2_final_summary.json`, `.csv`) |
+| `scripts/` | Paper figure generator and CSV exporter (`generate_paper_figures.py`) |
+| `plotting_matlab/` | Exported CSV tables (`data/*.csv`) and MATLAB scripts (`plot_fig10_prototype.m`, `plot_fig12_multihall.m`) |
+| `run.py` / `requirements.txt` | Compatibility entry script and Python dependencies (`numpy`, `PyYAML`, `torch`, `highspy`) |
 
 ## Environment Setup
 
-Recommended: **Python 3.12** (CPU single-threaded execution is enforced automatically in training/evaluation scripts).
+Python 3.12 (single-threaded CPU execution is set in the training and evaluation scripts):
 
 ```powershell
 cd pure_rl_v4
@@ -36,27 +32,23 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
----
+## Experiments
 
-## Reproducing Key Experiments
-
-Run all commands from the `pure_rl_v4/` directory:
+Run from `pure_rl_v4/`:
 
 ```powershell
-# 1. Single-hall pure-RL + OT-TD training across 3 seeds (60,000 interactions each)
+# Single-hall pure-RL + OT-TD training (3 seeds, 60,000 interactions)
 .\.venv\Scripts\python.exe phase1_edge_rl\train_prototype.py --out runs\repro_phase1 --seeds 101 202 303 --steps 60000 --eval-every 5000 --self-refine --device cpu
 
-# 2. Pure-RL ablation without self-refinement or margin bootstrapping (seed 101)
+# Pure-RL ablation without self-refinement or margin loss (seed 101)
 .\.venv\Scripts\python.exe phase1_edge_rl\train_prototype.py --out runs\repro_pure_ablation --seeds 101 --steps 60000 --eval-every 5000 --margin-max 0 --device cpu
 
-# 3. Multi-hall curriculum training across 3 seeds (100,000 interactions each)
+# Multi-hall training (3 seeds, 100,000 interactions)
 .\.venv\Scripts\python.exe phase2_multimap_rl\train_multimap_v2.py --out runs\repro_phase2 --seeds 101 202 303 --steps 100000 --validate-every 10000 --device cpu
 
-# 4. Evaluate trained multi-hall checkpoints on frozen Held-Out Regression & Stress suites
+# Multi-hall evaluation on Held-Out Regression and Stress suites
 .\.venv\Scripts\python.exe phase2_multimap_rl\eval_multimap_v2.py --run-dir runs\phase2_v2 --seeds 101 202 303 --tag repro
 
-# 5. Regenerate Figures 10 & 12 and plotting CSVs
+# Regenerate paper figures and CSV data tables
 .\.venv\Scripts\python.exe scripts\generate_paper_figures.py
 ```
-
-For interactive MATLAB figure fine-tuning, open `plotting_matlab/plot_fig10_prototype.m` or `plotting_matlab/plot_fig12_multihall.m` in MATLAB (R2020b+).
