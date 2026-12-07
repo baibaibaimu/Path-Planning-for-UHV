@@ -1,0 +1,48 @@
+{
+  "description": "CAD-based physical operation time computed from on-site field-measured prototype parameters (Table 4 in Robotica manuscript).",
+  "field_measured_parameters": {
+    "travel_speed_m_s": 0.02,
+    "brush_length_m": 0.4,
+    "brush_sweep_speed_m_s": 0.1,
+    "cleaning_rate_m2_s": 0.04,
+    "overlap_fraction": 0.5,
+    "lateral_reach_cells_per_side": 2,
+    "unit_90_deg_turn_or_obstacle_s": 35.0,
+    "four_unit_90_deg_turn_or_obstacle_s": 140.0,
+    "direct_reversal_180_deg_s": 0.0
+  },
+  "original_105_action_route": {
+    "actions": 105,
+    "covered_targets": 354,
+    "distance_m": 874.1,
+    "effective_area_m2": 1194.64,
+    "repeated_area_m2": 2063.15,
+    "cumulative_work_area_m2": 3257.79,
+    "turns_90_deg": 36,
+    "direct_reversals_180_deg": 14,
+    "travel_time_s": 43705.15,
+    "cleaning_time_s": 81444.63,
+    "overlap_deduction_s": 19924.24,
+    "turning_time_s": 5040.0,
+    "total_operation_time_s": 110265.54,
+    "total_operation_time_h": 30.63
+  },
+  "optimized_71_action_route": {
+    "actions": 71,
+    "covered_targets": 354,
+    "distance_m": 581.97,
+    "effective_area_m2": 1194.64,
+    "repeated_area_m2": 815.33,
+    "cumulative_work_area_m2": 2009.97,
+    "turns_90_deg": 22,
+    "direct_reversals_180_deg": 12,
+    "travel_time_s": 29098.3,
+    "cleaning_time_s": 50249.13,
+    "overlap_deduction_s": 12836.99,
+    "turning_time_s": 3080.0,
+    "total_operation_time_s": 69590.44,
+    "total_operation_time_h": 19.33
+  },
+  "operation_time_reduction_pct": 36.89,
+  "time_saved_h": 11.3
+}

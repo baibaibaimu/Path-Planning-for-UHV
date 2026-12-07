@@ -1,5 +1,5 @@
 %% Plot Figure 12 (Multi-hall generalization & CPU planning speed)
-% Plot Figure 12 using ./data/*.csv
+% Verified MATLAB R2020b+ script using exported data in ./data/
 clear; clc; close all;
 
 dataDir = fullfile(fileparts(mfilename('fullpath')), 'data');

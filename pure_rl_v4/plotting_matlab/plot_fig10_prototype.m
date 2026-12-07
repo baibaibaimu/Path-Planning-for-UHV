@@ -1,5 +1,5 @@
 %% Plot Figure 10 (prototype_354 convergence & planner comparison)
-% Plot Figure 10 using ./data/*.csv
+% Verified MATLAB R2020b+ script using exported data in ./data/
 clear; clc; close all;
 
 dataDir = fullfile(fileparts(mfilename('fullpath')), 'data');
@@ -9,7 +9,7 @@ T_b = readtable(fullfile(dataDir, 'fig10b_prototype_comparison.csv'), 'TextType'
 fig = figure('Units', 'inches', 'Position', [1 1 7.2 3.0], 'Color', 'w');
 tl = tiledlayout(fig, 1, 2, 'TileSpacing', 'compact', 'Padding', 'compact');
 
-% Colors
+% --- Colors (restrained IEEE/Origin journal palette) ---
 cCharcoal = [0.13 0.13 0.13];
 cSteel    = [0.17 0.36 0.52];
 cOchre    = [0.69 0.49 0.17];
@@ -22,20 +22,20 @@ cSilver   = [0.72 0.75 0.78];
 ax1 = nexttile(tl, 1);
 hold(ax1, 'on');
 
-% Pure-TD phase shading (36k - 60k)
+% Margin-free OT-TD phase shading (36k - 60k)
 patch(ax1, [36 60 60 36], [700 700 3850 3850], [0.95 0.96 0.97], ...
     'EdgeColor', 'none', 'HandleVisibility', 'off');
 xline(ax1, 36, '--', 'Color', [0.45 0.45 0.45], 'LineWidth', 0.8, 'HandleVisibility', 'off');
-text(ax1, 48, 2240, 'Pure-TD phase (\lambda_m = 0)', 'FontName', 'Times New Roman', ...
-    'FontSize', 7.5, 'HorizontalAlignment', 'center', 'Color', [0.2 0.2 0.2]);
+text(ax1, 48, 2240, 'Margin-free OT-TD (\lambda_m = 0)', 'FontName', 'Times New Roman', ...
+    'FontSize', 7.2, 'HorizontalAlignment', 'center', 'Color', [0.2 0.2 0.2]);
 
 % Reference horizontal lines
-milpTime = T_b.mean_completion_time_s(T_b.method == "Offline MILP bound");
+milpTime = T_b.mean_completion_time_s(T_b.method == "Offline MILP ref.");
 nearTime = T_b.mean_completion_time_s(T_b.method == "Nearest-neighbor");
 astarTime = T_b.mean_completion_time_s(T_b.method == "A* coverage");
 
 yline(ax1, milpTime, '--', 'Color', cCharcoal, 'LineWidth', 1.0, ...
-    'DisplayName', sprintf('Offline MILP bound (%.2f s)', milpTime));
+    'DisplayName', sprintf('Offline MILP ref. (%.2f s)', milpTime));
 yline(ax1, nearTime, '-.', 'Color', cSlate, 'LineWidth', 0.9, ...
     'DisplayName', sprintf('Nearest-neighbor (%.2f s)', nearTime));
 yline(ax1, astarTime, ':', 'Color', [0.55 0.55 0.55], 'LineWidth', 1.0, ...

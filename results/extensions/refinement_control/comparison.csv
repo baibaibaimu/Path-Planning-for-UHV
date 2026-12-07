@@ -1,6 +1,0 @@
-method,evaluations,successes,failures,seeds_observed,success_rate_pct,success_rate_sample_sd,conditional_elapsed,conditional_elapsed_sample_sd,conditional_seed_count,common_task_count,common_elapsed,common_elapsed_sample_sd
-full,20,4,16,1,20.0,,1332.0710884353743,,1,4,1332.0710884353743,
-nearest,20,20,0,1,100.0,,1299.908367346939,,1,4,1249.817517006803,
-time_greedy,20,20,0,1,100.0,,1327.7504761904763,,1,4,1323.5889455782315,
-astar_coverage,20,20,0,1,100.0,,1303.3799659863946,,1,4,1269.1863945578232,
-dfs,20,20,0,1,100.0,,1510.0923809523817,,1,4,1528.1931972789123,

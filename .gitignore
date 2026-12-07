@@ -6,7 +6,6 @@ __pycache__/
 .vscode/
 outputs/
 reports/
-last.pt
 *.tmp
 .env
 .env.*

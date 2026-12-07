@@ -136,12 +136,12 @@ def make_phase1_figure() -> None:
     # Panel (a)
     ax1.axvspan(36, 60, color=C_SHADE, zorder=0)
     ax1.axvline(36, color="#666666", linestyle="--", linewidth=0.75)
-    ax1.text(48.0, 2240, r"Pure-TD phase ($\lambda_m = 0$)", ha="center", va="center", fontsize=6.9, color="#333333")
+    ax1.text(48.0, 2240, r"Margin-free OT-TD ($\lambda_m = 0$)", ha="center", va="center", fontsize=6.6, color="#333333")
 
     milp_t = comp["references"]["milp_offline_oracle"]["mean_elapsed"]
     near_t = comp["references"]["baselines"]["nearest"]["mean_elapsed"]
     astar_t = comp["references"]["baselines"]["astar_coverage"]["mean_elapsed"]
-    ax1.axhline(milp_t, color=C_CHARCOAL, linestyle="--", linewidth=0.95, label=f"Offline MILP bound ({milp_t:.2f} s)")
+    ax1.axhline(milp_t, color=C_CHARCOAL, linestyle="--", linewidth=0.95, label=f"Offline MILP ref. ({milp_t:.2f} s)")
     ax1.axhline(near_t, color=C_SLATE, linestyle="-.", linewidth=0.85, label=f"Nearest-neighbor ({near_t:.2f} s)")
     ax1.axhline(astar_t, color="#999999", linestyle=":", linewidth=0.95, label=f"A* coverage ({astar_t:.2f} s)")
 
@@ -189,7 +189,7 @@ def make_phase1_figure() -> None:
     # Panel (b)
     pure_ab_t = read_json(RUNS / "run1a_v2_pure_rl" / "seed_101" / "summary.json")["final_primary"]["mean_elapsed"]
     labels = [
-        "Offline MILP bound",
+        "Offline MILP ref.",
         "Proposed RL (best 3-seed)",
         "Proposed RL (final 3-seed)",
         "Nearest-neighbor",
@@ -197,7 +197,7 @@ def make_phase1_figure() -> None:
         "Pure-RL w/o self-refine",
         "Time-greedy",
         "DFS coverage",
-        "Archived v2 EdgeDQN",
+        "Baseline EdgeDQN",
     ]
     vals = [
         milp_t,

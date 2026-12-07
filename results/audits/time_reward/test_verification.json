@@ -1,9 +1,0 @@
-{
-  "verification_date": "2026-11-01",
-  "command": "python -m pytest -q",
-  "passed": 343,
-  "failed": 0,
-  "elapsed_seconds": 47.73,
-  "includes_reward_initialization_fairness": true,
-  "includes_resumed_progress_regression": true
-}
